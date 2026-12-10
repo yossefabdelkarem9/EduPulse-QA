@@ -29,6 +29,7 @@ synthetic:
   last_intake: 2026              # the 2026 cohort has finished Fall 2026: first-years planning Spring
   last_simulated: {year: "2026/2027", term: FALL}
   documents: 120
+  full_load_share: 0.98          # share of regular terms registered at the maximum load
 
 advisor:
   default_target_letter: "B"     # starting target grade for every course (editable in the app)

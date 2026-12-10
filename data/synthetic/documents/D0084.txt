@@ -1,8 +1,8 @@
-Survey Report - EE201 Digital Signal Processing (2022/2023 Spring)
+Survey Report - CS241 Object-Oriented Programming (2020/2021 Summer)
 
-Student course evaluation survey results for Digital Signal Processing (EE201), Spring 2022/2023.
-Recommendation: add weekly tutorials.
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Facilities required: lecture halls, computer labs, data show.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.
+Student course evaluation survey results for Object-Oriented Programming (CS241), Summer 2020/2021.
+Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+تقرير مقرر - نسبة النجاح 89%
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

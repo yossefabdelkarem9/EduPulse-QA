@@ -101,10 +101,12 @@ Data is stored as **CSV files** in one folder (`data/synthetic/` or `data/real/`
 | `courses.csv` | course_code, name_ar, credit_hours, dept, level, term_offered, term_source | `كلية.xlsx` + official timetables |
 | `requirements.csv` | major, course_code, type (R = mandatory / E = elective), category | `كلية.xlsx` |
 | `prerequisites.csv` | course_code, prereq_code | `كلية.xlsx` |
-| `students.csv` | student_id (pseudonymous), intake_year, major, status | generator |
+| `students.csv` | student_id (pseudonymous), intake_year, major, status (+ optional name, gender, birth_date, email, high_school_pct) | generator + Add Student page |
 | `enrollments.csv` | student_id, course_code, year, term, attempt, mark (0–100), letter, points | generator |
 | `surveys.csv` | course_code, year, term, q1…q8 (Likert 1–5) — anonymous | generator |
 | `documents.csv` | doc_id, title, type, department, course_code, year, file_name, text | generator + uploads |
+
+Full ERD and column reference: [04_Data_Schema_ERD.md](04_Data_Schema_ERD.md).
 
 **Data access layer:** one module (`src/data_loader.py`) reads these files from the folder named in `config.yaml`. The rest of the code never reads files directly — this is what makes the synthetic → real switch a configuration change.
 
@@ -115,7 +117,7 @@ The generator must create data with **real, discoverable structure**, otherwise 
 * **Courses & rules:** imported from `كلية.xlsx` (≈ 120 courses, prerequisites, R/E per major) — real structure.
 * **Students:** 2,000 students in 8 intake cohorts (2019–2026); the 2026 cohort has just finished its first term (first-years planning Spring). Each student has a hidden *ability* and two aptitudes (*math*, *programming*).
 * **Grades:** `mark = 70 + 10·ability + 6·aptitude_match − 8·course_difficulty + 5·(prerequisite_grade − 2.5) + noise`, then converted to letter/points with the bylaw table.
-* **Registration per semester:** follows the bylaw: failed courses first, then plan courses whose prerequisites are passed, load 12–18 (≤ 12 on probation); major chosen after 72 hours.
+* **Registration per semester:** follows the bylaw: failed courses first, then plan courses whose prerequisites are passed. As in reality, almost every student registers the **maximum load** (18 h, 12 h on probation; `synthetic.full_load_share` = 98 %), even while carrying failed courses; the load is filled exactly when the eligible courses allow it. Major declared after 72 hours; before that, when the common courses run out, students take courses of the department they intend to join.
 * **Surveys:** 8 Likert questions per course offering, correlated with the course's average grade.
 * **Documents:** ~100 short text documents from templates (course specifications from the bylaw course descriptions, course reports with real statistics from the synthetic grades, exam papers, survey reports, meeting minutes).
 

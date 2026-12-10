@@ -1,8 +1,9 @@
-Survey Report - PHYS102 Physics 2 (2019/2020 Spring)
+Survey Report - CS311 Analysis and Design of Algorithms (2025/2026 Summer)
 
-Student course evaluation survey results for Physics 2 (PHYS102), Spring 2019/2020.
-Highest rated item: The workload was appropriate. Lowest rated item: Feedback on my work was timely.
-Grade distribution: A: 21, A-: 12, B: 23, B+: 15, B-: 28, C: 34, C+: 34, C-: 17, D: 10, D+: 13, F: 23.
-Decision: departments must submit missing course specifications within two weeks.
+Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: The course objectives were clear.
+Students' comments were analyzed and shared with the course coordinator.
+Recommendation: update the course specification.
+Answer all questions. Question 1: define the main concepts of Analysis and Design of Algorithms.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
 Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,9 +1,8 @@
-Final Exam - IS221 Project Management (2024/2025 Summer)
+Final Exam - PHYS101 Physics 1 (2021/2022 Spring)
 
-Answer all questions. Question 1: define the main concepts of Project Management.
+Question 2: explain with an example how 1 works. (10 marks)
 Question 3: solve the following problem and justify your answer. (15 marks)
-Grade distribution: A: 3, A-: 4, B+: 3, B-: 3, C+: 2, F: 2.
-Highest rated item: The course objectives were clear. Lowest rated item: Overall, I am satisfied with this course.
-Pass rate: 88%. Average grade points: 2.91.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+The meeting was adjourned; next meeting in one month.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

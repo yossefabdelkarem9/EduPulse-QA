@@ -1,8 +1,9 @@
-Course Specification - CE422 Embedded Systems
+Course Specification - CS352 Image Processing
 
-Course aims: provide students with the fundamental concepts of Embedded Systems.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 3. Level: 3. Prerequisites: CS211.
 List of references: course notes, essential textbooks, recommended books and periodicals.
-توصيف مقرر: الانظمة المدمجة
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Facilities required: lecture halls, computer labs, data show.
+Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
+Model answer and marking scheme are attached for moderation.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

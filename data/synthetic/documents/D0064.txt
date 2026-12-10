@@ -1,8 +1,8 @@
-Survey Report - EE101 Electronics (2022/2023 Fall)
+Survey Report - EE101 Electronics (2022/2023 Summer)
 
-Number of respondents: 25. Overall satisfaction: 3.71 out of 5.
-Highest rated item: The instructor explained the material well. Lowest rated item: Labs / tutorials supported the lectures.
-Recommendation: offer extra office hours for weak students.
-Topics taught versus planned: all planned topics were covered.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Highest rated item: The instructor explained the material well. Lowest rated item: Assessment was fair and matched the content.
+Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Recommendation: update the course specification.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

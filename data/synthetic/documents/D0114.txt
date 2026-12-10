@@ -1,9 +1,8 @@
-Survey Report - PHYS101 Physics 1 (2021/2022 Spring)
+Survey Report - IT361 Field Training (IT) (2021/2022 Fall)
 
-Highest rated item: Assessment was fair and matched the content. Lowest rated item: Overall, I am satisfied with this course.
+Student course evaluation survey results for Field Training (IT) (IT361), Fall 2021/2022.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-تقرير مقرر - نسبة النجاح 93%
-Agenda item 3: follow-up of the self-study report for accreditation.
-Model answer and marking scheme are attached for moderation.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).
+Recommendation: add weekly tutorials.
+Credit hours: 3. Level: 3. Prerequisites: IS221.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.

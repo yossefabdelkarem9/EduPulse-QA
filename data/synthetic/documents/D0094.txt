@@ -1,8 +1,8 @@
-Survey Report - PHYS101 Physics 1 (2019/2020 Fall)
+Survey Report - IT251 Data Communications (2025/2026 Fall)
 
-Student course evaluation survey results for Physics 1 (PHYS101), Fall 2019/2020.
-Number of respondents: 25. Overall satisfaction: 3.48 out of 5.
-Highest rated item: The course objectives were clear. Lowest rated item: Overall, I am satisfied with this course.
-Decision: departments must submit missing course specifications within two weeks.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Student course evaluation survey results for Data Communications (IT251), Fall 2025/2026.
+Number of respondents: 25. Overall satisfaction: 3.34 out of 5.
+Highest rated item: Feedback on my work was timely. Lowest rated item: Overall, I am satisfied with this course.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

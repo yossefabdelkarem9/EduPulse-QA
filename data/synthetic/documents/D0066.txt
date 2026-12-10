@@ -1,10 +1,9 @@
-Course Specification - MATH201 Mathematics 3
+Course Specification - IS416 Transaction Processing
 
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Credit hours: 3. Level: 2. Prerequisites: MATH102.
-Course contents: introduction to Mathematics 3; core principles; applications; case studies.
-تقرير مقرر - نسبة النجاح 83%
-Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
-Model answer and marking scheme are attached for moderation.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Course contents: introduction to Transaction Processing; core principles; applications; case studies.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+Facilities required: lecture halls, computer labs, data show.
+Question 2: explain with an example how processing works. (10 marks)
+Number of respondents: 5. Overall satisfaction: 3.30 out of 5.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

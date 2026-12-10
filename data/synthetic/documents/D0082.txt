@@ -1,10 +1,9 @@
-Course Report - CS452 Computer Vision (2024/2025 Spring)
+Course Report - HUM112 English Language 2 (2021/2022 Spring)
 
-Course report for Computer Vision (CS452), academic year 2024/2025, Spring semester.
-Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
-تقرير مقرر - نسبة النجاح 96%
+Number of students registered: 230. Number of students who completed the course: 230.
+Action plan for the next academic year: review the assessment rubric.
 Comments from external evaluator: satisfactory course delivery.
-Answer all questions. Question 1: define the main concepts of Computer Vision.
-Students' comments were analyzed and shared with the course coordinator.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
 Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

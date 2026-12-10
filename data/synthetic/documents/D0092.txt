@@ -1,10 +1,8 @@
-Course Report - MM421 3D Imaging and Geometric Processing (2025/2026 Spring)
+Course Report - CS351 Computer Graphics (2025/2026 Summer)
 
-Course report for 3D Imaging and Geometric Processing (MM421), academic year 2025/2026, Spring semester.
-تقرير مقرر - نسبة النجاح 95%
+Grade distribution: A: 2, B: 1, B-: 1, C: 2, C+: 1, D+: 2, F: 2.
+Strengths: student engagement in labs. Areas for improvement: balancing the exam difficulty.
 Comments from external evaluator: satisfactory course delivery.
-Question 3: solve the following problem and justify your answer. (15 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Decision: departments must submit missing course specifications within two weeks.
-Prepared in line with the NAQAAE accreditation standards.
+The meeting was adjourned; next meeting in one month.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).

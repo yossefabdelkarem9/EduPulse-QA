@@ -1,8 +1,9 @@
-Survey Report - IS352 Field Training (IS) (2022/2023 Fall)
+Survey Report - IS416 Transaction Processing (2023/2024 Fall)
 
-Number of respondents: 24. Overall satisfaction: 4.35 out of 5.
-Highest rated item: Overall, I am satisfied with this course. Lowest rated item: Course materials and references were useful.
+Student course evaluation survey results for Transaction Processing (IS416), Fall 2023/2024.
+Highest rated item: Assessment was fair and matched the content. Lowest rated item: The course objectives were clear.
+Students' comments were analyzed and shared with the course coordinator.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-Comments from external evaluator: satisfactory course delivery.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).
+Topics taught versus planned: all planned topics were covered.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

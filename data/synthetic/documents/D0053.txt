@@ -1,8 +1,8 @@
-Final Exam - IT431 Wireless and Mobile Computing (2022/2023 Spring)
+Final Exam - CS451 Computer Animation (2023/2024 Fall)
 
-Question 2: explain with an example how computing works. (10 marks)
-Question 3: solve the following problem and justify your answer. (15 marks)
+Final examination - Computer Animation (CS451) - Fall 2023/2024. Time allowed: 2 hours. Total marks: 50.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
 Model answer and marking scheme are attached for moderation.
-Agenda item 1: review of course reports for the Spring semester 2022/2023.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Exam committee: course coordinator and second examiner.
 Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

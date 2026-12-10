@@ -1,9 +1,8 @@
-Course Report - MATH102 Mathematics 2 (2020/2021 Fall)
+Course Report - IT451 Network Analysis and Design (2022/2023 Fall)
 
-Course report for Mathematics 2 (MATH102), academic year 2020/2021, Fall semester.
-Topics taught versus planned: all planned topics were covered.
-Action plan for the next academic year: update the course specification.
-Comments from external evaluator: satisfactory course delivery.
-Recommendation: update the course specification.
-Prepared in line with the NAQAAE accreditation standards.
+Pass rate: 83%. Average grade points: 2.32.
+Strengths: student engagement in labs. Areas for improvement: more lab hours.
+Action plan for the next academic year: introduce a mini project.
+Credit hours: 3. Level: 4. Prerequisites: IT351, MATH202.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).

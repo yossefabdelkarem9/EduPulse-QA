@@ -1,790 +1,783 @@
 doc_id,title,doc_type,department,course_code,academic_year,file_name,text,uploaded_at,source
-D0001,Course Specification - CS302 Modeling and Simulation,Course Specification,CS,CS302,2025/2026,D0001.txt,"Course aims: provide students with the fundamental concepts of Modeling and Simulation.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Facilities required: lecture halls, computer labs, data show.
-Question 3: solve the following problem and justify your answer. (15 marks)
-Grade distribution: A: 9, A-: 5, B: 7, B+: 8, B-: 8, C: 2, C+: 7, C-: 5, D: 2, D+: 5, F: 6.
-Question 2: explain with an example how simulation works. (10 marks)
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
-D0002,Course Report - MATH102 Mathematics 2 (2020/2021 Fall),Course Report,MATH,MATH102,2020/2021,D0002.txt,"Course report for Mathematics 2 (MATH102), academic year 2020/2021, Fall semester.
-Topics taught versus planned: all planned topics were covered.
-Action plan for the next academic year: update the course specification.
-Comments from external evaluator: satisfactory course delivery.
-Recommendation: update the course specification.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2020-10-01,synthetic
-D0003,Final Exam - MM432 MM Graduation Project 2 (2025/2026 Spring),Exam Paper,MM,MM432,2025/2026,D0003.txt,"Question 3: solve the following problem and justify your answer. (15 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
-Topics taught versus planned: all planned topics were covered.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
-D0004,Survey Report - EE102 Digital Circuits (2019/2020 Spring),Survey Report,EE,EE102,2019/2020,D0004.txt,"Highest rated item: Overall, I am satisfied with this course. Lowest rated item: The course objectives were clear.
-Students' comments were analyzed and shared with the course coordinator.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-List of references: course notes, essential textbooks, recommended books and periodicals.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2019-10-01,synthetic
-D0005,Minutes - Quality Assurance Committee (2025-12-27),Meeting Minutes,QA Unit,,2024/2025,D0005.txt,"Decision: departments must submit missing course specifications within two weeks.
-محضر اجتماع لجنة ضمان الجودة
-Course contents: introduction to IS Graduation Project 2; core principles; applications; case studies.
-Credit hours: 3. Level: 4. Prerequisites: CS381, IS221.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
-D0006,Course Specification - CS201 Discrete Structures,Course Specification,CS,CS201,2023/2024,D0006.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+D0001,Course Specification - MM302 Introduction to Digital Video,Course Specification,MM,MM302,2026/2027,D0001.txt,"Course aims: provide students with the fundamental concepts of Introduction to Digital Video.
 Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Course contents: introduction to Discrete Structures; core principles; applications; case studies.
-Pass rate: 89%. Average grade points: 2.40.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
-D0007,Course Report - PHYS102 Physics 2 (2023/2024 Spring),Course Report,PHYS,PHYS102,2023/2024,D0007.txt,"Course report for Physics 2 (PHYS102), academic year 2023/2024, Spring semester.
-Topics taught versus planned: all planned topics were covered.
-تقرير مقرر - نسبة النجاح 91%
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0008,Final Exam - HUM131 Organizational Behavior (2026/2027 Fall),Exam Paper,HUM,HUM131,2026/2027,D0008.txt,"Answer all questions. Question 1: define the main concepts of Organizational Behavior.
-Question 3: solve the following problem and justify your answer. (15 marks)
-Model answer and marking scheme are attached for moderation.
-Grade distribution: A: 42, A-: 19, B: 32, B+: 27, B-: 23, C: 13, C+: 14, C-: 8, D: 1, D+: 1, F: 12.
+Course contents: introduction to Introduction to Digital Video; core principles; applications; case studies.
+توصيف مقرر: مقدمة فى الفيديو الرقمى
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2026-10-01,synthetic
-D0009,Survey Report - CS241 Object-Oriented Programming (2022/2023 Fall),Survey Report,CS,CS241,2022/2023,D0009.txt,"Highest rated item: Overall, I am satisfied with this course. Lowest rated item: The instructor explained the material well.
-Students' comments were analyzed and shared with the course coordinator.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Strengths: student engagement in labs. Areas for improvement: updating the references.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
-D0010,Minutes - Faculty Council (2025-10-13),Meeting Minutes,QA Unit,,2025/2026,D0010.txt,"Agenda item 1: review of course reports for the Fall semester 2025/2026.
-Decision: approve the academic advising plan for students under academic probation.
-Highest rated item: Course materials and references were useful. Lowest rated item: The workload was appropriate.
-Recommendation: add weekly tutorials.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
-D0011,Course Specification - IT461 IT Graduation Project 1,Course Specification,IT,IT461,2023/2024,D0011.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-توصيف مقرر: مشروع تكنولوجيا معلومات1
-Facilities required: lecture halls, computer labs, data show.
-Answer all questions. Question 1: define the main concepts of IT Graduation Project 1.
+D0002,Course Report - IT451 Network Analysis and Design (2022/2023 Fall),Course Report,IT,IT451,2022/2023,D0002.txt,"Pass rate: 83%. Average grade points: 2.32.
+Strengths: student engagement in labs. Areas for improvement: more lab hours.
+Action plan for the next academic year: introduce a mini project.
+Credit hours: 3. Level: 4. Prerequisites: IT351, MATH202.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0012,Course Report - MATH201 Mathematics 3 (2021/2022 Fall),Course Report,MATH,MATH201,2021/2022,D0012.txt,"Course report for Mathematics 3 (MATH201), academic year 2021/2022, Fall semester.
-Grade distribution: A: 9, A-: 8, B: 19, B+: 5, B-: 19, C: 12, C+: 12, C-: 13, D: 14, D+: 16, F: 26.
-Action plan for the next academic year: offer extra office hours for weak students.
-تقرير مقرر - نسبة النجاح 83%
-The meeting was adjourned; next meeting in one month.
-Credit hours: 3. Level: 2. Prerequisites: MATH102.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
-D0013,Final Exam - CS452 Computer Vision (2022/2023 Spring),Exam Paper,CS,CS452,2022/2023,D0013.txt,"Final examination - Computer Vision (CS452) - Spring 2022/2023. Time allowed: 2 hours. Total marks: 50.
+Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
+D0003,Final Exam - CS463 Pattern Recognition (2023/2024 Spring),Exam Paper,CS,CS463,2023/2024,D0003.txt,"Answer all questions. Question 1: define the main concepts of Pattern Recognition.
 Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Highest rated item: The instructor explained the material well. Lowest rated item: The workload was appropriate.
-Students' comments were analyzed and shared with the course coordinator.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2022-10-01,synthetic
-D0014,Survey Report - IT411 Information Assurance and Security (2024/2025 Spring),Survey Report,IT,IT411,2024/2025,D0014.txt,"Student course evaluation survey results for Information Assurance and Security (IT411), Spring 2024/2025.
-Number of respondents: 25. Overall satisfaction: 3.43 out of 5.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: review the assessment rubric.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
-D0015,Minutes - Department Council (2022-02-16),Meeting Minutes,QA Unit,,2022/2023,D0015.txt,"Agenda item 1: review of course reports for the Fall semester 2022/2023.
-Agenda item 3: follow-up of the self-study report for accreditation.
-Highest rated item: Assessment was fair and matched the content. Lowest rated item: The course objectives were clear.
-Topics taught versus planned: all planned topics were covered.
-Highest rated item: Assessment was fair and matched the content. Lowest rated item: The course objectives were clear.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
-D0016,Course Specification - CS481 CS Graduation Project 1,Course Specification,CS,CS481,2024/2025,D0016.txt,"Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Facilities required: lecture halls, computer labs, data show.
-Recommendation: add weekly tutorials.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
-D0017,Course Report - IS221 Project Management (2022/2023 Fall),Course Report,IS,IS221,2022/2023,D0017.txt,"Course report for Project Management (IS221), academic year 2022/2023, Fall semester.
-Topics taught versus planned: all planned topics were covered.
-تقرير مقرر - نسبة النجاح 96%
-Question 3: solve the following problem and justify your answer. (15 marks)
-Exam committee: course coordinator and second examiner.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
-D0018,Final Exam - HUM142 Privacy and Civil Liberties (2025/2026 Fall),Exam Paper,HUM,HUM142,2025/2026,D0018.txt,"Question 3: solve the following problem and justify your answer. (15 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
-Highest rated item: Feedback on my work was timely. Lowest rated item: The course objectives were clear.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
-D0019,Survey Report - IS321 Advanced Project Management (2023/2024 Fall),Survey Report,IS,IS321,2023/2024,D0019.txt,"Student course evaluation survey results for Advanced Project Management (IS321), Fall 2023/2024.
-Students' comments were analyzed and shared with the course coordinator.
-Recommendation: introduce a mini project.
-Decision: approve the academic advising plan for students under academic probation.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
-D0020,Minutes - Education and Students Affairs Committee (2026-06-26),Meeting Minutes,QA Unit,,2025/2026,D0020.txt,"Agenda item 2: discussion of student survey results and improvement plans.
-Agenda item 3: follow-up of the self-study report for accreditation.
-Decision: departments must submit missing course specifications within two weeks.
-توصيف مقرر: اساسيات البرمجة
-Grade distribution: A: 3, A-: 2, B: 4, B+: 2, B-: 5, C: 1, C+: 2, C-: 1, D: 2, D+: 1, F: 2.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
-D0021,Course Specification - IS352 Field Training (IS),Course Specification,IS,IS352,2023/2024,D0021.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Agenda item 1: review of course reports for the Fall semester 2023/2024.
-Number of students registered: 57. Number of students who completed the course: 57.
-Recommendation: review the assessment rubric.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
-D0022,Course Report - CS301 Operations Research (2020/2021 Spring),Course Report,CS,CS301,2020/2021,D0022.txt,"Strengths: student engagement in labs. Areas for improvement: more lab hours.
-تقرير مقرر - نسبة النجاح 100%
-Comments from external evaluator: satisfactory course delivery.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Students' comments were analyzed and shared with the course coordinator.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2020-10-01,synthetic
-D0023,Final Exam - IT433 Network Forensics (2024/2025 Fall),Exam Paper,IT,IT433,2024/2025,D0023.txt,"Final examination - Network Forensics (IT433) - Fall 2024/2025. Time allowed: 2 hours. Total marks: 50.
-Answer all questions. Question 1: define the main concepts of Network Forensics.
 امتحان نهاية الفصل الدراسى - الزمن ساعتان
 Facilities required: lecture halls, computer labs, data show.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
-D0024,Survey Report - IT452 Networked Embedded Systems (2024/2025 Spring),Survey Report,IT,IT452,2024/2025,D0024.txt,"Number of respondents: 4. Overall satisfaction: 4.06 out of 5.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
+D0004,Survey Report - HUM142 Privacy and Civil Liberties (2021/2022 Fall),Survey Report,HUM,HUM142,2021/2022,D0004.txt,"Student course evaluation survey results for Privacy and Civil Liberties (HUM142), Fall 2021/2022.
 Students' comments were analyzed and shared with the course coordinator.
-Recommendation: add weekly tutorials.
-Decision: approve the academic advising plan for students under academic probation.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
-D0025,Minutes - Faculty Council (2021-12-11),Meeting Minutes,QA Unit,,2020/2021,D0025.txt,"Minutes of the Faculty Council meeting held on 2021-12-11.
-Agenda item 2: discussion of student survey results and improvement plans.
-Decision: departments must submit missing course specifications within two weeks.
-محضر اجتماع لجنة ضمان الجودة
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2020-10-01,synthetic
-D0026,Course Specification - HUM152 History of Computing,Course Specification,HUM,HUM152,2022/2023,D0026.txt,"Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-توصيف مقرر: تاريخ الحوسبة
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Decision: departments must submit missing course specifications within two weeks.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
-D0027,Course Report - HUM142 Privacy and Civil Liberties (2025/2026 Spring),Course Report,HUM,HUM142,2025/2026,D0027.txt,"Course report for Privacy and Civil Liberties (HUM142), academic year 2025/2026, Spring semester.
-Strengths: student engagement in labs. Areas for improvement: balancing the exam difficulty.
-تقرير مقرر - نسبة النجاح 92%
-Comments from external evaluator: satisfactory course delivery.
-Exam committee: course coordinator and second examiner.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
-D0028,"Final Exam - IS342 IS Strategy, Management and Acquisition (2021/2022 Spring)",Exam Paper,IS,IS342,2021/2022,D0028.txt,"Question 2: explain with an example how acquisition works. (10 marks)
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Exam committee: course coordinator and second examiner.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
-D0029,Survey Report - CS361 Artificial Intelligence (2024/2025 Spring),Survey Report,CS,CS361,2024/2025,D0029.txt,"Student course evaluation survey results for Artificial Intelligence (CS361), Spring 2024/2025.
-Highest rated item: Feedback on my work was timely. Lowest rated item: Assessment was fair and matched the content.
-Recommendation: introduce a mini project.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
-D0030,Minutes - Quality Assurance Committee (2025-05-04),Meeting Minutes,QA Unit,,2024/2025,D0030.txt,"Agenda item 2: discussion of student survey results and improvement plans.
-Decision: approve the academic advising plan for students under academic probation.
-Credit hours: 3. Level: 4. Prerequisites: CE221, CS211, CS341.
-Question 2: explain with an example how construction works. (10 marks)
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
-D0031,Course Specification - IS352 Field Training (IS),Course Specification,IS,IS352,2023/2024,D0031.txt,"Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-توصيف مقرر: تدريب ميدانى نظم معلومات
-Facilities required: lecture halls, computer labs, data show.
-Number of students registered: 12. Number of students who completed the course: 12.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0032,Course Report - CS391 Software Engineering (2022/2023 Fall),Course Report,CS,CS391,2022/2023,D0032.txt,"Pass rate: 95%. Average grade points: 2.37.
-Grade distribution: A: 20, A-: 8, B: 20, B+: 15, B-: 20, C: 27, C+: 29, C-: 23, D: 11, D+: 9, F: 10.
-تقرير مقرر - نسبة النجاح 95%
-Comments from external evaluator: satisfactory course delivery.
-محضر اجتماع لجنة ضمان الجودة
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
-D0033,Final Exam - MM402 Scriptwriting and Storyboarding (2026/2027 Fall),Exam Paper,MM,MM402,2026/2027,D0033.txt,"Answer all questions. Question 1: define the main concepts of Scriptwriting and Storyboarding.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Course contents: introduction to Scriptwriting and Storyboarding; core principles; applications; case studies.
-Decision: departments must submit missing course specifications within two weeks.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2026-10-01,synthetic
-D0034,Survey Report - MATH102 Mathematics 2 (2025/2026 Spring),Survey Report,MATH,MATH102,2025/2026,D0034.txt,"Highest rated item: The course objectives were clear. Lowest rated item: Course materials and references were useful.
-Students' comments were analyzed and shared with the course coordinator.
-Recommendation: introduce a mini project.
-Decision: approve the academic advising plan for students under academic probation.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
-D0035,Minutes - Department Council (2023-09-16),Meeting Minutes,QA Unit,,2022/2023,D0035.txt,"Agenda item 3: follow-up of the self-study report for accreditation.
-Decision: departments must submit missing course specifications within two weeks.
+Recommendation: review the assessment rubric.
 The meeting was adjourned; next meeting in one month.
-Question 2: explain with an example how development works. (10 marks)
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
-D0036,Course Specification - CS211 Data Structures and Algorithms,Course Specification,CS,CS211,2023/2024,D0036.txt,"List of references: course notes, essential textbooks, recommended books and periodicals.
-توصيف مقرر: هياكل بيانات وخوارزميات
-Facilities required: lecture halls, computer labs, data show.
-Recommendation: update the course specification.
 Model answer and marking scheme are attached for moderation.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
-D0037,Course Report - IS415 Database Administration (2025/2026 Spring),Course Report,IS,IS415,2025/2026,D0037.txt,"Course report for Database Administration (IS415), academic year 2025/2026, Spring semester.
-Pass rate: 98%. Average grade points: 2.56.
-Action plan for the next academic year: review the assessment rubric.
-تقرير مقرر - نسبة النجاح 98%
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
-D0038,Final Exam - HUM154 Scientific Thinking (2023/2024 Summer),Exam Paper,HUM,HUM154,2023/2024,D0038.txt,"Answer all questions. Question 1: define the main concepts of Scientific Thinking.
-Question 2: explain with an example how thinking works. (10 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Decision: departments must submit missing course specifications within two weeks.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
-D0039,Survey Report - HUM142 Privacy and Civil Liberties (2019/2020 Spring),Survey Report,HUM,HUM142,2019/2020,D0039.txt,"Number of respondents: 17. Overall satisfaction: 2.79 out of 5.
-Students' comments were analyzed and shared with the course coordinator.
-Recommendation: review the assessment rubric.
-Strengths: student engagement in labs. Areas for improvement: more practical examples.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2019-10-01,synthetic
-D0040,Minutes - Quality Assurance Committee (2020-07-18),Meeting Minutes,QA Unit,,2019/2020,D0040.txt,"Minutes of the Quality Assurance Committee meeting held on 2020-07-18.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-Agenda item 2: discussion of student survey results and improvement plans.
-Pass rate: 94%. Average grade points: 2.68.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2019-10-01,synthetic
-D0041,Course Specification - CS431 Parallel Computing,Course Specification,CS,CS431,2022/2023,D0041.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Credit hours: 3. Level: 4. Prerequisites: CS311, CS321.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Facilities required: lecture halls, computer labs, data show.
-Agenda item 2: discussion of student survey results and improvement plans.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
-D0042,Course Report - PHYS101 Physics 1 (2024/2025 Spring),Course Report,PHYS,PHYS101,2024/2025,D0042.txt,"Course report for Physics 1 (PHYS101), academic year 2024/2025, Spring semester.
-Grade distribution: A: 3, A-: 2, B: 4, B+: 1, B-: 7, C: 3, C+: 2, C-: 1, D: 2, D+: 2, F: 1.
-Strengths: student engagement in labs. Areas for improvement: updating the references.
-Comments from external evaluator: satisfactory course delivery.
-Decision: departments must submit missing course specifications within two weeks.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
-D0043,Final Exam - HUM152 History of Computing (2021/2022 Spring),Exam Paper,HUM,HUM152,2021/2022,D0043.txt,"Answer all questions. Question 1: define the main concepts of History of Computing.
-Question 3: solve the following problem and justify your answer. (15 marks)
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-استبيان تقييم المقرر من وجهة نظر الطلاب
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.",2021-10-01,synthetic
-D0044,Survey Report - MM321 3D Modeling and Animation (2022/2023 Summer),Survey Report,MM,MM321,2022/2023,D0044.txt,"Number of respondents: 3. Overall satisfaction: 3.17 out of 5.
-Students' comments were analyzed and shared with the course coordinator.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: add weekly tutorials.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
-D0045,Minutes - Quality Assurance Committee (2024-09-26),Meeting Minutes,QA Unit,,2023/2024,D0045.txt,"Minutes of the Quality Assurance Committee meeting held on 2024-09-26.
-Agenda item 1: review of course reports for the Summer semester 2023/2024.
-Decision: departments must submit missing course specifications within two weeks.
-استبيان تقييم المقرر من وجهة نظر الطلاب
+D0005,Minutes - Education and Students Affairs Committee (2024-05-20),Meeting Minutes,QA Unit,,2023/2024,D0005.txt,"Agenda item 3: follow-up of the self-study report for accreditation.
+Decision: approve the academic advising plan for students under academic probation.
+The meeting was adjourned; next meeting in one month.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2023-10-01,synthetic
+D0006,Course Specification - CS481 CS Graduation Project 1,Course Specification,CS,CS481,2023/2024,D0006.txt,"Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Credit hours: 3. Level: 4. Prerequisites: CS381, IS221.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+توصيف مقرر: مشروع علوم الحاسب 1
+Question 2: explain with an example how 1 works. (10 marks)
+Number of respondents: 25. Overall satisfaction: 4.17 out of 5.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2023-10-01,synthetic
+D0007,Course Report - IS212 Database Systems (2023/2024 Spring),Course Report,IS,IS212,2023/2024,D0007.txt,"Topics taught versus planned: all planned topics were covered.
+Action plan for the next academic year: update the course specification.
+تقرير مقرر - نسبة النجاح 93%
+توصيف مقرر: قواعد البيانات
 Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
-D0046,Course Specification - HUM141 Computer Law,Course Specification,HUM,HUM141,2025/2026,D0046.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Agenda item 1: review of course reports for the Fall semester 2025/2026.
-Highest rated item: The course objectives were clear. Lowest rated item: The instructor explained the material well.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
-D0047,"Course Report - IS342 IS Strategy, Management and Acquisition (2022/2023 Spring)",Course Report,IS,IS342,2022/2023,D0047.txt,"Course report for IS Strategy, Management and Acquisition (IS342), academic year 2022/2023, Spring semester.
-Number of students registered: 59. Number of students who completed the course: 59.
-Grade distribution: A: 9, A-: 6, B: 6, B+: 5, B-: 9, C: 4, C+: 8, C-: 4, D: 3, D+: 2, F: 3.
-Topics taught versus planned: all planned topics were covered.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
-D0048,Final Exam - CS481 CS Graduation Project 1 (2024/2025 Fall),Exam Paper,CS,CS481,2024/2025,D0048.txt,"Final examination - CS Graduation Project 1 (CS481) - Fall 2024/2025. Time allowed: 2 hours. Total marks: 50.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
+D0008,Final Exam - HUM112 English Language 2 (2019/2020 Spring),Exam Paper,HUM,HUM112,2019/2020,D0008.txt,"Question 3: solve the following problem and justify your answer. (15 marks)
 امتحان نهاية الفصل الدراسى - الزمن ساعتان
 Exam committee: course coordinator and second examiner.
+Recommendation: offer extra office hours for weak students.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2019-10-01,synthetic
+D0009,Survey Report - IS221 Project Management (2025/2026 Fall),Survey Report,IS,IS221,2025/2026,D0009.txt,"Student course evaluation survey results for Project Management (IS221), Fall 2025/2026.
+Number of respondents: 25. Overall satisfaction: 3.96 out of 5.
+Students' comments were analyzed and shared with the course coordinator.
+Recommendation: offer extra office hours for weak students.
+Comments from external evaluator: satisfactory course delivery.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
+D0010,Minutes - Department Council (2024-03-24),Meeting Minutes,QA Unit,,2024/2025,D0010.txt,"Agenda item 1: review of course reports for the Fall semester 2024/2025.
+Agenda item 2: discussion of student survey results and improvement plans.
+Decision: approve the academic advising plan for students under academic probation.
+Students' comments were analyzed and shared with the course coordinator.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0011,Course Specification - IS416 Transaction Processing,Course Specification,IS,IS416,2024/2025,D0011.txt,"Course aims: provide students with the fundamental concepts of Transaction Processing.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 3. Level: 4. Prerequisites: IS212.
+Course contents: introduction to Transaction Processing; core principles; applications; case studies.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Number of respondents: 10. Overall satisfaction: 2.95 out of 5.
 Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
-D0049,Survey Report - EE102 Digital Circuits (2025/2026 Summer),Survey Report,EE,EE102,2025/2026,D0049.txt,"Student course evaluation survey results for Digital Circuits (EE102), Summer 2025/2026.
-Number of respondents: 7. Overall satisfaction: 2.77 out of 5.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: review the assessment rubric.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
-D0050,Minutes - Faculty Council (2023-10-21),Meeting Minutes,QA Unit,,2022/2023,D0050.txt,"Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-Agenda item 3: follow-up of the self-study report for accreditation.
-Decision: approve the academic advising plan for students under academic probation.
-توصيف مقرر: رياضة 3
-Comments from external evaluator: satisfactory course delivery.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
-D0051,Course Specification - CS141 Programming Fundamentals,Course Specification,CS,CS141,2022/2023,D0051.txt,"Course aims: provide students with the fundamental concepts of Programming Fundamentals.
-Course contents: introduction to Programming Fundamentals; core principles; applications; case studies.
-Facilities required: lecture halls, computer labs, data show.
-Agenda item 3: follow-up of the self-study report for accreditation.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
-D0052,Course Report - CS361 Artificial Intelligence (2022/2023 Spring),Course Report,CS,CS361,2022/2023,D0052.txt,"Number of students registered: 106. Number of students who completed the course: 106.
-Grade distribution: A: 7, A-: 10, B: 12, B+: 12, B-: 14, C: 17, C+: 11, C-: 7, D: 1, D+: 7, F: 8.
-Strengths: student engagement in labs. Areas for improvement: more lab hours.
-Comments from external evaluator: satisfactory course delivery.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
-D0053,Final Exam - IT431 Wireless and Mobile Computing (2022/2023 Spring),Exam Paper,IT,IT431,2022/2023,D0053.txt,"Question 2: explain with an example how computing works. (10 marks)
-Question 3: solve the following problem and justify your answer. (15 marks)
-Model answer and marking scheme are attached for moderation.
-Agenda item 1: review of course reports for the Spring semester 2022/2023.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2022-10-01,synthetic
-D0054,Survey Report - IS221 Project Management (2022/2023 Fall),Survey Report,IS,IS221,2022/2023,D0054.txt,"Highest rated item: The course objectives were clear. Lowest rated item: The workload was appropriate.
-Recommendation: offer extra office hours for weak students.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-The meeting was adjourned; next meeting in one month.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
-D0055,Minutes - Faculty Council (2026-10-01),Meeting Minutes,QA Unit,,2025/2026,D0055.txt,"Agenda item 2: discussion of student survey results and improvement plans.
-Agenda item 3: follow-up of the self-study report for accreditation.
-محضر اجتماع لجنة ضمان الجودة
-Number of students registered: 66. Number of students who completed the course: 66.
-Grade distribution: A: 9, A-: 5, B: 12, B+: 8, B-: 10, C: 6, C+: 5, C-: 5, D+: 2, F: 4.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
-D0056,Course Specification - CS391 Software Engineering,Course Specification,CS,CS391,2021/2022,D0056.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+D0012,Course Report - IT441 Enterprise Architecture (2024/2025 Summer),Course Report,IT,IT441,2024/2025,D0012.txt,"Number of students registered: 19. Number of students who completed the course: 19.
+Pass rate: 95%. Average grade points: 2.47.
+Action plan for the next academic year: add weekly tutorials.
+تقرير مقرر - نسبة النجاح 95%
+Highest rated item: Feedback on my work was timely. Lowest rated item: Labs / tutorials supported the lectures.
 Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Credit hours: 3. Level: 3. Prerequisites: CS211.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
-D0057,Course Report - CS462 Machine Learning (2025/2026 Fall),Course Report,CS,CS462,2025/2026,D0057.txt,"Number of students registered: 12. Number of students who completed the course: 12.
-Pass rate: 92%. Average grade points: 2.42.
-Action plan for the next academic year: introduce a mini project.
-توصيف مقرر: تعلم الاله
-استبيان تقييم المقرر من وجهة نظر الطلاب
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0013,Final Exam - CS342 Automata and Formal Languages (2024/2025 Fall),Exam Paper,CS,CS342,2024/2025,D0013.txt,"Answer all questions. Question 1: define the main concepts of Automata and Formal Languages.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Agenda item 2: discussion of student survey results and improvement plans.
+Action plan for the next academic year: offer extra office hours for weak students.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2025-10-01,synthetic
-D0058,Final Exam - MM331 Field Training (MM) (2023/2024 Fall),Exam Paper,MM,MM331,2023/2024,D0058.txt,"Question 2: explain with an example how (mm) works. (10 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: The course objectives were clear.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
+D0014,Survey Report - MATH102 Mathematics 2 (2020/2021 Summer),Survey Report,MATH,MATH102,2020/2021,D0014.txt,"Student course evaluation survey results for Mathematics 2 (MATH102), Summer 2020/2021.
+Highest rated item: Feedback on my work was timely. Lowest rated item: The course objectives were clear.
+Students' comments were analyzed and shared with the course coordinator.
+Facilities required: lecture halls, computer labs, data show.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2020-10-01,synthetic
+D0015,Minutes - Department Council (2025-04-01),Meeting Minutes,QA Unit,,2024/2025,D0015.txt,"Minutes of the Department Council meeting held on 2025-04-01.
+Agenda item 1: review of course reports for the Summer semester 2024/2025.
+Decision: departments must submit missing course specifications within two weeks.
+Course contents: introduction to Islamic Culture; core principles; applications; case studies.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0016,Course Specification - CS382 Field Training (CS),Course Specification,CS,CS382,2023/2024,D0016.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+توصيف مقرر: تدريب ميدانى علوم حاسب
 Facilities required: lecture halls, computer labs, data show.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0059,Survey Report - IS451 Social Information Systems (2025/2026 Spring),Survey Report,IS,IS451,2025/2026,D0059.txt,"Student course evaluation survey results for Social Information Systems (IS451), Spring 2025/2026.
-Highest rated item: The course objectives were clear. Lowest rated item: Feedback on my work was timely.
-Students' comments were analyzed and shared with the course coordinator.
-Action plan for the next academic year: introduce a mini project.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
-D0060,Minutes - Department Council (2023-04-05),Meeting Minutes,QA Unit,,2023/2024,D0060.txt,"Agenda item 3: follow-up of the self-study report for accreditation.
-Decision: departments must submit missing course specifications within two weeks.
-محضر اجتماع لجنة ضمان الجودة
-The meeting was adjourned; next meeting in one month.
-Question 3: solve the following problem and justify your answer. (15 marks)
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0061,Course Specification - IT251 Data Communications,Course Specification,IT,IT251,2021/2022,D0061.txt,"Course aims: provide students with the fundamental concepts of Data Communications.
-Course contents: introduction to Data Communications; core principles; applications; case studies.
-توصيف مقرر: تراسل بيانات
-Question 2: explain with an example how communications works. (10 marks)
+D0017,Course Report - EE201 Digital Signal Processing (2021/2022 Fall),Course Report,EE,EE201,2021/2022,D0017.txt,"Course report for Digital Signal Processing (EE201), academic year 2021/2022, Fall semester.
+Topics taught versus planned: all planned topics were covered.
+Action plan for the next academic year: add weekly tutorials.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2021-10-01,synthetic
-D0062,Course Report - HUM153 Islamic Culture (2023/2024 Summer),Course Report,HUM,HUM153,2023/2024,D0062.txt,"Course report for Islamic Culture (HUM153), academic year 2023/2024, Summer semester.
-Pass rate: 100%. Average grade points: 2.96.
+D0018,Final Exam - CS341 Visual Programming (2022/2023 Summer),Exam Paper,CS,CS341,2022/2023,D0018.txt,"Answer all questions. Question 1: define the main concepts of Visual Programming.
+Question 2: explain with an example how programming works. (10 marks)
+Model answer and marking scheme are attached for moderation.
+توصيف مقرر: البرمجة المرئية
+Number of students registered: 12. Number of students who completed the course: 12.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
+D0019,Survey Report - EE102 Digital Circuits (2025/2026 Summer),Survey Report,EE,EE102,2025/2026,D0019.txt,"Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Exam committee: course coordinator and second examiner.
+Agenda item 1: review of course reports for the Summer semester 2025/2026.
+Answer all questions. Question 1: define the main concepts of Digital Circuits.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
+D0020,Minutes - Faculty Council (2023-08-12),Meeting Minutes,QA Unit,,2022/2023,D0020.txt,"Agenda item 1: review of course reports for the Spring semester 2022/2023.
+Decision: departments must submit missing course specifications within two weeks.
+محضر اجتماع لجنة ضمان الجودة
+Students' comments were analyzed and shared with the course coordinator.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2022-10-01,synthetic
+D0021,Course Specification - IT411 Information Assurance and Security,Course Specification,IT,IT411,2023/2024,D0021.txt,"Course aims: provide students with the fundamental concepts of Information Assurance and Security.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+توصيف مقرر: ضمان المعلومات وحمايتها
+Facilities required: lecture halls, computer labs, data show.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
+D0022,Course Report - IS452 IS Graduation Project 1 (2022/2023 Fall),Course Report,IS,IS452,2022/2023,D0022.txt,"Course report for IS Graduation Project 1 (IS452), academic year 2022/2023, Fall semester.
+Strengths: student engagement in labs. Areas for improvement: more lab hours.
 Action plan for the next academic year: update the course specification.
 تقرير مقرر - نسبة النجاح 100%
-Students' comments were analyzed and shared with the course coordinator.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0063,Final Exam - CS461 Intelligent Systems (2022/2023 Spring),Exam Paper,CS,CS461,2022/2023,D0063.txt,"Final examination - Intelligent Systems (CS461) - Spring 2022/2023. Time allowed: 2 hours. Total marks: 50.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Model answer and marking scheme are attached for moderation.
-Topics taught versus planned: all planned topics were covered.
-Decision: approve the academic advising plan for students under academic probation.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
-D0064,Survey Report - EE101 Electronics (2022/2023 Fall),Survey Report,EE,EE101,2022/2023,D0064.txt,"Number of respondents: 25. Overall satisfaction: 3.71 out of 5.
-Highest rated item: The instructor explained the material well. Lowest rated item: Labs / tutorials supported the lectures.
-Recommendation: offer extra office hours for weak students.
-Topics taught versus planned: all planned topics were covered.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
-D0065,Minutes - Education and Students Affairs Committee (2024-01-07),Meeting Minutes,QA Unit,,2023/2024,D0065.txt,"Minutes of the Education and Students Affairs Committee meeting held on 2024-01-07.
-Decision: departments must submit missing course specifications within two weeks.
-Decision: approve the academic advising plan for students under academic probation.
-Grade distribution: A: 4, A-: 2, B: 3, B+: 4, C: 4, C+: 5, D: 1, D+: 2, F: 1.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
-D0066,Course Specification - MATH201 Mathematics 3,Course Specification,MATH,MATH201,2021/2022,D0066.txt,"Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Credit hours: 3. Level: 2. Prerequisites: MATH102.
-Course contents: introduction to Mathematics 3; core principles; applications; case studies.
-تقرير مقرر - نسبة النجاح 83%
-Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
-Model answer and marking scheme are attached for moderation.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2021-10-01,synthetic
-D0067,Course Report - IS416 Transaction Processing (2023/2024 Fall),Course Report,IS,IS416,2023/2024,D0067.txt,"Grade distribution: A: 3, A-: 1, B: 1, C+: 2, C-: 2, D+: 1, F: 2.
-تقرير مقرر - نسبة النجاح 83%
-Comments from external evaluator: satisfactory course delivery.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
-D0068,Final Exam - HUM153 Islamic Culture (2023/2024 Summer),Exam Paper,HUM,HUM153,2023/2024,D0068.txt,"Answer all questions. Question 1: define the main concepts of Islamic Culture.
-Question 2: explain with an example how culture works. (10 marks)
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Model answer and marking scheme are attached for moderation.
-Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0069,Survey Report - IS453 IS Graduation Project 2 (2023/2024 Spring),Survey Report,IS,IS453,2023/2024,D0069.txt,"Student course evaluation survey results for IS Graduation Project 2 (IS453), Spring 2023/2024.
-Number of respondents: 12. Overall satisfaction: 4.54 out of 5.
-Highest rated item: The course objectives were clear. Lowest rated item: Course materials and references were useful.
-Students' comments were analyzed and shared with the course coordinator.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2023-10-01,synthetic
-D0070,Minutes - Faculty Council (2026-10-07),Meeting Minutes,QA Unit,,2026/2027,D0070.txt,"Agenda item 1: review of course reports for the Fall semester 2026/2027.
-Decision: approve the academic advising plan for students under academic probation.
-محضر اجتماع لجنة ضمان الجودة
-Number of students registered: 247. Number of students who completed the course: 247.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2026-10-01,synthetic
-D0071,Course Specification - CS481 CS Graduation Project 1,Course Specification,CS,CS481,2024/2025,D0071.txt,"Course aims: provide students with the fundamental concepts of CS Graduation Project 1.
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-توصيف مقرر: مشروع علوم الحاسب 1
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
-D0072,Course Report - CS361 Artificial Intelligence (2021/2022 Spring),Course Report,CS,CS361,2021/2022,D0072.txt,"Course report for Artificial Intelligence (CS361), academic year 2021/2022, Spring semester.
-Number of students registered: 88. Number of students who completed the course: 88.
-Topics taught versus planned: all planned topics were covered.
-تقرير مقرر - نسبة النجاح 92%
-Comments from external evaluator: satisfactory course delivery.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
-D0073,Final Exam - CS321 Operating Systems (2024/2025 Summer),Exam Paper,CS,CS321,2024/2025,D0073.txt,"Answer all questions. Question 1: define the main concepts of Operating Systems.
-Question 2: explain with an example how systems works. (10 marks)
-Question 3: solve the following problem and justify your answer. (15 marks)
-Number of respondents: 16. Overall satisfaction: 3.64 out of 5.
-محضر اجتماع لجنة ضمان الجودة
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2024-10-01,synthetic
-D0074,Survey Report - IS352 Field Training (IS) (2022/2023 Fall),Survey Report,IS,IS352,2022/2023,D0074.txt,"Number of respondents: 24. Overall satisfaction: 4.35 out of 5.
-Highest rated item: Overall, I am satisfied with this course. Lowest rated item: Course materials and references were useful.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Comments from external evaluator: satisfactory course delivery.
+Agenda item 3: follow-up of the self-study report for accreditation.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
-D0075,Minutes - Education and Students Affairs Committee (2025-02-02),Meeting Minutes,QA Unit,,2024/2025,D0075.txt,"Minutes of the Education and Students Affairs Committee meeting held on 2025-02-02.
-Decision: approve the academic advising plan for students under academic probation.
-The meeting was adjourned; next meeting in one month.
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
-D0076,Course Specification - HUM142 Privacy and Civil Liberties,Course Specification,HUM,HUM142,2022/2023,D0076.txt,"Course aims: provide students with the fundamental concepts of Privacy and Civil Liberties.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Credit hours: 1. Level: 1. Prerequisites: none.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Pass rate: 98%. Average grade points: 3.07.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2022-10-01,synthetic
-D0077,Course Report - CE421 Advanced Computer Architecture (2023/2024 Spring),Course Report,CE,CE421,2023/2024,D0077.txt,"Number of students registered: 19. Number of students who completed the course: 19.
-Pass rate: 84%. Average grade points: 2.18.
-Strengths: student engagement in labs. Areas for improvement: more practical examples.
-Action plan for the next academic year: add weekly tutorials.
-Number of respondents: 10. Overall satisfaction: 3.59 out of 5.
-Decision: departments must submit missing course specifications within two weeks.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2023-10-01,synthetic
-D0078,Final Exam - HUM112 English Language 2 (2025/2026 Spring),Exam Paper,HUM,HUM112,2025/2026,D0078.txt,"Final examination - English Language 2 (HUM112) - Spring 2025/2026. Time allowed: 2 hours. Total marks: 50.
-Question 2: explain with an example how 2 works. (10 marks)
+D0023,Final Exam - IT452 Networked Embedded Systems (2023/2024 Fall),Exam Paper,IT,IT452,2023/2024,D0023.txt,"Final examination - Networked Embedded Systems (IT452) - Fall 2023/2024. Time allowed: 2 hours. Total marks: 50.
+Question 2: explain with an example how systems works. (10 marks)
 امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
-D0079,Survey Report - HUM231 Business Administration (2024/2025 Summer),Survey Report,HUM,HUM231,2024/2025,D0079.txt,"Highest rated item: Assessment was fair and matched the content. Lowest rated item: The workload was appropriate.
-Students' comments were analyzed and shared with the course coordinator.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Topics taught versus planned: all planned topics were covered.
+Strengths: student engagement in labs. Areas for improvement: more lab hours.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2024-10-01,synthetic
-D0080,Minutes - Department Council (2021-12-21),Meeting Minutes,QA Unit,,2020/2021,D0080.txt,"Decision: departments must submit missing course specifications within two weeks.
-محضر اجتماع لجنة ضمان الجودة
-The meeting was adjourned; next meeting in one month.
-Question 3: solve the following problem and justify your answer. (15 marks)
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2020-10-01,synthetic
-D0081,Course Specification - IS212 Database Systems,Course Specification,IS,IS212,2024/2025,D0081.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Course contents: introduction to Database Systems; core principles; applications; case studies.
-Facilities required: lecture halls, computer labs, data show.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
-D0082,Course Report - CS452 Computer Vision (2024/2025 Spring),Course Report,CS,CS452,2024/2025,D0082.txt,"Course report for Computer Vision (CS452), academic year 2024/2025, Spring semester.
-Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
-تقرير مقرر - نسبة النجاح 96%
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
+D0024,Survey Report - CS391 Software Engineering (2025/2026 Summer),Survey Report,CS,CS391,2025/2026,D0024.txt,"Highest rated item: Course materials and references were useful. Lowest rated item: The instructor explained the material well.
+Students' comments were analyzed and shared with the course coordinator.
+Recommendation: review the assessment rubric.
+List of references: course notes, essential textbooks, recommended books and periodicals.
 Comments from external evaluator: satisfactory course delivery.
-Answer all questions. Question 1: define the main concepts of Computer Vision.
-Students' comments were analyzed and shared with the course coordinator.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2024-10-01,synthetic
-D0083,Final Exam - IT432 Network Programming (2025/2026 Spring),Exam Paper,IT,IT432,2025/2026,D0083.txt,"Answer all questions. Question 1: define the main concepts of Network Programming.
-Question 2: explain with an example how programming works. (10 marks)
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Highest rated item: Course materials and references were useful. Lowest rated item: Overall, I am satisfied with this course.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
-D0084,Survey Report - EE201 Digital Signal Processing (2022/2023 Spring),Survey Report,EE,EE201,2022/2023,D0084.txt,"Student course evaluation survey results for Digital Signal Processing (EE201), Spring 2022/2023.
-Recommendation: add weekly tutorials.
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Facilities required: lecture halls, computer labs, data show.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2022-10-01,synthetic
-D0085,Minutes - Education and Students Affairs Committee (2024-09-23),Meeting Minutes,QA Unit,,2023/2024,D0085.txt,"Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-Decision: departments must submit missing course specifications within two weeks.
-Decision: approve the academic advising plan for students under academic probation.
-Course contents: introduction to Privacy and Civil Liberties; core principles; applications; case studies.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0086,Course Specification - MATH102 Mathematics 2,Course Specification,MATH,MATH102,2021/2022,D0086.txt,"Course aims: provide students with the fundamental concepts of Mathematics 2.
-Credit hours: 3. Level: 1. Prerequisites: MATH101.
-Facilities required: lecture halls, computer labs, data show.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Answer all questions. Question 1: define the main concepts of Mathematics 2.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2021-10-01,synthetic
-D0087,Course Report - IS411 Advanced Databases (2025/2026 Fall),Course Report,IS,IS411,2025/2026,D0087.txt,"Number of students registered: 169. Number of students who completed the course: 169.
-Pass rate: 95%. Average grade points: 2.47.
-Topics taught versus planned: all planned topics were covered.
-تقرير مقرر - نسبة النجاح 95%
-Decision: approve the academic advising plan for students under academic probation.
+D0025,Minutes - Quality Assurance Committee (2024-12-24),Meeting Minutes,QA Unit,,2024/2025,D0025.txt,"Minutes of the Quality Assurance Committee meeting held on 2024-12-24.
+محضر اجتماع لجنة ضمان الجودة
+Action plan for the next academic year: offer extra office hours for weak students.
+Course contents: introduction to Project Management; core principles; applications; case studies.
+Action plan for the next academic year: offer extra office hours for weak students.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0026,Course Specification - EE101 Electronics,Course Specification,EE,EE101,2025/2026,D0026.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
 List of references: course notes, essential textbooks, recommended books and periodicals.
+Facilities required: lecture halls, computer labs, data show.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
+D0027,Course Report - CS201 Discrete Structures (2021/2022 Fall),Course Report,CS,CS201,2021/2022,D0027.txt,"Number of students registered: 236. Number of students who completed the course: 236.
+Grade distribution: A: 12, A-: 8, B: 25, B+: 11, B-: 31, C: 27, C+: 34, C-: 34, D: 11, D+: 18, F: 25.
+Action plan for the next academic year: update the course specification.
+Highest rated item: The instructor explained the material well. Lowest rated item: The course objectives were clear.
+Highest rated item: The instructor explained the material well. Lowest rated item: The course objectives were clear.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2021-10-01,synthetic
+D0028,Final Exam - IS212 Database Systems (2021/2022 Summer),Exam Paper,IS,IS212,2021/2022,D0028.txt,"Question 2: explain with an example how systems works. (10 marks)
+Exam committee: course coordinator and second examiner.
+Recommendation: add weekly tutorials.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
+D0029,Survey Report - IS212 Database Systems (2020/2021 Spring),Survey Report,IS,IS212,2020/2021,D0029.txt,"Student course evaluation survey results for Database Systems (IS212), Spring 2020/2021.
+Highest rated item: Assessment was fair and matched the content. Lowest rated item: The workload was appropriate.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Model answer and marking scheme are attached for moderation.
+تقرير مقرر - نسبة النجاح 95%
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2025-10-01,synthetic
-D0088,Final Exam - IS221 Project Management (2024/2025 Summer),Exam Paper,IS,IS221,2024/2025,D0088.txt,"Answer all questions. Question 1: define the main concepts of Project Management.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2020-10-01,synthetic
+D0030,Minutes - Department Council (2022-02-18),Meeting Minutes,QA Unit,,2021/2022,D0030.txt,"Minutes of the Department Council meeting held on 2022-02-18.
+Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Decision: departments must submit missing course specifications within two weeks.
+Strengths: student engagement in labs. Areas for improvement: more practical examples.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
+D0031,Course Specification - IT471 E-Commerce,Course Specification,IT,IT471,2025/2026,D0031.txt,"Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+List of references: course notes, essential textbooks, recommended books and periodicals.
+Number of students registered: 98. Number of students who completed the course: 98.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
+D0032,Course Report - IS221 Project Management (2026/2027 Fall),Course Report,IS,IS221,2026/2027,D0032.txt,"Course report for Project Management (IS221), academic year 2026/2027, Fall semester.
+Number of students registered: 231. Number of students who completed the course: 231.
+Pass rate: 94%. Average grade points: 2.67.
+Comments from external evaluator: satisfactory course delivery.
+Agenda item 2: discussion of student survey results and improvement plans.
+Decision: departments must submit missing course specifications within two weeks.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2026-10-01,synthetic
+D0033,Final Exam - HUM152 History of Computing (2025/2026 Fall),Exam Paper,HUM,HUM152,2025/2026,D0033.txt,"Question 3: solve the following problem and justify your answer. (15 marks)
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Exam committee: course coordinator and second examiner.
+The meeting was adjourned; next meeting in one month.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
+D0034,Survey Report - MATH102 Mathematics 2 (2020/2021 Fall),Survey Report,MATH,MATH102,2020/2021,D0034.txt,"Student course evaluation survey results for Mathematics 2 (MATH102), Fall 2020/2021.
+Number of respondents: 22. Overall satisfaction: 2.69 out of 5.
+Students' comments were analyzed and shared with the course coordinator.
+Number of students registered: 47. Number of students who completed the course: 47.
 Question 3: solve the following problem and justify your answer. (15 marks)
-Grade distribution: A: 3, A-: 4, B+: 3, B-: 3, C+: 2, F: 2.
-Highest rated item: The course objectives were clear. Lowest rated item: Overall, I am satisfied with this course.
-Pass rate: 88%. Average grade points: 2.91.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2020-10-01,synthetic
+D0035,Minutes - Education and Students Affairs Committee (2022-11-16),Meeting Minutes,QA Unit,,2022/2023,D0035.txt,"Minutes of the Education and Students Affairs Committee meeting held on 2022-11-16.
+Decision: departments must submit missing course specifications within two weeks.
+محضر اجتماع لجنة ضمان الجودة
+Students' comments were analyzed and shared with the course coordinator.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
+D0036,Course Specification - CS451 Computer Animation,Course Specification,CS,CS451,2024/2025,D0036.txt,"Course aims: provide students with the fundamental concepts of Computer Animation.
+Course contents: introduction to Computer Animation; core principles; applications; case studies.
+Facilities required: lecture halls, computer labs, data show.
+Strengths: student engagement in labs. Areas for improvement: more practical examples.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0037,Course Report - EE101 Electronics (2023/2024 Summer),Course Report,EE,EE101,2023/2024,D0037.txt,"Number of students registered: 17. Number of students who completed the course: 17.
+Pass rate: 100%. Average grade points: 2.38.
+Grade distribution: A: 2, A-: 1, B: 1, B-: 2, C: 3, C+: 3, C-: 3, D: 1, D+: 1.
+Action plan for the next academic year: update the course specification.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
+D0038,Final Exam - MATH102 Mathematics 2 (2024/2025 Fall),Exam Paper,MATH,MATH102,2024/2025,D0038.txt,"Final examination - Mathematics 2 (MATH102) - Fall 2024/2025. Time allowed: 2 hours. Total marks: 50.
+Question 2: explain with an example how 2 works. (10 marks)
+Action plan for the next academic year: offer extra office hours for weak students.
+Agenda item 2: discussion of student survey results and improvement plans.
+Strengths: student engagement in labs. Areas for improvement: updating the references.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0039,Survey Report - EE102 Digital Circuits (2024/2025 Summer),Survey Report,EE,EE102,2024/2025,D0039.txt,"Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: Assessment was fair and matched the content.
+Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Recommendation: offer extra office hours for weak students.
+Answer all questions. Question 1: define the main concepts of Digital Circuits.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0040,Minutes - Education and Students Affairs Committee (2025-02-26),Meeting Minutes,QA Unit,,2025/2026,D0040.txt,"Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Agenda item 1: review of course reports for the Fall semester 2025/2026.
+Agenda item 2: discussion of student survey results and improvement plans.
+توصيف مقرر: نظم معلومات شبكية
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
+D0041,Course Specification - CS351 Computer Graphics,Course Specification,CS,CS351,2024/2025,D0041.txt,"Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Credit hours: 3. Level: 3. Prerequisites: CS201, IT101.
+Course contents: introduction to Computer Graphics; core principles; applications; case studies.
+Action plan for the next academic year: offer extra office hours for weak students.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0042,Course Report - PHYS101 Physics 1 (2020/2021 Spring),Course Report,PHYS,PHYS101,2020/2021,D0042.txt,"Pass rate: 97%. Average grade points: 2.21.
+Grade distribution: A: 1, A-: 3, B: 3, B+: 1, B-: 4, C: 5, C+: 2, C-: 10, D+: 4, F: 1.
+تقرير مقرر - نسبة النجاح 97%
+Number of respondents: 18. Overall satisfaction: 2.91 out of 5.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2020-10-01,synthetic
+D0043,"Final Exam - IS342 IS Strategy, Management and Acquisition (2023/2024 Spring)",Exam Paper,IS,IS342,2023/2024,D0043.txt,"Answer all questions. Question 1: define the main concepts of IS Strategy, Management and Acquisition.
+Question 3: solve the following problem and justify your answer. (15 marks)
+Exam committee: course coordinator and second examiner.
+تقرير مقرر - نسبة النجاح 92%
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
+D0044,Survey Report - HUM132 Interpersonal Communication (2021/2022 Spring),Survey Report,HUM,HUM132,2021/2022,D0044.txt,"Number of respondents: 25. Overall satisfaction: 3.84 out of 5.
+Students' comments were analyzed and shared with the course coordinator.
+Model answer and marking scheme are attached for moderation.
+Agenda item 3: follow-up of the self-study report for accreditation.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
+D0045,Minutes - Faculty Council (2022-11-13),Meeting Minutes,QA Unit,,2021/2022,D0045.txt,"Minutes of the Faculty Council meeting held on 2022-11-13.
+Agenda item 2: discussion of student survey results and improvement plans.
+Decision: departments must submit missing course specifications within two weeks.
+Number of respondents: 25. Overall satisfaction: 3.61 out of 5.
+Action plan for the next academic year: offer extra office hours for weak students.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2021-10-01,synthetic
+D0046,Course Specification - IS451 Social Information Systems,Course Specification,IS,IS451,2025/2026,D0046.txt,"Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 3. Level: 4. Prerequisites: IS413.
+Course contents: introduction to Social Information Systems; core principles; applications; case studies.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+محضر اجتماع لجنة ضمان الجودة
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
+D0047,Course Report - HUM153 Islamic Culture (2024/2025 Fall),Course Report,HUM,HUM153,2024/2025,D0047.txt,"Number of students registered: 245. Number of students who completed the course: 245.
+Action plan for the next academic year: add weekly tutorials.
+Comments from external evaluator: satisfactory course delivery.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Recommendation: add weekly tutorials.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2024-10-01,synthetic
+D0048,Final Exam - IT351 Computer Networks (2023/2024 Summer),Exam Paper,IT,IT351,2023/2024,D0048.txt,"امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Model answer and marking scheme are attached for moderation.
+Topics taught versus planned: all planned topics were covered.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
+D0049,Survey Report - CS482 CS Graduation Project 2 (2024/2025 Summer),Survey Report,CS,CS482,2024/2025,D0049.txt,"Number of respondents: 3. Overall satisfaction: 4.54 out of 5.
+Highest rated item: The course objectives were clear. Lowest rated item: The instructor explained the material well.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
 Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
-D0089,Survey Report - MM422 Fundamentals of 2D Animation (2023/2024 Fall),Survey Report,MM,MM422,2023/2024,D0089.txt,"Student course evaluation survey results for Fundamentals of 2D Animation (MM422), Fall 2023/2024.
-Students' comments were analyzed and shared with the course coordinator.
-Recommendation: introduce a mini project.
-Question 2: explain with an example how animation works. (10 marks)
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.",2023-10-01,synthetic
-D0090,Minutes - Faculty Council (2023-02-15),Meeting Minutes,QA Unit,,2023/2024,D0090.txt,"Agenda item 1: review of course reports for the Fall semester 2023/2024.
-Agenda item 3: follow-up of the self-study report for accreditation.
-The meeting was adjourned; next meeting in one month.
+D0050,Minutes - Department Council (2026-08-03),Meeting Minutes,QA Unit,,2025/2026,D0050.txt,"Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Agenda item 2: discussion of student survey results and improvement plans.
+Decision: departments must submit missing course specifications within two weeks.
+Decision: approve the academic advising plan for students under academic probation.
 Exam committee: course coordinator and second examiner.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
+D0051,Course Specification - HUM152 History of Computing,Course Specification,HUM,HUM152,2024/2025,D0051.txt,"Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 2. Level: 1. Prerequisites: none.
+Facilities required: lecture halls, computer labs, data show.
+Exam committee: course coordinator and second examiner.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0052,Course Report - HUM111 English Language 1 (2020/2021 Fall),Course Report,HUM,HUM111,2020/2021,D0052.txt,"Course report for English Language 1 (HUM111), academic year 2020/2021, Fall semester.
+Grade distribution: A: 55, A-: 22, B: 35, B+: 48, B-: 30, C: 18, C+: 22, C-: 8, D: 1, D+: 7, F: 10.
+Comments from external evaluator: satisfactory course delivery.
+Credit hours: 2. Level: 1. Prerequisites: none.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2020-10-01,synthetic
+D0053,Final Exam - CS451 Computer Animation (2023/2024 Fall),Exam Paper,CS,CS451,2023/2024,D0053.txt,"Final examination - Computer Animation (CS451) - Fall 2023/2024. Time allowed: 2 hours. Total marks: 50.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Model answer and marking scheme are attached for moderation.
+Exam committee: course coordinator and second examiner.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
+D0054,Survey Report - IS352 Field Training (IS) (2022/2023 Fall),Survey Report,IS,IS352,2022/2023,D0054.txt,"Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Decision: departments must submit missing course specifications within two weeks.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
+D0055,Minutes - Quality Assurance Committee (2023-06-18),Meeting Minutes,QA Unit,,2023/2024,D0055.txt,"Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Agenda item 2: discussion of student survey results and improvement plans.
+Decision: departments must submit missing course specifications within two weeks.
+Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
+D0056,Course Specification - EE101 Electronics,Course Specification,EE,EE101,2019/2020,D0056.txt,"Course aims: provide students with the fundamental concepts of Electronics.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+توصيف مقرر: الالكترونيات
+Facilities required: lecture halls, computer labs, data show.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2019-10-01,synthetic
+D0057,Course Report - HUM111 English Language 1 (2023/2024 Fall),Course Report,HUM,HUM111,2023/2024,D0057.txt,"Pass rate: 96%. Average grade points: 2.95.
+Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
+Comments from external evaluator: satisfactory course delivery.
+Question 3: solve the following problem and justify your answer. (15 marks)
+توصيف مقرر: لغة انجيلزية 1
+Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
+D0058,Final Exam - HUM154 Scientific Thinking (2019/2020 Fall),Exam Paper,HUM,HUM154,2019/2020,D0058.txt,"Answer all questions. Question 1: define the main concepts of Scientific Thinking.
+Question 2: explain with an example how thinking works. (10 marks)
+Question 3: solve the following problem and justify your answer. (15 marks)
+Exam committee: course coordinator and second examiner.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2019-10-01,synthetic
+D0059,Survey Report - IS452 IS Graduation Project 1 (2023/2024 Fall),Survey Report,IS,IS452,2023/2024,D0059.txt,"Student course evaluation survey results for IS Graduation Project 1 (IS452), Fall 2023/2024.
+Number of respondents: 25. Overall satisfaction: 4.15 out of 5.
+استبيان تقييم المقرر من وجهة نظر الطلاب
 Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0091,Course Specification - MM411 Virtual Reality,Course Specification,MM,MM411,2026/2027,D0091.txt,"Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Course contents: introduction to Virtual Reality; core principles; applications; case studies.
-توصيف مقرر: الواقع الافتراضى
-Grade distribution: A: 9, A-: 9, B: 10, B+: 14, B-: 16, C: 23, C+: 18, C-: 8, D: 7, D+: 7, F: 5.
+D0060,Minutes - Department Council (2025-03-22),Meeting Minutes,QA Unit,,2024/2025,D0060.txt,"Agenda item 2: discussion of student survey results and improvement plans.
+Decision: departments must submit missing course specifications within two weeks.
+محضر اجتماع لجنة ضمان الجودة
+Students' comments were analyzed and shared with the course coordinator.
+توصيف مقرر: نظم المعلومات الاجتماعية
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
+D0061,Course Specification - CS342 Automata and Formal Languages,Course Specification,CS,CS342,2023/2024,D0061.txt,"Course aims: provide students with the fundamental concepts of Automata and Formal Languages.
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Credit hours: 3. Level: 3. Prerequisites: CS141, CS201.
+توصيف مقرر: نظرية الاليات واللغات
+محضر اجتماع لجنة ضمان الجودة
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
+D0062,Course Report - IS413 Web Information Systems (2026/2027 Fall),Course Report,IS,IS413,2026/2027,D0062.txt,"Pass rate: 98%. Average grade points: 2.53.
+Strengths: student engagement in labs. Areas for improvement: more lab hours.
+Action plan for the next academic year: add weekly tutorials.
+Comments from external evaluator: satisfactory course delivery.
+Decision: departments must submit missing course specifications within two weeks.
+Recommendation: add weekly tutorials.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2026-10-01,synthetic
+D0063,Final Exam - CS421 Advanced Operating Systems (2026/2027 Fall),Exam Paper,CS,CS421,2026/2027,D0063.txt,"Question 2: explain with an example how systems works. (10 marks)
 Question 3: solve the following problem and justify your answer. (15 marks)
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Number of respondents: 5. Overall satisfaction: 3.27 out of 5.
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2026-10-01,synthetic
+D0064,Survey Report - EE101 Electronics (2022/2023 Summer),Survey Report,EE,EE101,2022/2023,D0064.txt,"Highest rated item: The instructor explained the material well. Lowest rated item: Assessment was fair and matched the content.
+Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Recommendation: update the course specification.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
+D0065,Minutes - Education and Students Affairs Committee (2021-01-22),Meeting Minutes,QA Unit,,2021/2022,D0065.txt,"Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Agenda item 2: discussion of student survey results and improvement plans.
+Decision: approve the academic advising plan for students under academic probation.
+محضر اجتماع لجنة ضمان الجودة
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
+D0066,Course Specification - IS416 Transaction Processing,Course Specification,IS,IS416,2025/2026,D0066.txt,"Course contents: introduction to Transaction Processing; core principles; applications; case studies.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+Facilities required: lecture halls, computer labs, data show.
+Question 2: explain with an example how processing works. (10 marks)
+Number of respondents: 5. Overall satisfaction: 3.30 out of 5.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
+D0067,Course Report - IT351 Computer Networks (2024/2025 Summer),Course Report,IT,IT351,2024/2025,D0067.txt,"Number of students registered: 31. Number of students who completed the course: 31.
+Topics taught versus planned: all planned topics were covered.
+Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0068,Final Exam - IT471 E-Commerce (2021/2022 Spring),Exam Paper,IT,IT471,2021/2022,D0068.txt,"Final examination - E-Commerce (IT471) - Spring 2021/2022. Time allowed: 2 hours. Total marks: 50.
+Answer all questions. Question 1: define the main concepts of E-Commerce.
+Exam committee: course coordinator and second examiner.
+Agenda item 3: follow-up of the self-study report for accreditation.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
+D0069,Survey Report - CS462 Machine Learning (2026/2027 Fall),Survey Report,CS,CS462,2026/2027,D0069.txt,"Student course evaluation survey results for Machine Learning (CS462), Fall 2026/2027.
+Students' comments were analyzed and shared with the course coordinator.
+Comments from external evaluator: satisfactory course delivery.
+Exam committee: course coordinator and second examiner.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.",2026-10-01,synthetic
-D0092,Course Report - MM421 3D Imaging and Geometric Processing (2025/2026 Spring),Course Report,MM,MM421,2025/2026,D0092.txt,"Course report for 3D Imaging and Geometric Processing (MM421), academic year 2025/2026, Spring semester.
-تقرير مقرر - نسبة النجاح 95%
-Comments from external evaluator: satisfactory course delivery.
-Question 3: solve the following problem and justify your answer. (15 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Decision: departments must submit missing course specifications within two weeks.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
-D0093,Final Exam - CS482 CS Graduation Project 2 (2023/2024 Spring),Exam Paper,CS,CS482,2023/2024,D0093.txt,"Answer all questions. Question 1: define the main concepts of CS Graduation Project 2.
-Question 3: solve the following problem and justify your answer. (15 marks)
-Strengths: student engagement in labs. Areas for improvement: more lab hours.
+D0070,Minutes - Education and Students Affairs Committee (2024-02-15),Meeting Minutes,QA Unit,,2023/2024,D0070.txt,"Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
 Agenda item 1: review of course reports for the Spring semester 2023/2024.
-Credit hours: 3. Level: 4. Prerequisites: CS381, IS221.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0094,Survey Report - PHYS101 Physics 1 (2019/2020 Fall),Survey Report,PHYS,PHYS101,2019/2020,D0094.txt,"Student course evaluation survey results for Physics 1 (PHYS101), Fall 2019/2020.
-Number of respondents: 25. Overall satisfaction: 3.48 out of 5.
-Highest rated item: The course objectives were clear. Lowest rated item: Overall, I am satisfied with this course.
-Decision: departments must submit missing course specifications within two weeks.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2019-10-01,synthetic
-D0095,Minutes - Quality Assurance Committee (2026-02-03),Meeting Minutes,QA Unit,,2026/2027,D0095.txt,"Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-Agenda item 2: discussion of student survey results and improvement plans.
 Agenda item 3: follow-up of the self-study report for accreditation.
-Decision: departments must submit missing course specifications within two weeks.
-Comments from external evaluator: satisfactory course delivery.
+Students' comments were analyzed and shared with the course coordinator.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2026-10-01,synthetic
-D0096,Course Specification - CE421 Advanced Computer Architecture,Course Specification,CE,CE421,2025/2026,D0096.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Credit hours: 3. Level: 4. Prerequisites: CE221.
-Course contents: introduction to Advanced Computer Architecture; core principles; applications; case studies.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Agenda item 1: review of course reports for the Fall semester 2025/2026.
+Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
+D0071,Course Specification - CS442 Programming Language Design,Course Specification,CS,CS442,2024/2025,D0071.txt,"List of references: course notes, essential textbooks, recommended books and periodicals.
+توصيف مقرر: تصميم لغات البرمجة
+Facilities required: lecture halls, computer labs, data show.
+Number of students registered: 16. Number of students who completed the course: 16.
 Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
-D0097,Course Report - EE101 Electronics (2019/2020 Fall),Course Report,EE,EE101,2019/2020,D0097.txt,"Number of students registered: 240. Number of students who completed the course: 240.
-Topics taught versus planned: all planned topics were covered.
-Strengths: student engagement in labs. Areas for improvement: more practical examples.
-Comments from external evaluator: satisfactory course delivery.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2019-10-01,synthetic
-D0098,Final Exam - CS463 Pattern Recognition (2023/2024 Spring),Exam Paper,CS,CS463,2023/2024,D0098.txt,"Final examination - Pattern Recognition (CS463) - Spring 2023/2024. Time allowed: 2 hours. Total marks: 50.
-Question 2: explain with an example how recognition works. (10 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-محضر اجتماع لجنة ضمان الجودة
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
-D0099,Survey Report - HUM241 Computers and Ethics (2020/2021 Summer),Survey Report,HUM,HUM241,2020/2021,D0099.txt,"Student course evaluation survey results for Computers and Ethics (HUM241), Summer 2020/2021.
-Highest rated item: Feedback on my work was timely. Lowest rated item: The instructor explained the material well.
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0072,Course Report - HUM154 Scientific Thinking (2020/2021 Fall),Course Report,HUM,HUM154,2020/2021,D0072.txt,"Course report for Scientific Thinking (HUM154), academic year 2020/2021, Fall semester.
+Grade distribution: A: 48, A-: 23, B: 40, B+: 37, B-: 33, C: 20, C+: 32, C-: 4, D+: 3, F: 8.
+تقرير مقرر - نسبة النجاح 97%
 استبيان تقييم المقرر من وجهة نظر الطلاب
-Comments from external evaluator: satisfactory course delivery.
+Facilities required: lecture halls, computer labs, data show.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).",2020-10-01,synthetic
-D0100,Minutes - Faculty Council (2019-05-17),Meeting Minutes,QA Unit,,2019/2020,D0100.txt,"Agenda item 1: review of course reports for the Fall semester 2019/2020.
-Decision: approve the academic advising plan for students under academic probation.
-محضر اجتماع لجنة ضمان الجودة
-Strengths: student engagement in labs. Areas for improvement: more lab hours.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2019-10-01,synthetic
-D0101,Course Specification - CE422 Embedded Systems,Course Specification,CE,CE422,2022/2023,D0101.txt,"Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Credit hours: 3. Level: 4. Prerequisites: CE221.
-Course contents: introduction to Embedded Systems; core principles; applications; case studies.
-Strengths: student engagement in labs. Areas for improvement: updating the references.
+D0073,Final Exam - IS411 Advanced Databases (2024/2025 Fall),Exam Paper,IS,IS411,2024/2025,D0073.txt,"Answer all questions. Question 1: define the main concepts of Advanced Databases.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Number of students registered: 160. Number of students who completed the course: 160.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+Agenda item 1: review of course reports for the Fall semester 2024/2025.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0074,Survey Report - IS416 Transaction Processing (2023/2024 Fall),Survey Report,IS,IS416,2023/2024,D0074.txt,"Student course evaluation survey results for Transaction Processing (IS416), Fall 2023/2024.
 Highest rated item: Assessment was fair and matched the content. Lowest rated item: The course objectives were clear.
-Agenda item 3: follow-up of the self-study report for accreditation.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
-D0102,Course Report - MATH102 Mathematics 2 (2024/2025 Spring),Course Report,MATH,MATH102,2024/2025,D0102.txt,"Number of students registered: 232. Number of students who completed the course: 232.
-Grade distribution: A: 24, A-: 16, B: 17, B+: 20, B-: 19, C: 24, C+: 32, C-: 20, D: 11, D+: 23, F: 26.
-تقرير مقرر - نسبة النجاح 89%
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Highest rated item: Feedback on my work was timely. Lowest rated item: The course objectives were clear.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
-D0103,Final Exam - CS311 Analysis and Design of Algorithms (2024/2025 Spring),Exam Paper,CS,CS311,2024/2025,D0103.txt,"Question 2: explain with an example how algorithms works. (10 marks)
-Question 3: solve the following problem and justify your answer. (15 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
-D0104,Survey Report - PHYS102 Physics 2 (2019/2020 Spring),Survey Report,PHYS,PHYS102,2019/2020,D0104.txt,"Student course evaluation survey results for Physics 2 (PHYS102), Spring 2019/2020.
-Highest rated item: The workload was appropriate. Lowest rated item: Feedback on my work was timely.
-Grade distribution: A: 21, A-: 12, B: 23, B+: 15, B-: 28, C: 34, C+: 34, C-: 17, D: 10, D+: 13, F: 23.
-Decision: departments must submit missing course specifications within two weeks.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2019-10-01,synthetic
-D0105,Minutes - Quality Assurance Committee (2025-08-24),Meeting Minutes,QA Unit,,2024/2025,D0105.txt,"Minutes of the Quality Assurance Committee meeting held on 2025-08-24.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-Agenda item 2: discussion of student survey results and improvement plans.
-Model answer and marking scheme are attached for moderation.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
-D0106,Course Specification - CS441 Compiler Construction,Course Specification,CS,CS441,2023/2024,D0106.txt,"Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Course contents: introduction to Compiler Construction; core principles; applications; case studies.
-توصيف مقرر: بناء المترجمات
-Facilities required: lecture halls, computer labs, data show.
-Answer all questions. Question 1: define the main concepts of Compiler Construction.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
-D0107,Course Report - MATH201 Mathematics 3 (2023/2024 Spring),Course Report,MATH,MATH201,2023/2024,D0107.txt,"Course report for Mathematics 3 (MATH201), academic year 2023/2024, Spring semester.
-Number of students registered: 125. Number of students who completed the course: 125.
-Pass rate: 80%. Average grade points: 1.90.
-Grade distribution: A: 13, A-: 4, B: 6, B+: 6, B-: 13, C: 12, C+: 12, C-: 11, D: 9, D+: 14, F: 25.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-محضر اجتماع لجنة ضمان الجودة
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0108,Final Exam - EE101 Electronics (2022/2023 Fall),Exam Paper,EE,EE101,2022/2023,D0108.txt,"Answer all questions. Question 1: define the main concepts of Electronics.
-Question 3: solve the following problem and justify your answer. (15 marks)
-Exam committee: course coordinator and second examiner.
-Agenda item 1: review of course reports for the Fall semester 2022/2023.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
-D0109,Survey Report - MATH101 Mathematics 1 (2023/2024 Spring),Survey Report,MATH,MATH101,2023/2024,D0109.txt,"Number of respondents: 15. Overall satisfaction: 2.94 out of 5.
-Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: Feedback on my work was timely.
-Recommendation: introduce a mini project.
-Agenda item 2: discussion of student survey results and improvement plans.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0110,Minutes - Quality Assurance Committee (2022-01-17),Meeting Minutes,QA Unit,,2021/2022,D0110.txt,"Minutes of the Quality Assurance Committee meeting held on 2022-01-17.
-Agenda item 1: review of course reports for the Spring semester 2021/2022.
-Agenda item 2: discussion of student survey results and improvement plans.
-The meeting was adjourned; next meeting in one month.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
-D0111,Course Specification - CE422 Embedded Systems,Course Specification,CE,CE422,2024/2025,D0111.txt,"Course aims: provide students with the fundamental concepts of Embedded Systems.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-List of references: course notes, essential textbooks, recommended books and periodicals.
-توصيف مقرر: الانظمة المدمجة
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
-D0112,Course Report - IT471 E-Commerce (2023/2024 Spring),Course Report,IT,IT471,2023/2024,D0112.txt,"Pass rate: 92%. Average grade points: 2.67.
-Topics taught versus planned: all planned topics were covered.
-Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
-Decision: approve the academic advising plan for students under academic probation.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
-D0113,Final Exam - HUM152 History of Computing (2021/2022 Spring),Exam Paper,HUM,HUM152,2021/2022,D0113.txt,"Answer all questions. Question 1: define the main concepts of History of Computing.
-Question 2: explain with an example how computing works. (10 marks)
-Exam committee: course coordinator and second examiner.
-تقرير مقرر - نسبة النجاح 94%
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
-D0114,Survey Report - PHYS101 Physics 1 (2021/2022 Spring),Survey Report,PHYS,PHYS101,2021/2022,D0114.txt,"Highest rated item: Assessment was fair and matched the content. Lowest rated item: Overall, I am satisfied with this course.
+Students' comments were analyzed and shared with the course coordinator.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-تقرير مقرر - نسبة النجاح 93%
-Agenda item 3: follow-up of the self-study report for accreditation.
-Model answer and marking scheme are attached for moderation.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
-D0115,Minutes - Education and Students Affairs Committee (2024-02-09),Meeting Minutes,QA Unit,,2024/2025,D0115.txt,"Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-Agenda item 2: discussion of student survey results and improvement plans.
-Agenda item 3: follow-up of the self-study report for accreditation.
+Topics taught versus planned: all planned topics were covered.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
+D0075,Minutes - Department Council (2020-11-19),Meeting Minutes,QA Unit,,2019/2020,D0075.txt,"Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Agenda item 1: review of course reports for the Summer semester 2019/2020.
+Decision: approve the academic advising plan for students under academic probation.
 The meeting was adjourned; next meeting in one month.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2019-10-01,synthetic
+D0076,Course Specification - MATH201 Mathematics 3,Course Specification,MATH,MATH201,2024/2025,D0076.txt,"Credit hours: 3. Level: 2. Prerequisites: MATH102.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+توصيف مقرر: رياضة 3
+Action plan for the next academic year: introduce a mini project.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
+D0077,Course Report - HUM141 Computer Law (2024/2025 Fall),Course Report,HUM,HUM141,2024/2025,D0077.txt,"Grade distribution: A: 1, A-: 2, B: 4, B+: 3, B-: 1, C: 2, C+: 2, F: 1.
+Topics taught versus planned: all planned topics were covered.
+تقرير مقرر - نسبة النجاح 94%
+Model answer and marking scheme are attached for moderation.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2024-10-01,synthetic
+D0078,Final Exam - IT251 Data Communications (2026/2027 Fall),Exam Paper,IT,IT251,2026/2027,D0078.txt,"Answer all questions. Question 1: define the main concepts of Data Communications.
+Question 2: explain with an example how communications works. (10 marks)
+Question 3: solve the following problem and justify your answer. (15 marks)
+Agenda item 3: follow-up of the self-study report for accreditation.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2026-10-01,synthetic
+D0079,Survey Report - IT441 Enterprise Architecture (2025/2026 Fall),Survey Report,IT,IT441,2025/2026,D0079.txt,"Student course evaluation survey results for Enterprise Architecture (IT441), Fall 2025/2026.
+Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Comments from external evaluator: satisfactory course delivery.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
+D0080,Minutes - Faculty Council (2025-04-18),Meeting Minutes,QA Unit,,2024/2025,D0080.txt,"Agenda item 3: follow-up of the self-study report for accreditation.
+Decision: approve the academic advising plan for students under academic probation.
+The meeting was adjourned; next meeting in one month.
+Answer all questions. Question 1: define the main concepts of Interactive Multimedia Development.
 Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
-D0116,Course Specification - IS211 File Organization,Course Specification,IS,IS211,2021/2022,D0116.txt,"Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Course contents: introduction to File Organization; core principles; applications; case studies.
-Facilities required: lecture halls, computer labs, data show.
+D0081,Course Specification - MM431 MM Graduation Project 1,Course Specification,MM,MM431,2025/2026,D0081.txt,"Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+توصيف مقرر: مشروع وسائط متعددة 1
+Highest rated item: Course materials and references were useful. Lowest rated item: The workload was appropriate.
+Agenda item 3: follow-up of the self-study report for accreditation.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
+D0082,Course Report - HUM112 English Language 2 (2021/2022 Spring),Course Report,HUM,HUM112,2021/2022,D0082.txt,"Number of students registered: 230. Number of students who completed the course: 230.
+Action plan for the next academic year: review the assessment rubric.
+Comments from external evaluator: satisfactory course delivery.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
+D0083,Final Exam - CS463 Pattern Recognition (2022/2023 Fall),Exam Paper,CS,CS463,2022/2023,D0083.txt,"Question 4: compare between two approaches discussed in the lectures. (10 marks)
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Exam committee: course coordinator and second examiner.
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
+D0084,Survey Report - CS241 Object-Oriented Programming (2020/2021 Summer),Survey Report,CS,CS241,2020/2021,D0084.txt,"Student course evaluation survey results for Object-Oriented Programming (CS241), Summer 2020/2021.
+Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+تقرير مقرر - نسبة النجاح 89%
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2020-10-01,synthetic
+D0085,Minutes - Education and Students Affairs Committee (2022-10-19),Meeting Minutes,QA Unit,,2021/2022,D0085.txt,"Minutes of the Education and Students Affairs Committee meeting held on 2022-10-19.
+Agenda item 1: review of course reports for the Summer semester 2021/2022.
+Agenda item 2: discussion of student survey results and improvement plans.
+Model answer and marking scheme are attached for moderation.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.",2021-10-01,synthetic
-D0117,Course Report - HUM121 Social Context of Computing (2025/2026 Summer),Course Report,HUM,HUM121,2025/2026,D0117.txt,"Course report for Social Context of Computing (HUM121), academic year 2025/2026, Summer semester.
-Pass rate: 91%. Average grade points: 2.45.
-Comments from external evaluator: satisfactory course delivery.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-توصيف مقرر: السياق الاجتماعى للحوسبة
+D0086,Course Specification - CE422 Embedded Systems,Course Specification,CE,CE422,2023/2024,D0086.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 3. Level: 4. Prerequisites: CE221.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+تقرير مقرر - نسبة النجاح 93%
+محضر اجتماع لجنة ضمان الجودة
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
-D0118,Final Exam - EE201 Digital Signal Processing (2024/2025 Spring),Exam Paper,EE,EE201,2024/2025,D0118.txt,"Question 2: explain with an example how processing works. (10 marks)
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Exam committee: course coordinator and second examiner.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
+D0087,Course Report - HUM142 Privacy and Civil Liberties (2022/2023 Spring),Course Report,HUM,HUM142,2022/2023,D0087.txt,"Pass rate: 100%. Average grade points: 2.88.
+Action plan for the next academic year: introduce a mini project.
+تقرير مقرر - نسبة النجاح 100%
 The meeting was adjourned; next meeting in one month.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
-D0119,Survey Report - IS231 Systems Analysis and Design (2024/2025 Spring),Survey Report,IS,IS231,2024/2025,D0119.txt,"Students' comments were analyzed and shared with the course coordinator.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: review the assessment rubric.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
+D0088,Final Exam - PHYS101 Physics 1 (2021/2022 Spring),Exam Paper,PHYS,PHYS101,2021/2022,D0088.txt,"Question 2: explain with an example how 1 works. (10 marks)
+Question 3: solve the following problem and justify your answer. (15 marks)
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+The meeting was adjourned; next meeting in one month.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
-D0120,Minutes - Department Council (2026-05-19),Meeting Minutes,QA Unit,,2026/2027,D0120.txt,"Minutes of the Department Council meeting held on 2026-05-19.
-Decision: departments must submit missing course specifications within two weeks.
+Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
+D0089,Survey Report - MATH202 Probability and Statistics (2023/2024 Spring),Survey Report,MATH,MATH202,2023/2024,D0089.txt,"Student course evaluation survey results for Probability and Statistics (MATH202), Spring 2023/2024.
+Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: Overall, I am satisfied with this course.
+Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
+D0090,Minutes - Faculty Council (2025-09-24),Meeting Minutes,QA Unit,,2025/2026,D0090.txt,"Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Decision: approve the academic advising plan for students under academic probation.
 محضر اجتماع لجنة ضمان الجودة
 The meeting was adjourned; next meeting in one month.
-Comments from external evaluator: satisfactory course delivery.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).",2026-10-01,synthetic
+Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
+D0091,Course Specification - IT461 IT Graduation Project 1,Course Specification,IT,IT461,2024/2025,D0091.txt,"Course aims: provide students with the fundamental concepts of IT Graduation Project 1.
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
+D0092,Course Report - CS351 Computer Graphics (2025/2026 Summer),Course Report,CS,CS351,2025/2026,D0092.txt,"Grade distribution: A: 2, B: 1, B-: 1, C: 2, C+: 1, D+: 2, F: 2.
+Strengths: student engagement in labs. Areas for improvement: balancing the exam difficulty.
+Comments from external evaluator: satisfactory course delivery.
+The meeting was adjourned; next meeting in one month.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
+D0093,Final Exam - IS201 Fundamentals of Information Systems (2024/2025 Summer),Exam Paper,IS,IS201,2024/2025,D0093.txt,"Answer all questions. Question 1: define the main concepts of Fundamentals of Information Systems.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Model answer and marking scheme are attached for moderation.
+توصيف مقرر: اساسيات نظم المعلومات
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
+D0094,Survey Report - IT251 Data Communications (2025/2026 Fall),Survey Report,IT,IT251,2025/2026,D0094.txt,"Student course evaluation survey results for Data Communications (IT251), Fall 2025/2026.
+Number of respondents: 25. Overall satisfaction: 3.34 out of 5.
+Highest rated item: Feedback on my work was timely. Lowest rated item: Overall, I am satisfied with this course.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
+D0095,Minutes - Faculty Council (2025-01-18),Meeting Minutes,QA Unit,,2025/2026,D0095.txt,"Minutes of the Faculty Council meeting held on 2025-01-18.
+Agenda item 3: follow-up of the self-study report for accreditation.
+The meeting was adjourned; next meeting in one month.
+Model answer and marking scheme are attached for moderation.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2025-10-01,synthetic
+D0096,Course Specification - IS221 Project Management,Course Specification,IS,IS221,2022/2023,D0096.txt,"Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 2. Level: 2. Prerequisites: IT101.
+Facilities required: lecture halls, computer labs, data show.
+Recommendation: offer extra office hours for weak students.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
+D0097,Course Report - HUM154 Scientific Thinking (2024/2025 Summer),Course Report,HUM,HUM154,2024/2025,D0097.txt,"Course report for Scientific Thinking (HUM154), academic year 2024/2025, Summer semester.
+Number of students registered: 9. Number of students who completed the course: 9.
+Grade distribution: A: 3, B+: 1, B-: 3, C+: 2.
+تقرير مقرر - نسبة النجاح 100%
+Facilities required: lecture halls, computer labs, data show.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2024-10-01,synthetic
+D0098,Final Exam - CS141 Programming Fundamentals (2025/2026 Spring),Exam Paper,CS,CS141,2025/2026,D0098.txt,"Question 2: explain with an example how fundamentals works. (10 marks)
+Question 3: solve the following problem and justify your answer. (15 marks)
+Exam committee: course coordinator and second examiner.
+Decision: departments must submit missing course specifications within two weeks.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2025-10-01,synthetic
+D0099,Survey Report - MATH102 Mathematics 2 (2024/2025 Fall),Survey Report,MATH,MATH102,2024/2025,D0099.txt,"Student course evaluation survey results for Mathematics 2 (MATH102), Fall 2024/2025.
+Highest rated item: Assessment was fair and matched the content. Lowest rated item: Labs / tutorials supported the lectures.
+Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2024-10-01,synthetic
+D0100,Minutes - Quality Assurance Committee (2023-05-12),Meeting Minutes,QA Unit,,2023/2024,D0100.txt,"Agenda item 1: review of course reports for the Fall semester 2023/2024.
+Agenda item 2: discussion of student survey results and improvement plans.
+محضر اجتماع لجنة ضمان الجودة
+Course contents: introduction to 3D Modeling and Animation; core principles; applications; case studies.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
+D0101,Course Specification - MATH202 Probability and Statistics,Course Specification,MATH,MATH202,2023/2024,D0101.txt,"Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Facilities required: lecture halls, computer labs, data show.
+Number of respondents: 7. Overall satisfaction: 3.34 out of 5.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic
+D0102,Course Report - HUM112 English Language 2 (2019/2020 Spring),Course Report,HUM,HUM112,2019/2020,D0102.txt,"Topics taught versus planned: all planned topics were covered.
+Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
+Action plan for the next academic year: review the assessment rubric.
+تقرير مقرر - نسبة النجاح 96%
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2019-10-01,synthetic
+D0103,Final Exam - HUM231 Business Administration (2020/2021 Fall),Exam Paper,HUM,HUM231,2020/2021,D0103.txt,"Final examination - Business Administration (HUM231) - Fall 2020/2021. Time allowed: 2 hours. Total marks: 50.
+Question 2: explain with an example how administration works. (10 marks)
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Model answer and marking scheme are attached for moderation.
+Students' comments were analyzed and shared with the course coordinator.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2020-10-01,synthetic
+D0104,Survey Report - CS311 Analysis and Design of Algorithms (2025/2026 Summer),Survey Report,CS,CS311,2025/2026,D0104.txt,"Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: The course objectives were clear.
+Students' comments were analyzed and shared with the course coordinator.
+Recommendation: update the course specification.
+Answer all questions. Question 1: define the main concepts of Analysis and Design of Algorithms.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
+D0105,Minutes - Faculty Council (2022-11-24),Meeting Minutes,QA Unit,,2022/2023,D0105.txt,"Agenda item 3: follow-up of the self-study report for accreditation.
+محضر اجتماع لجنة ضمان الجودة
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Comments from external evaluator: satisfactory course delivery.
+Recommendation: introduce a mini project.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
+D0106,Course Specification - HUM142 Privacy and Civil Liberties,Course Specification,HUM,HUM142,2021/2022,D0106.txt,"Course aims: provide students with the fundamental concepts of Privacy and Civil Liberties.
+Credit hours: 1. Level: 1. Prerequisites: none.
+توصيف مقرر: الخصوصية والحريات المدنية
+Recommendation: introduce a mini project.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2021-10-01,synthetic
+D0107,Course Report - IT251 Data Communications (2022/2023 Fall),Course Report,IT,IT251,2022/2023,D0107.txt,"Number of students registered: 257. Number of students who completed the course: 257.
+Pass rate: 90%. Average grade points: 2.31.
+Action plan for the next academic year: update the course specification.
+Comments from external evaluator: satisfactory course delivery.
+Model answer and marking scheme are attached for moderation.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2022-10-01,synthetic
+D0108,Final Exam - CS302 Modeling and Simulation (2021/2022 Fall),Exam Paper,CS,CS302,2021/2022,D0108.txt,"Final examination - Modeling and Simulation (CS302) - Fall 2021/2022. Time allowed: 2 hours. Total marks: 50.
+Answer all questions. Question 1: define the main concepts of Modeling and Simulation.
+Exam committee: course coordinator and second examiner.
+تقرير مقرر - نسبة النجاح 84%
+Course contents: introduction to Modeling and Simulation; core principles; applications; case studies.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2021-10-01,synthetic
+D0109,Survey Report - HUM152 History of Computing (2025/2026 Fall),Survey Report,HUM,HUM152,2025/2026,D0109.txt,"Number of respondents: 6. Overall satisfaction: 3.10 out of 5.
+Highest rated item: Feedback on my work was timely. Lowest rated item: Overall, I am satisfied with this course.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Recommendation: offer extra office hours for weak students.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2025-10-01,synthetic
+D0110,Minutes - Quality Assurance Committee (2023-10-23),Meeting Minutes,QA Unit,,2023/2024,D0110.txt,"Agenda item 3: follow-up of the self-study report for accreditation.
+Decision: approve the academic advising plan for students under academic probation.
+The meeting was adjourned; next meeting in one month.
+Exam committee: course coordinator and second examiner.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2023-10-01,synthetic
+D0111,Course Specification - CS352 Image Processing,Course Specification,CS,CS352,2024/2025,D0111.txt,"Credit hours: 3. Level: 3. Prerequisites: CS211.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+Facilities required: lecture halls, computer labs, data show.
+Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
+Model answer and marking scheme are attached for moderation.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0112,Course Report - MM331 Field Training (MM) (2026/2027 Fall),Course Report,MM,MM331,2026/2027,D0112.txt,"Course report for Field Training (MM) (MM331), academic year 2026/2027, Fall semester.
+Pass rate: 92%. Average grade points: 2.62.
+تقرير مقرر - نسبة النجاح 92%
+Comments from external evaluator: satisfactory course delivery.
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2026-10-01,synthetic
+D0113,Final Exam - MM321 3D Modeling and Animation (2026/2027 Fall),Exam Paper,MM,MM321,2026/2027,D0113.txt,"Question 3: solve the following problem and justify your answer. (15 marks)
+Exam committee: course coordinator and second examiner.
+Agenda item 3: follow-up of the self-study report for accreditation.
+Number of respondents: 20. Overall satisfaction: 3.24 out of 5.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة",2026-10-01,synthetic
+D0114,Survey Report - IT361 Field Training (IT) (2021/2022 Fall),Survey Report,IT,IT361,2021/2022,D0114.txt,"Student course evaluation survey results for Field Training (IT) (IT361), Fall 2021/2022.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Recommendation: add weekly tutorials.
+Credit hours: 3. Level: 3. Prerequisites: IS221.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.",2021-10-01,synthetic
+D0115,Minutes - Education and Students Affairs Committee (2024-03-18),Meeting Minutes,QA Unit,,2024/2025,D0115.txt,"Agenda item 1: review of course reports for the Fall semester 2024/2025.
+Agenda item 2: discussion of student survey results and improvement plans.
+Decision: approve the academic advising plan for students under academic probation.
+The meeting was adjourned; next meeting in one month.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2024-10-01,synthetic
+D0116,Course Specification - IS201 Fundamentals of Information Systems,Course Specification,IS,IS201,2021/2022,D0116.txt,"Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Facilities required: lecture halls, computer labs, data show.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2021-10-01,synthetic
+D0117,Course Report - MATH201 Mathematics 3 (2020/2021 Spring),Course Report,MATH,MATH201,2020/2021,D0117.txt,"Course report for Mathematics 3 (MATH201), academic year 2020/2021, Spring semester.
+Number of students registered: 124. Number of students who completed the course: 124.
+تقرير مقرر - نسبة النجاح 85%
+Comments from external evaluator: satisfactory course delivery.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).",2020-10-01,synthetic
+D0118,Final Exam - HUM132 Interpersonal Communication (2022/2023 Spring),Exam Paper,HUM,HUM132,2022/2023,D0118.txt,"Final examination - Interpersonal Communication (HUM132) - Spring 2022/2023. Time allowed: 2 hours. Total marks: 50.
+Question 2: explain with an example how communication works. (10 marks)
+Question 3: solve the following problem and justify your answer. (15 marks)
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2022-10-01,synthetic
+D0119,Survey Report - HUM154 Scientific Thinking (2020/2021 Summer),Survey Report,HUM,HUM154,2020/2021,D0119.txt,"Student course evaluation survey results for Scientific Thinking (HUM154), Summer 2020/2021.
+Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Pass rate: 100%. Average grade points: 3.52.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2020-10-01,synthetic
+D0120,Minutes - Education and Students Affairs Committee (2023-11-03),Meeting Minutes,QA Unit,,2023/2024,D0120.txt,"Minutes of the Education and Students Affairs Committee meeting held on 2023-11-03.
+Agenda item 1: review of course reports for the Fall semester 2023/2024.
+محضر اجتماع لجنة ضمان الجودة
+The meeting was adjourned; next meeting in one month.
+Model answer and marking scheme are attached for moderation.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).",2023-10-01,synthetic

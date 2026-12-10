@@ -1,9 +1,10 @@
-Course Report - CS462 Machine Learning (2025/2026 Fall)
+Course Report - HUM111 English Language 1 (2023/2024 Fall)
 
-Number of students registered: 12. Number of students who completed the course: 12.
-Pass rate: 92%. Average grade points: 2.42.
-Action plan for the next academic year: introduce a mini project.
-توصيف مقرر: تعلم الاله
-استبيان تقييم المقرر من وجهة نظر الطلاب
+Pass rate: 96%. Average grade points: 2.95.
+Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
+Comments from external evaluator: satisfactory course delivery.
+Question 3: solve the following problem and justify your answer. (15 marks)
+توصيف مقرر: لغة انجيلزية 1
+Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

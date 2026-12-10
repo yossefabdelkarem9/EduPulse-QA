@@ -112,14 +112,36 @@ class Advisor:
 
     def recommend(self, student_id: str, hours: int | None = None, term: str | None = None,
                   targets: dict | None = None) -> Recommendation:
-        term = term or get_config()["next_term"]["term"]
         st, _ = self.student_state(student_id)
+        return self.plan_for(st, hours, term, targets)
+
+    def state_from_history(self, student_id: str, major, history: pd.DataFrame) -> StudentState:
+        """State of a student who is not in the data (typed in on the Add-student page)."""
+        return self.bylaw.state(student_id, major, history)
+
+    def plan_for(self, st: StudentState, hours: int | None = None, term: str | None = None,
+                 targets: dict | None = None) -> Recommendation:
+        term = term or get_config()["next_term"]["term"]
         lo, hi = self.bylaw.allowed_hours(st, term)
         hours = hi if hours is None else max(min(hours, hi), 0)
         cand = self.candidates(st, term, targets)
         plan = select_plan(cand, hours)
         expected = cgpa_effect(st, plan, self.policy) if len(plan) else st.cgpa
         return Recommendation(st, (lo, hi), hours, cand, plan, expected)
+
+
+def best_case_cgpa(st: StudentState, bylaw, total_hours: int | None = None) -> float:
+    """Upper bound of the graduation CGPA: A in every remaining course of the degree.
+    Failed courses are retaken (the A replaces the F, no new hours); the other remaining
+    hours are new courses."""
+    total = total_hours or bylaw.cfg["total_hours"]
+    top = max(p for _, _, p in bylaw.cfg["grade_scale"])
+    failed_hours = sum(bylaw.hours.get(c, 0) for c in st.failed)
+    failed_pts = sum((top - st.best_points[c]) * bylaw.hours.get(c, 0) for c in st.failed)
+    new_hours = max(total - st.passed_hours - failed_hours, 0)
+    qp = st.quality_points + failed_pts + top * new_hours
+    hrs = st.gpa_hours + new_hours
+    return qp / hrs if hrs else top
 
 
 def select_plan(cand: pd.DataFrame, hours: int) -> pd.DataFrame:

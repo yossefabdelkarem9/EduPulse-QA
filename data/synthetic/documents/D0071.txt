@@ -1,8 +1,8 @@
-Course Specification - CS481 CS Graduation Project 1
+Course Specification - CS442 Programming Language Design
 
-Course aims: provide students with the fundamental concepts of CS Graduation Project 1.
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-توصيف مقرر: مشروع علوم الحاسب 1
+List of references: course notes, essential textbooks, recommended books and periodicals.
+توصيف مقرر: تصميم لغات البرمجة
+Facilities required: lecture halls, computer labs, data show.
+Number of students registered: 16. Number of students who completed the course: 16.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

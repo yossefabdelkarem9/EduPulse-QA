@@ -1,9 +1,8 @@
-Course Specification - CS431 Parallel Computing
+Course Specification - CS351 Computer Graphics
 
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Credit hours: 3. Level: 4. Prerequisites: CS311, CS321.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Facilities required: lecture halls, computer labs, data show.
-Agenda item 2: discussion of student survey results and improvement plans.
-Prepared in line with the NAQAAE accreditation standards.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Credit hours: 3. Level: 3. Prerequisites: CS201, IT101.
+Course contents: introduction to Computer Graphics; core principles; applications; case studies.
+Action plan for the next academic year: offer extra office hours for weak students.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).

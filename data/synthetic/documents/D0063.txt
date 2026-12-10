@@ -1,9 +1,9 @@
-Final Exam - CS461 Intelligent Systems (2022/2023 Spring)
+Final Exam - CS421 Advanced Operating Systems (2026/2027 Fall)
 
-Final examination - Intelligent Systems (CS461) - Spring 2022/2023. Time allowed: 2 hours. Total marks: 50.
+Question 2: explain with an example how systems works. (10 marks)
+Question 3: solve the following problem and justify your answer. (15 marks)
 Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Model answer and marking scheme are attached for moderation.
-Topics taught versus planned: all planned topics were covered.
-Decision: approve the academic advising plan for students under academic probation.
+Number of respondents: 5. Overall satisfaction: 3.27 out of 5.
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
 Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

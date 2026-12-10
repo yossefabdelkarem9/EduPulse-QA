@@ -1,8 +1,8 @@
-Final Exam - CS452 Computer Vision (2022/2023 Spring)
+Final Exam - CS342 Automata and Formal Languages (2024/2025 Fall)
 
-Final examination - Computer Vision (CS452) - Spring 2022/2023. Time allowed: 2 hours. Total marks: 50.
+Answer all questions. Question 1: define the main concepts of Automata and Formal Languages.
 Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Highest rated item: The instructor explained the material well. Lowest rated item: The workload was appropriate.
-Students' comments were analyzed and shared with the course coordinator.
+Agenda item 2: discussion of student survey results and improvement plans.
+Action plan for the next academic year: offer extra office hours for weak students.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

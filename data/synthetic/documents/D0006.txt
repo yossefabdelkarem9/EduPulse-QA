@@ -1,9 +1,10 @@
-Course Specification - CS201 Discrete Structures
+Course Specification - CS481 CS Graduation Project 1
 
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
 Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Course contents: introduction to Discrete Structures; core principles; applications; case studies.
-Pass rate: 89%. Average grade points: 2.40.
+Credit hours: 3. Level: 4. Prerequisites: CS381, IS221.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+توصيف مقرر: مشروع علوم الحاسب 1
+Question 2: explain with an example how 1 works. (10 marks)
+Number of respondents: 25. Overall satisfaction: 4.17 out of 5.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

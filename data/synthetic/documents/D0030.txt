@@ -1,8 +1,8 @@
-Minutes - Quality Assurance Committee (2025-05-04)
+Minutes - Department Council (2022-02-18)
 
-Agenda item 2: discussion of student survey results and improvement plans.
-Decision: approve the academic advising plan for students under academic probation.
-Credit hours: 3. Level: 4. Prerequisites: CE221, CS211, CS341.
-Question 2: explain with an example how construction works. (10 marks)
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Minutes of the Department Council meeting held on 2022-02-18.
+Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Decision: departments must submit missing course specifications within two weeks.
+Strengths: student engagement in labs. Areas for improvement: more practical examples.
+Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,9 +1,8 @@
-Course Specification - HUM142 Privacy and Civil Liberties
+Course Specification - MATH201 Mathematics 3
 
-Course aims: provide students with the fundamental concepts of Privacy and Civil Liberties.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Credit hours: 1. Level: 1. Prerequisites: none.
+Credit hours: 3. Level: 2. Prerequisites: MATH102.
 List of references: course notes, essential textbooks, recommended books and periodicals.
-Pass rate: 98%. Average grade points: 3.07.
+توصيف مقرر: رياضة 3
+Action plan for the next academic year: introduce a mini project.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

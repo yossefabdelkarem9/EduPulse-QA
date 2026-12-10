@@ -1,8 +1,8 @@
-Final Exam - MM432 MM Graduation Project 2 (2025/2026 Spring)
+Final Exam - CS463 Pattern Recognition (2023/2024 Spring)
 
-Question 3: solve the following problem and justify your answer. (15 marks)
+Answer all questions. Question 1: define the main concepts of Pattern Recognition.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
 امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
-Topics taught versus planned: all planned topics were covered.
-Prepared in line with the NAQAAE accreditation standards.
+Facilities required: lecture halls, computer labs, data show.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

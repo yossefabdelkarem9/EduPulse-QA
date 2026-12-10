@@ -1,8 +1,9 @@
-Survey Report - IS321 Advanced Project Management (2023/2024 Fall)
+Survey Report - EE102 Digital Circuits (2025/2026 Summer)
 
-Student course evaluation survey results for Advanced Project Management (IS321), Fall 2023/2024.
 Students' comments were analyzed and shared with the course coordinator.
-Recommendation: introduce a mini project.
-Decision: approve the academic advising plan for students under academic probation.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Exam committee: course coordinator and second examiner.
+Agenda item 1: review of course reports for the Summer semester 2025/2026.
+Answer all questions. Question 1: define the main concepts of Digital Circuits.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

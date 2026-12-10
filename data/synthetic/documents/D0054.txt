@@ -1,8 +1,9 @@
-Survey Report - IS221 Project Management (2022/2023 Fall)
+Survey Report - IS352 Field Training (IS) (2022/2023 Fall)
 
-Highest rated item: The course objectives were clear. Lowest rated item: The workload was appropriate.
-Recommendation: offer extra office hours for weak students.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-The meeting was adjourned; next meeting in one month.
-Prepared in line with the NAQAAE accreditation standards.
+Students' comments were analyzed and shared with the course coordinator.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Decision: departments must submit missing course specifications within two weeks.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

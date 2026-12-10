@@ -1,9 +1,8 @@
-Course Report - IS221 Project Management (2022/2023 Fall)
+Course Report - EE201 Digital Signal Processing (2021/2022 Fall)
 
-Course report for Project Management (IS221), academic year 2022/2023, Fall semester.
+Course report for Digital Signal Processing (EE201), academic year 2021/2022, Fall semester.
 Topics taught versus planned: all planned topics were covered.
-تقرير مقرر - نسبة النجاح 96%
-Question 3: solve the following problem and justify your answer. (15 marks)
-Exam committee: course coordinator and second examiner.
+Action plan for the next academic year: add weekly tutorials.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).

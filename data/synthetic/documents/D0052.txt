@@ -1,8 +1,8 @@
-Course Report - CS361 Artificial Intelligence (2022/2023 Spring)
+Course Report - HUM111 English Language 1 (2020/2021 Fall)
 
-Number of students registered: 106. Number of students who completed the course: 106.
-Grade distribution: A: 7, A-: 10, B: 12, B+: 12, B-: 14, C: 17, C+: 11, C-: 7, D: 1, D+: 7, F: 8.
-Strengths: student engagement in labs. Areas for improvement: more lab hours.
+Course report for English Language 1 (HUM111), academic year 2020/2021, Fall semester.
+Grade distribution: A: 55, A-: 22, B: 35, B+: 48, B-: 30, C: 18, C+: 22, C-: 8, D: 1, D+: 7, F: 10.
 Comments from external evaluator: satisfactory course delivery.
+Credit hours: 2. Level: 1. Prerequisites: none.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

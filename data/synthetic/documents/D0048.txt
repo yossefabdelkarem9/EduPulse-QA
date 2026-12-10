@@ -1,8 +1,8 @@
-Final Exam - CS481 CS Graduation Project 1 (2024/2025 Fall)
+Final Exam - IT351 Computer Networks (2023/2024 Summer)
 
-Final examination - CS Graduation Project 1 (CS481) - Fall 2024/2025. Time allowed: 2 hours. Total marks: 50.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
 امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
+Model answer and marking scheme are attached for moderation.
+Topics taught versus planned: all planned topics were covered.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
 Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

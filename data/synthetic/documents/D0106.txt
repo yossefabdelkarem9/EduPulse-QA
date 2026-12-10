@@ -1,10 +1,8 @@
-Course Specification - CS441 Compiler Construction
+Course Specification - HUM142 Privacy and Civil Liberties
 
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Course contents: introduction to Compiler Construction; core principles; applications; case studies.
-توصيف مقرر: بناء المترجمات
-Facilities required: lecture halls, computer labs, data show.
-Answer all questions. Question 1: define the main concepts of Compiler Construction.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Course aims: provide students with the fundamental concepts of Privacy and Civil Liberties.
+Credit hours: 1. Level: 1. Prerequisites: none.
+توصيف مقرر: الخصوصية والحريات المدنية
+Recommendation: introduce a mini project.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Prepared in line with the NAQAAE accreditation standards.

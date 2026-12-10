@@ -1,9 +1,8 @@
-Survey Report - EE102 Digital Circuits (2025/2026 Summer)
+Survey Report - CS482 CS Graduation Project 2 (2024/2025 Summer)
 
-Student course evaluation survey results for Digital Circuits (EE102), Summer 2025/2026.
-Number of respondents: 7. Overall satisfaction: 2.77 out of 5.
+Number of respondents: 3. Overall satisfaction: 4.54 out of 5.
+Highest rated item: The course objectives were clear. Lowest rated item: The instructor explained the material well.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: review the assessment rubric.
 Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,10 +1,10 @@
-Course Specification - IS352 Field Training (IS)
+Course Specification - IT411 Information Assurance and Security
 
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Agenda item 1: review of course reports for the Fall semester 2023/2024.
-Number of students registered: 57. Number of students who completed the course: 57.
-Recommendation: review the assessment rubric.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Course aims: provide students with the fundamental concepts of Information Assurance and Security.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+توصيف مقرر: ضمان المعلومات وحمايتها
+Facilities required: lecture halls, computer labs, data show.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

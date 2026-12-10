@@ -1,9 +1,9 @@
-Survey Report - HUM142 Privacy and Civil Liberties (2019/2020 Spring)
+Survey Report - EE102 Digital Circuits (2024/2025 Summer)
 
-Number of respondents: 17. Overall satisfaction: 2.79 out of 5.
+Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: Assessment was fair and matched the content.
 Students' comments were analyzed and shared with the course coordinator.
-Recommendation: review the assessment rubric.
-Strengths: student engagement in labs. Areas for improvement: more practical examples.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Recommendation: offer extra office hours for weak students.
+Answer all questions. Question 1: define the main concepts of Digital Circuits.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,8 +1,10 @@
-Course Specification - IT461 IT Graduation Project 1
+Course Specification - IS416 Transaction Processing
 
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-توصيف مقرر: مشروع تكنولوجيا معلومات1
-Facilities required: lecture halls, computer labs, data show.
-Answer all questions. Question 1: define the main concepts of IT Graduation Project 1.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Course aims: provide students with the fundamental concepts of Transaction Processing.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 3. Level: 4. Prerequisites: IS212.
+Course contents: introduction to Transaction Processing; core principles; applications; case studies.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Number of respondents: 10. Overall satisfaction: 2.95 out of 5.
+Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

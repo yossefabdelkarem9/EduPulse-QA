@@ -10,20 +10,13 @@ from pathlib import Path
 
 import pandas as pd
 
+from src import schema
 from src.bylaw import Bylaw, term_key
 from src.config import data_dir, documents_dir
 
-REQUIRED_COLUMNS = {
-    "courses": ["course_code", "name_ar", "name_en", "credit_hours", "dept", "level", "term_offered"],
-    "requirements": ["major", "course_code", "category", "req_type"],
-    "prerequisites": ["major", "course_code", "prereq_code"],
-    "students": ["student_id", "intake_year", "major", "status"],
-    "enrollments": ["student_id", "course_code", "academic_year", "term", "attempt", "mark",
-                    "letter", "points"],
-    "surveys": ["course_code", "academic_year", "term"],
-    "documents": ["doc_id", "title", "doc_type", "department", "course_code", "academic_year",
-                  "file_name", "text"],
-}
+REQUIRED_COLUMNS = {t: schema.required_columns(t) for t in
+                    ("courses", "requirements", "prerequisites", "students", "enrollments",
+                     "surveys", "documents")}
 
 
 def _path(name: str) -> Path:
@@ -96,6 +89,21 @@ def load_documents() -> pd.DataFrame:
 
 def save_documents(df: pd.DataFrame) -> None:
     df.to_csv(_path("documents"), index=False)
+
+
+def add_student(student: dict, records: pd.DataFrame) -> None:
+    """Append one student (students.csv) and their transcript (enrollments.csv)."""
+    students = pd.read_csv(_path("students"), dtype={"student_id": str})
+    if student["student_id"] in set(students.student_id):
+        raise ValueError(f"Student {student['student_id']} already exists")
+    students = pd.concat([students, pd.DataFrame([student])], ignore_index=True)
+    students[[c for c in schema.columns("students") if c in students] +
+             [c for c in students if c not in schema.columns("students")]].to_csv(
+        _path("students"), index=False)
+    cols = schema.columns("enrollments")
+    rows = records.assign(student_id=student["student_id"])[cols]
+    rows.to_csv(_path("enrollments"), mode="a", header=False, index=False)
+    clear_cache()
 
 
 def document_path(file_name: str) -> Path:

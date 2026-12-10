@@ -1,10 +1,8 @@
-Course Specification - CE422 Embedded Systems
+Course Specification - MATH202 Probability and Statistics
 
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
 Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Credit hours: 3. Level: 4. Prerequisites: CE221.
-Course contents: introduction to Embedded Systems; core principles; applications; case studies.
-Strengths: student engagement in labs. Areas for improvement: updating the references.
-Highest rated item: Assessment was fair and matched the content. Lowest rated item: The course objectives were clear.
-Agenda item 3: follow-up of the self-study report for accreditation.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Facilities required: lecture halls, computer labs, data show.
+Number of respondents: 7. Overall satisfaction: 3.34 out of 5.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

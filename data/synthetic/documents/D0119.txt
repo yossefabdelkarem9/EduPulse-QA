@@ -1,8 +1,8 @@
-Survey Report - IS231 Systems Analysis and Design (2024/2025 Spring)
+Survey Report - HUM154 Scientific Thinking (2020/2021 Summer)
 
+Student course evaluation survey results for Scientific Thinking (HUM154), Summer 2020/2021.
 Students' comments were analyzed and shared with the course coordinator.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: review the assessment rubric.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Pass rate: 100%. Average grade points: 3.52.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

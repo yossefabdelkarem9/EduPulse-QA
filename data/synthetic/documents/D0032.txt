@@ -1,9 +1,10 @@
-Course Report - CS391 Software Engineering (2022/2023 Fall)
+Course Report - IS221 Project Management (2026/2027 Fall)
 
-Pass rate: 95%. Average grade points: 2.37.
-Grade distribution: A: 20, A-: 8, B: 20, B+: 15, B-: 20, C: 27, C+: 29, C-: 23, D: 11, D+: 9, F: 10.
-تقرير مقرر - نسبة النجاح 95%
+Course report for Project Management (IS221), academic year 2026/2027, Fall semester.
+Number of students registered: 231. Number of students who completed the course: 231.
+Pass rate: 94%. Average grade points: 2.67.
 Comments from external evaluator: satisfactory course delivery.
-محضر اجتماع لجنة ضمان الجودة
+Agenda item 2: discussion of student survey results and improvement plans.
+Decision: departments must submit missing course specifications within two weeks.
 Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

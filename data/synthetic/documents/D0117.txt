@@ -1,9 +1,8 @@
-Course Report - HUM121 Social Context of Computing (2025/2026 Summer)
+Course Report - MATH201 Mathematics 3 (2020/2021 Spring)
 
-Course report for Social Context of Computing (HUM121), academic year 2025/2026, Summer semester.
-Pass rate: 91%. Average grade points: 2.45.
+Course report for Mathematics 3 (MATH201), academic year 2020/2021, Spring semester.
+Number of students registered: 124. Number of students who completed the course: 124.
+تقرير مقرر - نسبة النجاح 85%
 Comments from external evaluator: satisfactory course delivery.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-توصيف مقرر: السياق الاجتماعى للحوسبة
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

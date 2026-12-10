@@ -1,10 +1,10 @@
-Course Report - CS301 Operations Research (2020/2021 Spring)
+Course Report - IS452 IS Graduation Project 1 (2022/2023 Fall)
 
+Course report for IS Graduation Project 1 (IS452), academic year 2022/2023, Fall semester.
 Strengths: student engagement in labs. Areas for improvement: more lab hours.
+Action plan for the next academic year: update the course specification.
 تقرير مقرر - نسبة النجاح 100%
-Comments from external evaluator: satisfactory course delivery.
+Agenda item 3: follow-up of the self-study report for accreditation.
 Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Students' comments were analyzed and shared with the course coordinator.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

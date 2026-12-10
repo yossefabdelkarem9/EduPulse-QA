@@ -1,9 +1,8 @@
-Course Specification - CS391 Software Engineering
+Course Specification - EE101 Electronics
 
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Course aims: provide students with the fundamental concepts of Electronics.
 Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Credit hours: 3. Level: 3. Prerequisites: CS211.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+توصيف مقرر: الالكترونيات
+Facilities required: lecture halls, computer labs, data show.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

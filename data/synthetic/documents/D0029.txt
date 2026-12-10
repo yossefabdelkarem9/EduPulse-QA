@@ -1,8 +1,9 @@
-Survey Report - CS361 Artificial Intelligence (2024/2025 Spring)
+Survey Report - IS212 Database Systems (2020/2021 Spring)
 
-Student course evaluation survey results for Artificial Intelligence (CS361), Spring 2024/2025.
-Highest rated item: Feedback on my work was timely. Lowest rated item: Assessment was fair and matched the content.
-Recommendation: introduce a mini project.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Student course evaluation survey results for Database Systems (IS212), Spring 2020/2021.
+Highest rated item: Assessment was fair and matched the content. Lowest rated item: The workload was appropriate.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Model answer and marking scheme are attached for moderation.
+تقرير مقرر - نسبة النجاح 95%
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

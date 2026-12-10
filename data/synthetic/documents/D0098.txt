@@ -1,8 +1,8 @@
-Final Exam - CS463 Pattern Recognition (2023/2024 Spring)
+Final Exam - CS141 Programming Fundamentals (2025/2026 Spring)
 
-Final examination - Pattern Recognition (CS463) - Spring 2023/2024. Time allowed: 2 hours. Total marks: 50.
-Question 2: explain with an example how recognition works. (10 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-محضر اجتماع لجنة ضمان الجودة
+Question 2: explain with an example how fundamentals works. (10 marks)
+Question 3: solve the following problem and justify your answer. (15 marks)
+Exam committee: course coordinator and second examiner.
+Decision: departments must submit missing course specifications within two weeks.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

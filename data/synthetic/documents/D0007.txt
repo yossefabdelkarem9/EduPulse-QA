@@ -1,9 +1,8 @@
-Course Report - PHYS102 Physics 2 (2023/2024 Spring)
+Course Report - IS212 Database Systems (2023/2024 Spring)
 
-Course report for Physics 2 (PHYS102), academic year 2023/2024, Spring semester.
 Topics taught versus planned: all planned topics were covered.
-تقرير مقرر - نسبة النجاح 91%
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Action plan for the next academic year: update the course specification.
+تقرير مقرر - نسبة النجاح 93%
+توصيف مقرر: قواعد البيانات
+Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,8 +1,8 @@
-Survey Report - IS453 IS Graduation Project 2 (2023/2024 Spring)
+Survey Report - CS462 Machine Learning (2026/2027 Fall)
 
-Student course evaluation survey results for IS Graduation Project 2 (IS453), Spring 2023/2024.
-Number of respondents: 12. Overall satisfaction: 4.54 out of 5.
-Highest rated item: The course objectives were clear. Lowest rated item: Course materials and references were useful.
+Student course evaluation survey results for Machine Learning (CS462), Fall 2026/2027.
 Students' comments were analyzed and shared with the course coordinator.
+Comments from external evaluator: satisfactory course delivery.
+Exam committee: course coordinator and second examiner.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.

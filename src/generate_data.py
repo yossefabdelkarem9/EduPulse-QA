@@ -41,6 +41,14 @@ MATH_HEAVY = {"CS201", "CS301", "CS302", "CS311", "CS342", "CS431", "CS462", "CS
 HARD = {"MATH102": 0.9, "MATH201": 0.7, "PHYS102": 0.6, "CS211": 0.8, "CS311": 0.9,
         "CS342": 0.8, "CS441": 0.9, "CE221": 0.5, "IT351": 0.5, "CS201": 0.6}
 
+# Synthetic names (first name + father + family), no real people.
+MALE_NAMES = ["أحمد", "محمد", "محمود", "مصطفى", "يوسف", "عمر", "علي", "حسن", "خالد", "كريم",
+              "إبراهيم", "عبدالرحمن", "مازن", "زياد", "سيف", "طارق", "ياسين", "هشام"]
+FEMALE_NAMES = ["مريم", "سارة", "نور", "آية", "منة", "هاجر", "سلمى", "ندى", "ريم", "فاطمة",
+                "دينا", "إسراء", "شهد", "ملك", "جنى", "رحمة", "يارا", "حبيبة"]
+FAMILY_NAMES = ["عبدالكريم", "السيد", "حسين", "عبدالله", "عثمان", "النجار", "الشافعي", "رمضان",
+                "سليمان", "فتحي", "جابر", "عبدالعزيز", "منصور", "الصاوي", "شعبان", "بدوي"]
+
 POS_COMMENTS = ["Excellent instructor, very clear explanations", "Great course, practical examples",
                 "المحاضرات ممتازة والشرح واضح", "Labs were really helpful", "مادة مفيدة جدا",
                 "Well organized and fair exams"]
@@ -71,6 +79,23 @@ def course_attributes(courses: pd.DataFrame, req: pd.DataFrame, rng) -> pd.DataF
         rows.append({"course_code": c.course_code, "difficulty": diff, "w_math": w_math,
                      "w_prog": w_prog})
     return pd.DataFrame(rows).set_index("course_code")
+
+
+def fill_hours(options: list[dict], capacity: int) -> list[dict]:
+    """Subset of `options` with the most credit hours <= capacity; among equally full
+    subsets, the one with the highest total preference (`_score`). Greedy picking leaves
+    gaps (e.g. 16 of 18 h when only 3-hour courses remain), this fills the load exactly
+    whenever the eligible courses allow it."""
+    if capacity <= 0:
+        return []
+    best = {0: (0.0, [])}                      # hours -> (score, chosen indexes)
+    for i, e in enumerate(sorted(options, key=lambda e: -e["_score"])):
+        h = int(e["credit_hours"])
+        for used, (score, idx) in sorted(best.items(), reverse=True):
+            total = used + h
+            if total <= capacity and (total not in best or best[total][0] < score + e["_score"]):
+                best[total] = (score + e["_score"], idx + [e])
+    return best[max(best)][1]
 
 
 def term_sequence(first_year: int, last_year: str, last_term: str) -> list[tuple[str, str]]:
@@ -112,6 +137,8 @@ class Simulator:
         return int(np.clip(round(m), 0, 100))
 
     def pick_courses(self, s, st, eligible, max_hours, target) -> list[dict]:
+        """Failed courses first (R-30), maybe some improvement retakes (R-31), then fill the
+        remaining hours as close to `target` as the eligible courses allow."""
         chosen, hours = [], 0
         for e in [e for e in eligible if e["kind"] == "mandatory_retake"]:
             if hours + e["credit_hours"] <= max_hours:
@@ -130,18 +157,29 @@ class Simulator:
                            + (3.0 if e["in_timetable"] else 0.0)      # follow the level timetable
                            + 0.6 * (a.w_math * s["math"] + a.w_prog * s["prog"])
                            + self.rng.normal(0, 0.7))
-        for e in sorted(new, key=lambda e: -e["_score"]):
-            if hours + e["credit_hours"] <= target:
-                chosen.append(e); hours += e["credit_hours"]
+        # Remaining improvement retakes are a last resort to complete the load.
+        for e in improve:
+            if e not in chosen:
+                e["_score"] = -8.0
+                new.append(e)
+        chosen += fill_hours(new, target - hours)
         return chosen
+
+    def term_target(self, lo: int, hi: int) -> int:
+        """Almost every student registers the maximum load (18 h, or 12 h on probation);
+        a small share registers a lighter load."""
+        if self.rng.random() < self.cfg["synthetic"].get("full_load_share", 0.98):
+            return hi
+        return int(self.rng.integers(lo, hi))
 
     def run_student(self, sid, s, terms) -> tuple[list[dict], str | None, str]:
         records, major, status = [], None, "ACTIVE"
+        intended = self.choose_major(s)        # the department the student leans towards
         probation_streak = 0
         for year, term in terms:
             st = self.b.state_from_records(sid, major, records)
             if major is None and st.passed_hours >= self.b.cfg["major_declaration_hours"]:
-                major = self.choose_major(s)                                    # R-03
+                major = intended                                                # R-03
                 st = self.b.state_from_records(sid, major, records)
             lo, hi = self.b.allowed_hours(st, term)
             if term == "SUMMER":
@@ -150,9 +188,15 @@ class Simulator:
                     continue
                 target = hi
             else:
-                target = hi if st.on_probation else int(np.clip(
-                    round(17.3 + 1.2 * s["diligence"] + self.rng.normal(0, 0.8)), lo, hi))
+                target = hi if st.on_probation else self.term_target(lo, hi)
             eligible = self.b.eligible_list(st, term)
+            if major is None and sum(e["credit_hours"] for e in eligible) < target:
+                # Before declaring (R-03) the common courses can run out: students then take
+                # courses of the department they intend to join, as they do in practice.
+                st_dept = self.b.state_from_records(sid, intended, records)
+                have = {e["course_code"] for e in eligible}
+                eligible += [e for e in self.b.eligible_list(st_dept, term)
+                             if e["course_code"] not in have and e["kind"] == "new"]
             chosen = self.pick_courses(s, st, eligible, hi, target)
             if not chosen:
                 continue
@@ -217,8 +261,7 @@ def generate(out_dir: Path | None = None, n_students: int | None = None, seed: i
         terms = term_sequence(intake, last["year"], last["term"])
         records, major, status = sim.run_student(sid, s, terms)
         enrollments.extend(records)
-        students.append({"student_id": sid, "intake_year": intake, "major": major,
-                         "gender": rng.choice(["M", "F"]), "status": status})
+        students.append(synthetic_profile(sid, intake, major, status, rng, s["ability"]))
         truth.append({"student_id": sid, "profile": profile})
         if (i + 1) % 200 == 0:
             print(f"  simulated {i + 1}/{n_students} students")
@@ -241,6 +284,18 @@ def generate(out_dir: Path | None = None, n_students: int | None = None, seed: i
     print(f"Done: {len(students)} students, {len(enr)} enrollments, {len(surveys)} survey "
           f"responses, {len(docs)} documents -> {out}")
     return out
+
+
+def synthetic_profile(sid: str, intake: int, major, status: str, rng, ability: float = 0.0) -> dict:
+    """One students.csv row with every column of the schema (see src/schema.py)."""
+    gender = str(rng.choice(["M", "F"]))
+    first = rng.choice(MALE_NAMES if gender == "M" else FEMALE_NAMES)
+    name = f"{first} {rng.choice(MALE_NAMES)} {rng.choice(FAMILY_NAMES)}"
+    birth = pd.Timestamp(year=intake - 18, month=1, day=1) + pd.Timedelta(days=int(rng.integers(0, 365)))
+    return {"student_id": sid, "name": name, "gender": gender,
+            "birth_date": birth.strftime("%Y-%m-%d"), "intake_year": intake, "major": major,
+            "status": status, "email": f"{sid.lower()}@stud.example.edu",
+            "high_school_pct": round(float(np.clip(rng.normal(90 + 3 * ability, 3.5), 75, 100)), 1)}
 
 
 def generate_surveys(enr: pd.DataFrame, rng) -> pd.DataFrame:

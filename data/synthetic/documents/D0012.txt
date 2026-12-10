@@ -1,10 +1,10 @@
-Course Report - MATH201 Mathematics 3 (2021/2022 Fall)
+Course Report - IT441 Enterprise Architecture (2024/2025 Summer)
 
-Course report for Mathematics 3 (MATH201), academic year 2021/2022, Fall semester.
-Grade distribution: A: 9, A-: 8, B: 19, B+: 5, B-: 19, C: 12, C+: 12, C-: 13, D: 14, D+: 16, F: 26.
-Action plan for the next academic year: offer extra office hours for weak students.
-تقرير مقرر - نسبة النجاح 83%
-The meeting was adjourned; next meeting in one month.
-Credit hours: 3. Level: 2. Prerequisites: MATH102.
-Prepared in line with the NAQAAE accreditation standards.
+Number of students registered: 19. Number of students who completed the course: 19.
+Pass rate: 95%. Average grade points: 2.47.
+Action plan for the next academic year: add weekly tutorials.
+تقرير مقرر - نسبة النجاح 95%
+Highest rated item: Feedback on my work was timely. Lowest rated item: Labs / tutorials supported the lectures.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).

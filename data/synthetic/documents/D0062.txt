@@ -1,9 +1,10 @@
-Course Report - HUM153 Islamic Culture (2023/2024 Summer)
+Course Report - IS413 Web Information Systems (2026/2027 Fall)
 
-Course report for Islamic Culture (HUM153), academic year 2023/2024, Summer semester.
-Pass rate: 100%. Average grade points: 2.96.
-Action plan for the next academic year: update the course specification.
-تقرير مقرر - نسبة النجاح 100%
-Students' comments were analyzed and shared with the course coordinator.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Pass rate: 98%. Average grade points: 2.53.
+Strengths: student engagement in labs. Areas for improvement: more lab hours.
+Action plan for the next academic year: add weekly tutorials.
+Comments from external evaluator: satisfactory course delivery.
+Decision: departments must submit missing course specifications within two weeks.
+Recommendation: add weekly tutorials.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

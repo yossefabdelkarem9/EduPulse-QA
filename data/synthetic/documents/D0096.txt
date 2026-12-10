@@ -1,9 +1,9 @@
-Course Specification - CE421 Advanced Computer Architecture
+Course Specification - IS221 Project Management
 
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Credit hours: 3. Level: 4. Prerequisites: CE221.
-Course contents: introduction to Advanced Computer Architecture; core principles; applications; case studies.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Agenda item 1: review of course reports for the Fall semester 2025/2026.
-Prepared in line with the NAQAAE accreditation standards.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 2. Level: 2. Prerequisites: IT101.
+Facilities required: lecture halls, computer labs, data show.
+Recommendation: offer extra office hours for weak students.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

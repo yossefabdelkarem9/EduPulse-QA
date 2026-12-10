@@ -1,8 +1,9 @@
-Survey Report - CS241 Object-Oriented Programming (2022/2023 Fall)
+Survey Report - IS221 Project Management (2025/2026 Fall)
 
-Highest rated item: Overall, I am satisfied with this course. Lowest rated item: The instructor explained the material well.
+Student course evaluation survey results for Project Management (IS221), Fall 2025/2026.
+Number of respondents: 25. Overall satisfaction: 3.96 out of 5.
 Students' comments were analyzed and shared with the course coordinator.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Strengths: student engagement in labs. Areas for improvement: updating the references.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Recommendation: offer extra office hours for weak students.
+Comments from external evaluator: satisfactory course delivery.
+Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

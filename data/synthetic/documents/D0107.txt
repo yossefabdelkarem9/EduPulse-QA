@@ -1,10 +1,9 @@
-Course Report - MATH201 Mathematics 3 (2023/2024 Spring)
+Course Report - IT251 Data Communications (2022/2023 Fall)
 
-Course report for Mathematics 3 (MATH201), academic year 2023/2024, Spring semester.
-Number of students registered: 125. Number of students who completed the course: 125.
-Pass rate: 80%. Average grade points: 1.90.
-Grade distribution: A: 13, A-: 4, B: 6, B+: 6, B-: 13, C: 12, C+: 12, C-: 11, D: 9, D+: 14, F: 25.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-محضر اجتماع لجنة ضمان الجودة
+Number of students registered: 257. Number of students who completed the course: 257.
+Pass rate: 90%. Average grade points: 2.31.
+Action plan for the next academic year: update the course specification.
+Comments from external evaluator: satisfactory course delivery.
+Model answer and marking scheme are attached for moderation.
 Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

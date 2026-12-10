@@ -13,6 +13,8 @@ pages = [
     st.Page("views/archive.py", title="Quality Archive", icon=":material/folder_open:"),
     st.Page("views/analytics.py", title="Performance Analytics", icon=":material/insights:"),
     st.Page("views/advisor.py", title="Academic Advisor", icon=":material/school:"),
+    st.Page("views/add_student.py", title="Add Student", icon=":material/person_add:"),
+    st.Page("views/schema.py", title="Data Schema", icon=":material/schema:"),
 ]
 nav = st.navigation(pages)
 st.sidebar.markdown("### 🎓 EduPulse QA")

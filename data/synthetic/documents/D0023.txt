@@ -1,8 +1,8 @@
-Final Exam - IT433 Network Forensics (2024/2025 Fall)
+Final Exam - IT452 Networked Embedded Systems (2023/2024 Fall)
 
-Final examination - Network Forensics (IT433) - Fall 2024/2025. Time allowed: 2 hours. Total marks: 50.
-Answer all questions. Question 1: define the main concepts of Network Forensics.
+Final examination - Networked Embedded Systems (IT452) - Fall 2023/2024. Time allowed: 2 hours. Total marks: 50.
+Question 2: explain with an example how systems works. (10 marks)
 امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Facilities required: lecture halls, computer labs, data show.
+Strengths: student engagement in labs. Areas for improvement: more lab hours.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

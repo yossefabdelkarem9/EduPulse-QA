@@ -1,8 +1,8 @@
-Course Specification - CS141 Programming Fundamentals
+Course Specification - HUM152 History of Computing
 
-Course aims: provide students with the fundamental concepts of Programming Fundamentals.
-Course contents: introduction to Programming Fundamentals; core principles; applications; case studies.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 2. Level: 1. Prerequisites: none.
 Facilities required: lecture halls, computer labs, data show.
-Agenda item 3: follow-up of the self-study report for accreditation.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Exam committee: course coordinator and second examiner.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

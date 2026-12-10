@@ -1,10 +1,8 @@
-Course Specification - CS211 Data Structures and Algorithms
+Course Specification - CS451 Computer Animation
 
-List of references: course notes, essential textbooks, recommended books and periodicals.
-توصيف مقرر: هياكل بيانات وخوارزميات
+Course aims: provide students with the fundamental concepts of Computer Animation.
+Course contents: introduction to Computer Animation; core principles; applications; case studies.
 Facilities required: lecture halls, computer labs, data show.
-Recommendation: update the course specification.
-Model answer and marking scheme are attached for moderation.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Strengths: student engagement in labs. Areas for improvement: more practical examples.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

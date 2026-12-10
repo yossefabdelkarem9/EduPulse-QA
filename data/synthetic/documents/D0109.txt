@@ -1,8 +1,8 @@
-Survey Report - MATH101 Mathematics 1 (2023/2024 Spring)
+Survey Report - HUM152 History of Computing (2025/2026 Fall)
 
-Number of respondents: 15. Overall satisfaction: 2.94 out of 5.
-Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: Feedback on my work was timely.
-Recommendation: introduce a mini project.
-Agenda item 2: discussion of student survey results and improvement plans.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Number of respondents: 6. Overall satisfaction: 3.10 out of 5.
+Highest rated item: Feedback on my work was timely. Lowest rated item: Overall, I am satisfied with this course.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Recommendation: offer extra office hours for weak students.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).

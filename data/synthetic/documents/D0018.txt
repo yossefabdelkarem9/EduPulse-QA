@@ -1,8 +1,9 @@
-Final Exam - HUM142 Privacy and Civil Liberties (2025/2026 Fall)
+Final Exam - CS341 Visual Programming (2022/2023 Summer)
 
-Question 3: solve the following problem and justify your answer. (15 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
-Highest rated item: Feedback on my work was timely. Lowest rated item: The course objectives were clear.
-Prepared in line with the NAQAAE accreditation standards.
+Answer all questions. Question 1: define the main concepts of Visual Programming.
+Question 2: explain with an example how programming works. (10 marks)
+Model answer and marking scheme are attached for moderation.
+توصيف مقرر: البرمجة المرئية
+Number of students registered: 12. Number of students who completed the course: 12.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
