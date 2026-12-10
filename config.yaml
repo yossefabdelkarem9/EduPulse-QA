@@ -1,0 +1,91 @@
+# ───────────────────────────── EduPulse QA configuration ─────────────────────────────
+# To switch to REAL anonymized data: put the CSV files (same columns as data/synthetic)
+# in data/real/ and change `data.dir` below. No code changes are needed.
+
+data:
+  dir: data/synthetic            # data/synthetic | data/real
+  raw_dir: data/raw
+  bylaw_xlsx: data/raw/كلية.xlsx
+  # Official student timetables: a course seen in a timetable is offered in that term (R-17).
+  timetables:
+    FALL: data/raw/جدول الطلاب (اول 26-27) - عام وخاص (مُعلن).xlsx
+    SPRING: data/raw/جدول الطلاب (ثان 24-25) - عام وخاص (مُعلن).xlsx
+  auto_generate: true            # generate synthetic data on first run if the folder is empty
+
+models_dir: models
+
+# The semester the advisor plans for (the next registration).
+next_term:
+  year: "2026/2027"
+  term: SPRING                   # FALL | SPRING | SUMMER
+
+synthetic:
+  seed: 42
+  students: 1000
+  first_intake: 2019
+  last_intake: 2025
+  last_simulated: {year: "2026/2027", term: FALL}
+  documents: 120
+
+advisor:
+  default_target_letter: "B"     # starting target grade for every course (editable in the app)
+
+# ───────────────────── Bylaw rules (Assiut FCI, credit-hour bylaw 2011) ─────────────────────
+# Rule IDs refer to docs/03_Bylaw_Rules_Reference.md
+bylaw:
+  total_hours: 144                       # R-01
+  graduation_min_cgpa: 2.0               # R-06
+  major_declaration_hours: 72            # R-03
+  level_thresholds: [36, 72, 108]        # R-05  passed hours to reach level 2, 3, 4
+  load:
+    min: 12                              # R-10
+    max: 18                              # R-10
+    probation_max: 12                    # R-15
+    summer_max: 6                        # R-16 (assumption, to confirm)
+  probation_cgpa: 2.0                    # R-34
+  pass_points: 1.0                       # R-20
+  conditional_pass_letters: ["C-", "D+", "D"]   # R-21
+  improvement_retake:                    # R-31
+    cgpa_below: 2.0
+    max_courses: 4
+  extra_elective_hours: 6                # R-33  extra new electives allowed to raise the CGPA
+  retake_policy: replace                 # R-30  new grade replaces the old one in CGPA
+  term_offering: strict                  # R-17  strict = recommend only courses offered in the target term
+
+  # R-14.1 grade scale: [minimum mark, letter, points]
+  grade_scale:
+    - [90, "A", 4.0]
+    - [85, "A-", 3.7]
+    - [80, "B+", 3.3]
+    - [75, "B", 3.0]
+    - [70, "B-", 2.7]
+    - [65, "C+", 2.3]
+    - [60, "C", 2.0]
+    - [55, "C-", 1.7]
+    - [50, "D+", 1.3]
+    - [45, "D", 1.0]
+    - [0, "F", 0.0]
+
+  # R-23 overall standing: [minimum CGPA, letter, description]
+  standing:
+    - [4.0, "A", "Excellent"]
+    - [3.7, "A-", "Excellent"]
+    - [3.3, "B+", "Very Good"]
+    - [3.0, "B", "Very Good"]
+    - [2.7, "B-", "Good"]
+    - [2.3, "C+", "Good"]
+    - [2.0, "C", "Pass"]
+    - [1.7, "C-", "Weak"]
+    - [1.3, "D+", "Weak"]
+    - [1.0, "D", "Weak"]
+    - [0.0, "F", "Very Weak"]
+
+  # Credit distribution (identical for all majors)
+  mandatory_hours: {HUM: 10, BASIC_SCI: 22, CORE: 36, SPEC: 18, PROJECT: 14}
+  elective_hours:  {HUM: 8,  BASIC_SCI: 6,  CORE: 6,  SPEC: 24, PROJECT: 0}
+
+majors:
+  CS: Computer Science
+  IS: Information Systems
+  IT: Information Technology
+  MM: Multimedia

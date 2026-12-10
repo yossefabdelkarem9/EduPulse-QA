@@ -1,0 +1,10 @@
+Course Specification - CS442 Programming Language Design
+
+Course aims: provide students with the fundamental concepts of Programming Language Design.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+Facilities required: lecture halls, computer labs, data show.
+Answer all questions. Question 1: define the main concepts of Programming Language Design.
+Students' comments were analyzed and shared with the course coordinator.
+The meeting was adjourned; next meeting in one month.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

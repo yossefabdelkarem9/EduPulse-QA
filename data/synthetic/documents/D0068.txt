@@ -1,0 +1,8 @@
+Final Exam - IS414 Data Mining and Business Intelligence (2023/2024 Spring)
+
+Final examination - Data Mining and Business Intelligence (IS414) - Spring 2023/2024. Time allowed: 2 hours. Total marks: 50.
+Exam committee: course coordinator and second examiner.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Course contents: introduction to Data Mining and Business Intelligence; core principles; applications; case studies.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

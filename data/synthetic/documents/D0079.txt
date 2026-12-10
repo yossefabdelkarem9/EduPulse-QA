@@ -1,0 +1,9 @@
+Survey Report - CS391 Software Engineering (2021/2022 Spring)
+
+Student course evaluation survey results for Software Engineering (CS391), Spring 2021/2022.
+Highest rated item: Assessment was fair and matched the content. Lowest rated item: The workload was appropriate.
+Students' comments were analyzed and shared with the course coordinator.
+Grade distribution: A: 5, A-: 4, B: 4, B+: 4, B-: 10, C: 5, C+: 2, C-: 5, D: 2, D+: 4, F: 2.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

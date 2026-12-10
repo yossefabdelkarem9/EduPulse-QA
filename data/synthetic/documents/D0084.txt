@@ -1,0 +1,9 @@
+Survey Report - CS201 Discrete Structures (2021/2022 Spring)
+
+Student course evaluation survey results for Discrete Structures (CS201), Spring 2021/2022.
+Number of respondents: 25. Overall satisfaction: 3.38 out of 5.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Question 3: solve the following problem and justify your answer. (15 marks)
+Grade distribution: A: 4, A-: 5, B: 5, B+: 7, B-: 6, C: 13, C+: 11, C-: 2, D: 2, D+: 10, F: 10.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.

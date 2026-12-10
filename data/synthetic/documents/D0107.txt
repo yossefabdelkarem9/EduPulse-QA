@@ -1,0 +1,9 @@
+Course Report - CS311 Analysis and Design of Algorithms (2024/2025 Fall)
+
+Course report for Analysis and Design of Algorithms (CS311), academic year 2024/2025, Fall semester.
+Pass rate: 81%. Average grade points: 1.69.
+Action plan for the next academic year: review the assessment rubric.
+تقرير مقرر - نسبة النجاح 81%
+توصيف مقرر: تحليل وتصميم الخوارزميات
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

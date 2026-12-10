@@ -1,0 +1,9 @@
+Course Specification - CS311 Analysis and Design of Algorithms
+
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Course contents: introduction to Analysis and Design of Algorithms; core principles; applications; case studies.
+توصيف مقرر: تحليل وتصميم الخوارزميات
+Decision: approve the academic advising plan for students under academic probation.
+تقرير مقرر - نسبة النجاح 73%
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

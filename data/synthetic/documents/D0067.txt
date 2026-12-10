@@ -1,0 +1,9 @@
+Course Report - CS342 Automata and Formal Languages (2024/2025 Fall)
+
+Pass rate: 100%. Average grade points: 2.14.
+Grade distribution: A-: 2, B: 2, B-: 1, C: 2, C+: 4, C-: 3, D: 1, D+: 4.
+Comments from external evaluator: satisfactory course delivery.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+Question 2: explain with an example how languages works. (10 marks)
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.

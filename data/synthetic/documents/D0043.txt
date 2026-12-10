@@ -1,0 +1,9 @@
+Final Exam - CS321 Operating Systems (2026/2027 Fall)
+
+Question 2: explain with an example how systems works. (10 marks)
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Model answer and marking scheme are attached for moderation.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Students' comments were analyzed and shared with the course coordinator.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

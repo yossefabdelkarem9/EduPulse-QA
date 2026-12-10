@@ -1,0 +1,66 @@
+"""English course names (the bylaw sheet only has Arabic names)."""
+
+ENGLISH_NAMES = {
+    # Humanities
+    "HUM111": "English Language 1", "HUM112": "English Language 2",
+    "HUM121": "Social Context of Computing", "HUM122": "Intellectual Property",
+    "HUM131": "Organizational Behavior", "HUM132": "Interpersonal Communication",
+    "HUM133": "Economics of Computing", "HUM141": "Computer Law",
+    "HUM142": "Privacy and Civil Liberties", "HUM151": "Freehand Drawing",
+    "HUM152": "History of Computing", "HUM153": "Islamic Culture",
+    "HUM154": "Scientific Thinking", "HUM231": "Business Administration",
+    "HUM232": "Technical Writing", "HUM241": "Computers and Ethics",
+    # Basic sciences
+    "MATH101": "Mathematics 1", "MATH102": "Mathematics 2", "MATH201": "Mathematics 3",
+    "MATH202": "Probability and Statistics", "MATH301": "Numerical Analysis",
+    "PHYS101": "Physics 1", "PHYS102": "Physics 2", "EE101": "Electronics",
+    "EE102": "Digital Circuits", "EE201": "Digital Signal Processing",
+    "CS201": "Discrete Structures", "CS301": "Operations Research",
+    "CS302": "Modeling and Simulation",
+    # Computing core
+    "IT101": "Fundamentals of Information Technology", "CS141": "Programming Fundamentals",
+    "CS211": "Data Structures and Algorithms", "CS241": "Object-Oriented Programming",
+    "CS321": "Operating Systems", "CS341": "Visual Programming", "CS351": "Computer Graphics",
+    "CS361": "Artificial Intelligence", "CS391": "Software Engineering",
+    "IS201": "Fundamentals of Information Systems", "IS211": "File Organization",
+    "IS212": "Database Systems", "IS231": "Systems Analysis and Design",
+    "IT251": "Data Communications", "IT351": "Computer Networks", "IT371": "Web Programming",
+    "MM301": "Introduction to Multimedia Technology", "CE221": "Computer Architecture",
+    # Projects & training
+    "IS221": "Project Management", "CS381": "Software Development and Professional Practice",
+    "CS382": "Field Training (CS)", "IS352": "Field Training (IS)",
+    "IT361": "Field Training (IT)", "MM331": "Field Training (MM)",
+    "CS481": "CS Graduation Project 1", "CS482": "CS Graduation Project 2",
+    "IS452": "IS Graduation Project 1", "IS453": "IS Graduation Project 2",
+    "IT461": "IT Graduation Project 1", "IT462": "IT Graduation Project 2",
+    "MM431": "MM Graduation Project 1", "MM432": "MM Graduation Project 2",
+    # Computer Science specialization
+    "CS311": "Analysis and Design of Algorithms", "CS342": "Automata and Formal Languages",
+    "CS352": "Image Processing", "CS353": "Advanced Computer Graphics",
+    "CS421": "Advanced Operating Systems", "CS431": "Parallel Computing",
+    "CS441": "Compiler Construction", "CS442": "Programming Language Design",
+    "CS451": "Computer Animation", "CS452": "Computer Vision", "CS453": "Game Programming",
+    "CS461": "Intelligent Systems", "CS462": "Machine Learning", "CS463": "Pattern Recognition",
+    "CS471": "Introduction to Computer Security", "CS472": "Cryptography",
+    "CS491": "Software Quality Assurance and Testing",
+    # Information Systems specialization
+    "IS311": "Geographic Information Systems", "IS321": "Advanced Project Management",
+    "IS341": "Decision Support Systems", "IS342": "IS Strategy, Management and Acquisition",
+    "IS411": "Advanced Databases", "IS412": "Distributed and Object Databases",
+    "IS413": "Web Information Systems", "IS414": "Data Mining and Business Intelligence",
+    "IS415": "Database Administration", "IS416": "Transaction Processing",
+    "IS417": "Multimedia Databases", "IS441": "Information Quality Assurance",
+    "IS442": "IS Applications Development", "IS451": "Social Information Systems",
+    # Information Technology specialization
+    "IT311": "Network Security", "IT331": "Network Management",
+    "IT411": "Information Assurance and Security", "IT431": "Wireless and Mobile Computing",
+    "IT432": "Network Programming", "IT433": "Network Forensics",
+    "IT441": "Enterprise Architecture", "IT451": "Network Analysis and Design",
+    "IT452": "Networked Embedded Systems", "IT471": "E-Commerce",
+    "CE421": "Advanced Computer Architecture", "CE422": "Embedded Systems",
+    # Multimedia specialization
+    "MM302": "Introduction to Digital Video", "MM321": "3D Modeling and Animation",
+    "MM401": "Interactive Multimedia Development", "MM402": "Scriptwriting and Storyboarding",
+    "MM403": "Digital Audio", "MM411": "Virtual Reality", "MM412": "Human-Computer Interaction",
+    "MM421": "3D Imaging and Geometric Processing", "MM422": "Fundamentals of 2D Animation",
+}

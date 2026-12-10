@@ -1,0 +1,8 @@
+Final Exam - CS482 CS Graduation Project 2 (2023/2024 Spring)
+
+Model answer and marking scheme are attached for moderation.
+Exam committee: course coordinator and second examiner.
+Credit hours: 3. Level: 4. Prerequisites: CS381, IS221.
+Recommendation: introduce a mini project.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.

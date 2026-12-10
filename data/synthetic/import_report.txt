@@ -1,0 +1,50 @@
+Courses: 113 | Requirements: 287 | Prerequisites: 235
+Term offering source: {'timetable': 73, 'bylaw sheet': 23, 'unknown': 17}
+Offered terms: {'FALL': 47, 'SPRING': 44, 'BOTH': 22}
+
+== Credit-hour validation ==
+CS HUM       mandatory  10/10  OK   elective pool 16 h
+CS BASIC_SCI mandatory  22/22  OK   elective pool 15 h
+CS CORE      mandatory  36/36  OK   elective pool 18 h
+CS SPEC      mandatory  18/18  OK   elective pool 54 h
+CS PROJECT   mandatory  14/14  OK   elective pool 0 h
+IS HUM       mandatory  10/10  OK   elective pool 16 h
+IS BASIC_SCI mandatory  22/22  OK   elective pool 15 h
+IS CORE      mandatory  36/36  OK   elective pool 18 h
+IS SPEC      mandatory  18/18  OK   elective pool 36 h
+IS PROJECT   mandatory  14/14  OK   elective pool 0 h
+IT HUM       mandatory  10/10  OK   elective pool 16 h
+IT BASIC_SCI mandatory  22/22  OK   elective pool 15 h
+IT CORE      mandatory  36/36  OK   elective pool 18 h
+IT SPEC      mandatory  18/18  OK   elective pool 42 h
+IT PROJECT   mandatory  14/14  OK   elective pool 0 h
+MM HUM       mandatory  10/10  OK   elective pool 16 h
+MM BASIC_SCI mandatory  22/22  OK   elective pool 15 h
+MM CORE      mandatory  36/36  OK   elective pool 18 h
+MM SPEC      mandatory  18/18  OK   elective pool 33 h
+MM PROJECT   mandatory  14/14  OK   elective pool 0 h
+
+== Corrections & anomalies ==
+Code conflict: 'CS382' named 'تدريب ميدانى نظم معلومات' -> IS352 (IS451 is the 'Social IS' elective)
+Code conflict: 'IS451' named 'مشروع نظم معلومات 1' -> IS452 (IS451 is the 'Social IS' elective)
+Code conflict: 'IS452' named 'مشروع نظم معلومات 2' -> IS453 (IS451 is the 'Social IS' elective)
+Term from timetable differs from bylaw sheet for CE221: SPRING (sheet said FALL)
+Term from timetable differs from bylaw sheet for CS201: FALL (sheet said SPRING)
+Term from timetable differs from bylaw sheet for CS241: FALL (sheet said SPRING)
+Term from timetable differs from bylaw sheet for CS341: FALL (sheet said SPRING)
+Term from timetable differs from bylaw sheet for CS351: FALL (sheet said SPRING)
+Term from timetable differs from bylaw sheet for CS352: SPRING (sheet said FALL)
+Term from timetable differs from bylaw sheet for CS461: SPRING (sheet said BOTH)
+Term from timetable differs from bylaw sheet for HUM133: SPRING (sheet said FALL)
+Term from timetable differs from bylaw sheet for HUM241: SPRING (sheet said FALL)
+Term from timetable differs from bylaw sheet for IS212: SPRING (sheet said FALL)
+Term from timetable differs from bylaw sheet for IS231: SPRING (sheet said FALL)
+Term from timetable differs from bylaw sheet for IS321: FALL (sheet said BOTH)
+Term from timetable differs from bylaw sheet for IS342: SPRING (sheet said FALL)
+Term from timetable differs from bylaw sheet for IS417: FALL (sheet said SPRING)
+Term from timetable differs from bylaw sheet for IT251: FALL (sheet said SPRING)
+Term from timetable differs from bylaw sheet for MATH101: BOTH (sheet said FALL)
+Term from timetable differs from bylaw sheet for MATH102: BOTH (sheet said SPRING)
+Term from timetable differs from bylaw sheet for MATH201: BOTH (sheet said SPRING)
+Term from timetable differs from bylaw sheet for MATH301: FALL (sheet said SPRING)
+Term from timetable differs from bylaw sheet for PHYS101: BOTH (sheet said FALL)

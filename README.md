@@ -3,35 +3,68 @@
 **Smart Quality Assurance Automation & Academic Advising System**
 Data Mining final project — Faculty of Computers & Information, Assiut University.
 
-EduPulse QA is a Streamlit web app with three modules:
+| Module | What it does | Data-mining techniques |
+|--------|--------------|------------------------|
+| 📁 **Quality Archive** | Store, search and retrieve QA documents; suggest the document type; course-survey summaries. | TF-IDF + cosine similarity, Multinomial Naive Bayes |
+| 📊 **Performance Analytics** | Student groups, relations between course outcomes, course-taking sequences of strong vs. weak students, prerequisite impact. | K-Means (+ PCA), Apriori, PrefixSpan *(both implemented from scratch)* |
+| 🎓 **Academic Advisor** | For a chosen student and number of credit hours, recommends the bylaw-compliant courses that raise the expected CGPA the most, with a reason per course. | Random Forest grade prediction + bylaw rules engine + expected-CGPA ranking |
 
-| Module | What it does | Main data-mining techniques |
-|--------|--------------|-----------------------------|
-| 📁 **Quality Archive** | Store, search and auto-classify QA documents (course specs, reports, exams, surveys, minutes). | TF-IDF, cosine similarity, Naive Bayes / SVM text classification |
-| 📊 **Analytics Dashboard** | Discover patterns in student performance and course-taking sequences. | K-Means clustering, Apriori / FP-Growth, PrefixSpan, at-risk classification |
-| 🎓 **Academic Advisor** | Recommend the bylaw-compliant course plan that maximizes expected CGPA. | Grade prediction (RF / GBR / KNN-CF) + constraint-based knapsack optimization |
-
-The app runs on **synthetic data** built from the real Assiut FCI bylaw (144 credit hours, 4 majors, real course codes and prerequisites), and switches to **real anonymized data** by editing `config/config.yaml` only.
-
-## Documentation
-
-| File | Contents |
-|------|----------|
-| [docs/01_Project_Documentation.md](docs/01_Project_Documentation.md) | Proposal + SRS: objectives, requirements, data design, synthetic data, CRISP-DM methodology, algorithms, architecture, evaluation, privacy. |
-| [docs/02_Execution_Plan.md](docs/02_Execution_Plan.md) | Team roles, WBS, 5-week timeline, task list per member, interfaces, workflow, Definition of Done. |
-| [docs/03_Bylaw_Rules_Reference.md](docs/03_Bylaw_Rules_Reference.md) | Every bylaw rule the system enforces (R-01 … R-34) with article references. |
-
-## Source material
-
-* `لائحة أسيوط.pdf` — internal bylaw (credit-hour system, 2011).
-* `كلية.xlsx` — courses per category & major, credit hours, prerequisites, grade table.
-
-*(These move to `data/raw/` once the repository structure is created in task T1.1.)*
-
-## Quick start *(available after milestone M1)*
+## Run
 
 ```bash
 pip install -r requirements.txt
-python scripts/generate_synthetic.py --seed 42
-streamlit run app/Home.py
+streamlit run app.py
 ```
+
+Or use `run.sh` (Linux/macOS) / `run.bat` (Windows), which also create the virtual environment
+on first run. If `data/synthetic/` is empty, the app generates the synthetic data itself on
+the first start (≈ 20 s).
+
+Other commands:
+
+```bash
+python -m src.import_bylaw          # كلية.xlsx -> courses / requirements / prerequisites CSV
+python -m src.generate_data         # regenerate synthetic students, grades, surveys, documents
+python -m src.predictor             # retrain the grade model and print its metrics
+python -m pytest                    # 27 unit tests (bylaw rules + advisor arithmetic)
+```
+
+## Switching to real data (no code changes)
+
+1. Put real, anonymized CSV files in `data/real/` with the same columns as `data/synthetic/`
+   (`students`, `enrollments`, `surveys`, `documents`; the course catalog can be re-imported
+   with `import_bylaw`).
+2. In `config.yaml` set `data.dir: data/real`.
+
+Only `src/data_loader.py` reads files, so nothing else changes. All bylaw numbers (grade
+scale, load limits, probation, retake rules) are also in `config.yaml`.
+
+## Project structure
+
+```
+app.py                 Streamlit entry point (navigation)
+views/                 home · archive · analytics · advisor pages
+src/
+  config.py            loads config.yaml
+  data_loader.py       the only module that reads data
+  import_bylaw.py      parses the bylaw workbook (with a correction report)
+  bylaw.py             rules engine: grades, CGPA, standing, eligibility (R-xx rules)
+  generate_data.py     synthetic students/grades/surveys with planted patterns
+  synthetic_documents.py  synthetic QA documents
+  archive.py           TF-IDF search, Naive Bayes, text extraction (PDF/DOCX/TXT)
+  mining.py            K-Means, Apriori, PrefixSpan, difficulty, prerequisite impact
+  predictor.py         Random Forest grade model (+ baselines)
+  advisor.py           eligible courses -> predictions -> expected CGPA -> plan
+  ui.py                shared Streamlit helpers and chart style
+config.yaml            data folder + bylaw rules
+data/raw/              لائحة أسيوط.pdf, كلية.xlsx
+data/synthetic/        generated CSVs + documents/ + import_report.txt
+tests/                 pytest unit tests
+docs/                  documentation, execution plan, bylaw rules reference
+```
+
+## Documentation
+
+* [docs/01_Project_Documentation.md](docs/01_Project_Documentation.md) — objectives, requirements, data design, methodology, modules, evaluation
+* [docs/02_Execution_Plan.md](docs/02_Execution_Plan.md) — team roles, timeline, tasks
+* [docs/03_Bylaw_Rules_Reference.md](docs/03_Bylaw_Rules_Reference.md) — every enforced rule with its bylaw article

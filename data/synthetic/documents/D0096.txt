@@ -1,0 +1,9 @@
+Course Specification - CS321 Operating Systems
+
+Course aims: provide students with the fundamental concepts of Operating Systems.
+Credit hours: 3. Level: 3. Prerequisites: CE221.
+Facilities required: lecture halls, computer labs, data show.
+Exam committee: course coordinator and second examiner.
+تقرير مقرر - نسبة النجاح 88%
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

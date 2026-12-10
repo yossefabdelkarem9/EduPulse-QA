@@ -1,0 +1,9 @@
+Course Report - CS472 Cryptography (2024/2025 Fall)
+
+Course report for Cryptography (CS472), academic year 2024/2025, Fall semester.
+Number of students registered: 10. Number of students who completed the course: 10.
+Action plan for the next academic year: offer extra office hours for weak students.
+The meeting was adjourned; next meeting in one month.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,0 +1,9 @@
+Course Specification - IS341 Decision Support Systems
+
+Course aims: provide students with the fundamental concepts of Decision Support Systems.
+Credit hours: 3. Level: 3. Prerequisites: IS201.
+Course contents: introduction to Decision Support Systems; core principles; applications; case studies.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

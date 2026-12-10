@@ -1,0 +1,9 @@
+Course Specification - IS442 IS Applications Development
+
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+توصيف مقرر: تطوير تطبيقات نظم المعلومات
+Facilities required: lecture halls, computer labs, data show.
+Recommendation: update the course specification.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.

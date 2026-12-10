@@ -1,7 +1,8 @@
 # 03 — Bylaw Rules Reference (Assiut FCI, Credit-Hour Bylaw 2011)
 
 > **Purpose.** This file is the single source of truth for every rule the system enforces.
-> Every rule has an ID (`R-xx`) that is referenced from code (`config/bylaw.yaml`, `edupulse/rules/`) and from tests.
+> Every rule has an ID (`R-xx`) that is referenced from code (`config.yaml`, `src/bylaw.py`) and from tests.
+> Rules marked *(info)* are documented for completeness but not enforced by the advisor in this version.
 > Source documents: `لائحة أسيوط.pdf` (articles cited below) and `كلية.xlsx` (course lists, prerequisites, grade table).
 
 ---
@@ -37,13 +38,13 @@
 | ID | Rule | Source |
 |----|------|--------|
 | R-10 | Regular semester load: **min 12, max 18** credit hours. | Art. 8.3 |
-| R-11 | College council may allow going below min / above max for **graduation** or **medical** reasons (modelled as an `override` flag, never automatic). | Art. 8.3 |
+| R-11 | *(info)* College council may allow going below min / above max for **graduation** or **medical** reasons — never applied automatically. | Art. 8.3 |
 | R-12 | A student may register a course **only if all its prerequisites are passed**. | Art. 8.5 |
-| R-13 | Exception (needs department approval): student previously registered the prerequisite and failed it, **or** registers the course and its prerequisite in the same semester. The advisor shows these as *"needs approval"*, never as normal recommendations. | Art. 8.5 |
-| R-14 | Withdrawal is allowed only if remaining load stays **≥ 12** hours; grade recorded as `W` (not counted in GPA). | Art. 9.1 |
+| R-13 | Exception (needs department approval): student previously registered the prerequisite and failed it, **or** registers the course and its prerequisite in the same semester. *(info — the advisor never recommends such cases.)* | Art. 8.5 |
+| R-14 | *(info)* Withdrawal is allowed only if remaining load stays **≥ 12** hours; grade recorded as `W` (not counted in GPA). | Art. 9.1 |
 | R-15 | Student on **academic probation** may register **max 12 hours**; in the graduation semester **+1 course** if it is enough to graduate. Does not apply to summer. | Art. 17 |
 | R-16 | Summer semester: 8 weeks. *(Max summer load is not stated in the bylaw → configurable, default 6 hours — **to be confirmed with the college**.)* | Art. 7 |
-| R-17 | Courses are offered in a specific term (`الترم`: الاول = Fall, الثانى = Spring, or both). The advisor recommends only courses offered in the target term. | xlsx |
+| R-17 | Courses are offered in a specific term (`الترم`: الاول = Fall, الثانى = Spring, or both). Configurable: `term_offering: strict` recommends only courses offered in the target term. Default is `ignore`, because the sheet's term column is inconsistent (e.g. CS141 → CS241 → CS211 → CS311 → CS431 are all marked Spring, which would make the CS degree impossible in 8 semesters). | xlsx |
 
 ---
 
@@ -88,7 +89,7 @@ Course mark out of 100 = 50 coursework (25 periodic + 25 midterm) + 50 final exa
 | R-33 | The advisor **may** add **up to 6 extra credit hours** beyond graduation requirements, as **new electives not studied before**, to raise CGPA (needs department + college council approval). | Art. 10 |
 | R-34 | Probation: CGPA < 2.00 in any semester except the first → probation next semester; must reach 2.0 within **3 consecutive semesters**; warning after 2. | Art. 17 |
 
-> **GPA-replacement policy (configurable).** Art. 15 says the actual grade "is counted" after a successful retake. The system implements **grade replacement** (the old attempt is kept in the transcript but excluded from CGPA) as the default `retake_policy: replace`. An alternative `retake_policy: average` (both attempts counted) is supported by config only, so the college can change it **without code changes**. *(To be confirmed with the college — see open questions.)*
+> **GPA-replacement policy (configurable).** Art. 15 says the actual grade "is counted" after a successful retake. The system implements **grade replacement** (the old attempt is kept in the transcript but excluded from CGPA), set in `config.yaml` as `retake_policy: replace`. *(To be confirmed with the college — see open questions.)*
 
 ---
 
@@ -106,3 +107,13 @@ Course mark out of 100 = 50 coursework (25 periodic + 25 midterm) + 50 final exa
 `<DEPT><LEVEL><AREA><SEQ>` — e.g. `CS 361`: department **CS**, level **3**, sub-area **6** (AI area), sequence **1**.
 Prefixes: `HUM`, `MATH`, `PHYS`, `EE`, `CS`, `IS`, `IT`, `MM`, `CE`.
 The first digit (level) is used as a feature by the data-mining models (course level vs. grade).
+
+---
+
+## 7. Workbook corrections applied by the importer
+
+The importer (`src/import_bylaw.py`) writes every fix to `data/synthetic/import_report.txt`:
+
+* Course codes normalized (`CS 141`, `CS141  `, ` CE 221` → `CS141`, `CE221`); typo `CS652` → `CS352`.
+* IS code conflict: the projects sheet lists the IS graduation projects as IS451/IS452, but IS451 is also the "Social Information Systems" elective. The IS level-4 sheet uses IS452/IS453 for the projects, so that coding is used. The IS field training listed as `CS 382` in the IS level-3 sheet is IS352.
+* Validation: for all four majors the mandatory credit totals match the bylaw exactly (HUM 10, Basic Sciences 22, Computing Core 36, Specialization 18, Projects 14 = 100 mandatory + 44 elective = 144).

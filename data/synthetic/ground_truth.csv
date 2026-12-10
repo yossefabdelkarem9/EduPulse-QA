@@ -1,0 +1,1001 @@
+student_id,profile
+S2019-0000,Struggling
+S2020-0001,Struggling
+S2021-0002,Strong programmer
+S2022-0003,Strong programmer
+S2023-0004,High achiever
+S2024-0005,Average
+S2025-0006,Strong in math
+S2019-0007,High achiever
+S2020-0008,Struggling
+S2021-0009,Average
+S2022-0010,Average
+S2023-0011,Strong in math
+S2024-0012,Strong in math
+S2025-0013,Struggling
+S2019-0014,Average
+S2020-0015,Struggling
+S2021-0016,Average
+S2022-0017,Strong programmer
+S2023-0018,Average
+S2024-0019,Average
+S2025-0020,High achiever
+S2019-0021,Average
+S2020-0022,Strong in math
+S2021-0023,Average
+S2022-0024,Strong in math
+S2023-0025,Average
+S2024-0026,Strong in math
+S2025-0027,Average
+S2019-0028,Average
+S2020-0029,Strong programmer
+S2021-0030,Average
+S2022-0031,Strong programmer
+S2023-0032,Average
+S2024-0033,Strong in math
+S2025-0034,Strong programmer
+S2019-0035,Strong programmer
+S2020-0036,Struggling
+S2021-0037,High achiever
+S2022-0038,Struggling
+S2023-0039,Strong programmer
+S2024-0040,Strong in math
+S2025-0041,Strong programmer
+S2019-0042,Struggling
+S2020-0043,Strong programmer
+S2021-0044,Strong in math
+S2022-0045,Struggling
+S2023-0046,Strong in math
+S2024-0047,Struggling
+S2025-0048,Strong programmer
+S2019-0049,Struggling
+S2020-0050,Strong programmer
+S2021-0051,High achiever
+S2022-0052,Struggling
+S2023-0053,Strong in math
+S2024-0054,Average
+S2025-0055,Average
+S2019-0056,Strong programmer
+S2020-0057,Struggling
+S2021-0058,Strong programmer
+S2022-0059,Strong in math
+S2023-0060,High achiever
+S2024-0061,Average
+S2025-0062,Strong in math
+S2019-0063,Average
+S2020-0064,High achiever
+S2021-0065,Average
+S2022-0066,Strong programmer
+S2023-0067,High achiever
+S2024-0068,Strong in math
+S2025-0069,High achiever
+S2019-0070,High achiever
+S2020-0071,Average
+S2021-0072,Strong programmer
+S2022-0073,Strong programmer
+S2023-0074,Average
+S2024-0075,Average
+S2025-0076,Struggling
+S2019-0077,Struggling
+S2020-0078,Average
+S2021-0079,Strong programmer
+S2022-0080,Strong in math
+S2023-0081,Average
+S2024-0082,Strong in math
+S2025-0083,High achiever
+S2019-0084,High achiever
+S2020-0085,Average
+S2021-0086,Struggling
+S2022-0087,Average
+S2023-0088,Struggling
+S2024-0089,High achiever
+S2025-0090,Struggling
+S2019-0091,High achiever
+S2020-0092,High achiever
+S2021-0093,Average
+S2022-0094,Strong programmer
+S2023-0095,Struggling
+S2024-0096,Strong in math
+S2025-0097,Average
+S2019-0098,High achiever
+S2020-0099,Strong programmer
+S2021-0100,Average
+S2022-0101,Struggling
+S2023-0102,Strong programmer
+S2024-0103,Average
+S2025-0104,Strong in math
+S2019-0105,Strong in math
+S2020-0106,Strong in math
+S2021-0107,Average
+S2022-0108,Strong in math
+S2023-0109,High achiever
+S2024-0110,High achiever
+S2025-0111,Average
+S2019-0112,Strong in math
+S2020-0113,High achiever
+S2021-0114,High achiever
+S2022-0115,Strong programmer
+S2023-0116,Struggling
+S2024-0117,Strong in math
+S2025-0118,High achiever
+S2019-0119,Average
+S2020-0120,Strong in math
+S2021-0121,Struggling
+S2022-0122,Strong programmer
+S2023-0123,Strong programmer
+S2024-0124,Strong programmer
+S2025-0125,High achiever
+S2019-0126,Struggling
+S2020-0127,High achiever
+S2021-0128,High achiever
+S2022-0129,Average
+S2023-0130,Average
+S2024-0131,Strong programmer
+S2025-0132,Strong in math
+S2019-0133,High achiever
+S2020-0134,Strong programmer
+S2021-0135,Struggling
+S2022-0136,Strong in math
+S2023-0137,Strong in math
+S2024-0138,Struggling
+S2025-0139,Strong programmer
+S2019-0140,Struggling
+S2020-0141,Average
+S2021-0142,Strong in math
+S2022-0143,High achiever
+S2023-0144,Strong programmer
+S2024-0145,Strong in math
+S2025-0146,Strong programmer
+S2019-0147,High achiever
+S2020-0148,Strong programmer
+S2021-0149,Strong in math
+S2022-0150,Strong in math
+S2023-0151,Struggling
+S2024-0152,Average
+S2025-0153,Strong programmer
+S2019-0154,High achiever
+S2020-0155,Strong programmer
+S2021-0156,Strong programmer
+S2022-0157,Average
+S2023-0158,High achiever
+S2024-0159,Strong programmer
+S2025-0160,Strong in math
+S2019-0161,Average
+S2020-0162,Strong in math
+S2021-0163,Struggling
+S2022-0164,Strong programmer
+S2023-0165,Strong in math
+S2024-0166,Strong in math
+S2025-0167,Strong in math
+S2019-0168,Strong programmer
+S2020-0169,Average
+S2021-0170,Struggling
+S2022-0171,Strong programmer
+S2023-0172,Struggling
+S2024-0173,High achiever
+S2025-0174,Struggling
+S2019-0175,Strong in math
+S2020-0176,High achiever
+S2021-0177,High achiever
+S2022-0178,Strong programmer
+S2023-0179,Average
+S2024-0180,Average
+S2025-0181,Strong programmer
+S2019-0182,Average
+S2020-0183,High achiever
+S2021-0184,Strong in math
+S2022-0185,Struggling
+S2023-0186,Average
+S2024-0187,Strong programmer
+S2025-0188,High achiever
+S2019-0189,Strong programmer
+S2020-0190,Strong programmer
+S2021-0191,Struggling
+S2022-0192,Strong programmer
+S2023-0193,Strong in math
+S2024-0194,Struggling
+S2025-0195,Strong programmer
+S2019-0196,Strong programmer
+S2020-0197,Struggling
+S2021-0198,Average
+S2022-0199,Average
+S2023-0200,High achiever
+S2024-0201,Strong programmer
+S2025-0202,Struggling
+S2019-0203,Average
+S2020-0204,Struggling
+S2021-0205,Strong in math
+S2022-0206,Struggling
+S2023-0207,Struggling
+S2024-0208,Struggling
+S2025-0209,Strong programmer
+S2019-0210,Average
+S2020-0211,Strong in math
+S2021-0212,Strong programmer
+S2022-0213,Strong programmer
+S2023-0214,Strong programmer
+S2024-0215,High achiever
+S2025-0216,Strong in math
+S2019-0217,Strong programmer
+S2020-0218,Average
+S2021-0219,Strong in math
+S2022-0220,High achiever
+S2023-0221,Struggling
+S2024-0222,Struggling
+S2025-0223,Strong in math
+S2019-0224,Strong programmer
+S2020-0225,Average
+S2021-0226,Strong programmer
+S2022-0227,Average
+S2023-0228,High achiever
+S2024-0229,Strong in math
+S2025-0230,High achiever
+S2019-0231,Strong in math
+S2020-0232,High achiever
+S2021-0233,Average
+S2022-0234,Strong in math
+S2023-0235,Average
+S2024-0236,Strong programmer
+S2025-0237,High achiever
+S2019-0238,Strong programmer
+S2020-0239,Average
+S2021-0240,Strong programmer
+S2022-0241,Average
+S2023-0242,Struggling
+S2024-0243,Strong in math
+S2025-0244,Average
+S2019-0245,High achiever
+S2020-0246,High achiever
+S2021-0247,High achiever
+S2022-0248,Strong in math
+S2023-0249,Strong programmer
+S2024-0250,Strong programmer
+S2025-0251,Average
+S2019-0252,High achiever
+S2020-0253,Struggling
+S2021-0254,Strong programmer
+S2022-0255,Strong in math
+S2023-0256,Strong programmer
+S2024-0257,High achiever
+S2025-0258,Average
+S2019-0259,Strong in math
+S2020-0260,Average
+S2021-0261,Average
+S2022-0262,Average
+S2023-0263,Strong programmer
+S2024-0264,Strong in math
+S2025-0265,Strong in math
+S2019-0266,Strong in math
+S2020-0267,Strong in math
+S2021-0268,Strong programmer
+S2022-0269,Average
+S2023-0270,Average
+S2024-0271,Strong in math
+S2025-0272,Strong programmer
+S2019-0273,Average
+S2020-0274,Strong programmer
+S2021-0275,Strong programmer
+S2022-0276,Strong in math
+S2023-0277,Strong programmer
+S2024-0278,Strong in math
+S2025-0279,Average
+S2019-0280,Average
+S2020-0281,Struggling
+S2021-0282,Average
+S2022-0283,Strong programmer
+S2023-0284,Average
+S2024-0285,Strong programmer
+S2025-0286,High achiever
+S2019-0287,Strong programmer
+S2020-0288,Strong programmer
+S2021-0289,High achiever
+S2022-0290,Struggling
+S2023-0291,Average
+S2024-0292,Strong in math
+S2025-0293,Strong programmer
+S2019-0294,Struggling
+S2020-0295,Strong in math
+S2021-0296,Strong programmer
+S2022-0297,Average
+S2023-0298,Strong in math
+S2024-0299,Strong programmer
+S2025-0300,Struggling
+S2019-0301,High achiever
+S2020-0302,High achiever
+S2021-0303,Strong in math
+S2022-0304,High achiever
+S2023-0305,Struggling
+S2024-0306,High achiever
+S2025-0307,Strong programmer
+S2019-0308,Average
+S2020-0309,High achiever
+S2021-0310,High achiever
+S2022-0311,Average
+S2023-0312,Strong programmer
+S2024-0313,Strong in math
+S2025-0314,Average
+S2019-0315,Strong in math
+S2020-0316,Strong programmer
+S2021-0317,High achiever
+S2022-0318,Struggling
+S2023-0319,High achiever
+S2024-0320,Average
+S2025-0321,Strong programmer
+S2019-0322,Struggling
+S2020-0323,Struggling
+S2021-0324,Strong programmer
+S2022-0325,Strong programmer
+S2023-0326,Strong in math
+S2024-0327,Average
+S2025-0328,Average
+S2019-0329,Strong in math
+S2020-0330,Strong programmer
+S2021-0331,Strong programmer
+S2022-0332,Average
+S2023-0333,Average
+S2024-0334,Struggling
+S2025-0335,Struggling
+S2019-0336,Strong programmer
+S2020-0337,Struggling
+S2021-0338,High achiever
+S2022-0339,Strong in math
+S2023-0340,Struggling
+S2024-0341,Strong in math
+S2025-0342,Average
+S2019-0343,Strong in math
+S2020-0344,Struggling
+S2021-0345,Strong in math
+S2022-0346,High achiever
+S2023-0347,Struggling
+S2024-0348,Struggling
+S2025-0349,Struggling
+S2019-0350,Struggling
+S2020-0351,Strong programmer
+S2021-0352,Average
+S2022-0353,Strong in math
+S2023-0354,Average
+S2024-0355,High achiever
+S2025-0356,Strong programmer
+S2019-0357,Average
+S2020-0358,Average
+S2021-0359,Average
+S2022-0360,Struggling
+S2023-0361,Strong programmer
+S2024-0362,High achiever
+S2025-0363,High achiever
+S2019-0364,Average
+S2020-0365,High achiever
+S2021-0366,Average
+S2022-0367,Struggling
+S2023-0368,High achiever
+S2024-0369,Struggling
+S2025-0370,Strong in math
+S2019-0371,Strong in math
+S2020-0372,Average
+S2021-0373,Average
+S2022-0374,Average
+S2023-0375,Struggling
+S2024-0376,Average
+S2025-0377,Average
+S2019-0378,Strong in math
+S2020-0379,Strong in math
+S2021-0380,Struggling
+S2022-0381,Average
+S2023-0382,Struggling
+S2024-0383,High achiever
+S2025-0384,High achiever
+S2019-0385,High achiever
+S2020-0386,Strong in math
+S2021-0387,High achiever
+S2022-0388,Average
+S2023-0389,Average
+S2024-0390,Strong programmer
+S2025-0391,Strong in math
+S2019-0392,Strong programmer
+S2020-0393,Strong programmer
+S2021-0394,Strong programmer
+S2022-0395,Struggling
+S2023-0396,High achiever
+S2024-0397,Strong in math
+S2025-0398,Strong programmer
+S2019-0399,High achiever
+S2020-0400,Strong programmer
+S2021-0401,Struggling
+S2022-0402,Strong in math
+S2023-0403,High achiever
+S2024-0404,Strong programmer
+S2025-0405,Average
+S2019-0406,Struggling
+S2020-0407,Strong in math
+S2021-0408,Strong programmer
+S2022-0409,Struggling
+S2023-0410,Struggling
+S2024-0411,Average
+S2025-0412,Strong in math
+S2019-0413,High achiever
+S2020-0414,High achiever
+S2021-0415,Average
+S2022-0416,Average
+S2023-0417,High achiever
+S2024-0418,Struggling
+S2025-0419,High achiever
+S2019-0420,Strong programmer
+S2020-0421,Strong programmer
+S2021-0422,High achiever
+S2022-0423,Strong in math
+S2023-0424,High achiever
+S2024-0425,Strong in math
+S2025-0426,Average
+S2019-0427,High achiever
+S2020-0428,Strong programmer
+S2021-0429,Struggling
+S2022-0430,Strong programmer
+S2023-0431,Struggling
+S2024-0432,Average
+S2025-0433,Average
+S2019-0434,Average
+S2020-0435,Struggling
+S2021-0436,Struggling
+S2022-0437,Strong programmer
+S2023-0438,Strong programmer
+S2024-0439,Strong programmer
+S2025-0440,High achiever
+S2019-0441,Strong programmer
+S2020-0442,High achiever
+S2021-0443,Average
+S2022-0444,Strong in math
+S2023-0445,Strong programmer
+S2024-0446,High achiever
+S2025-0447,Average
+S2019-0448,High achiever
+S2020-0449,Strong programmer
+S2021-0450,Strong in math
+S2022-0451,Strong in math
+S2023-0452,High achiever
+S2024-0453,Average
+S2025-0454,Struggling
+S2019-0455,Strong in math
+S2020-0456,Strong programmer
+S2021-0457,Strong in math
+S2022-0458,Struggling
+S2023-0459,Strong in math
+S2024-0460,Strong programmer
+S2025-0461,High achiever
+S2019-0462,High achiever
+S2020-0463,Strong programmer
+S2021-0464,Average
+S2022-0465,Strong programmer
+S2023-0466,Average
+S2024-0467,Struggling
+S2025-0468,Average
+S2019-0469,High achiever
+S2020-0470,Strong programmer
+S2021-0471,Average
+S2022-0472,Strong programmer
+S2023-0473,High achiever
+S2024-0474,High achiever
+S2025-0475,Strong programmer
+S2019-0476,Strong programmer
+S2020-0477,Strong programmer
+S2021-0478,Strong in math
+S2022-0479,Average
+S2023-0480,Average
+S2024-0481,Average
+S2025-0482,Struggling
+S2019-0483,Strong in math
+S2020-0484,Strong programmer
+S2021-0485,Average
+S2022-0486,Strong in math
+S2023-0487,Struggling
+S2024-0488,Strong programmer
+S2025-0489,Struggling
+S2019-0490,Strong programmer
+S2020-0491,Average
+S2021-0492,Struggling
+S2022-0493,Average
+S2023-0494,Strong programmer
+S2024-0495,Strong in math
+S2025-0496,Average
+S2019-0497,Average
+S2020-0498,Average
+S2021-0499,Strong programmer
+S2022-0500,Average
+S2023-0501,Strong programmer
+S2024-0502,Average
+S2025-0503,High achiever
+S2019-0504,Average
+S2020-0505,Strong programmer
+S2021-0506,Average
+S2022-0507,High achiever
+S2023-0508,Average
+S2024-0509,Struggling
+S2025-0510,Struggling
+S2019-0511,Strong in math
+S2020-0512,Strong programmer
+S2021-0513,Average
+S2022-0514,Strong programmer
+S2023-0515,Strong programmer
+S2024-0516,Strong in math
+S2025-0517,Average
+S2019-0518,Strong programmer
+S2020-0519,High achiever
+S2021-0520,Strong programmer
+S2022-0521,Strong in math
+S2023-0522,Average
+S2024-0523,Strong programmer
+S2025-0524,High achiever
+S2019-0525,Average
+S2020-0526,Strong in math
+S2021-0527,Struggling
+S2022-0528,Struggling
+S2023-0529,Struggling
+S2024-0530,Strong programmer
+S2025-0531,Strong in math
+S2019-0532,Strong programmer
+S2020-0533,Average
+S2021-0534,Strong programmer
+S2022-0535,High achiever
+S2023-0536,Struggling
+S2024-0537,Struggling
+S2025-0538,Average
+S2019-0539,Strong in math
+S2020-0540,Strong in math
+S2021-0541,Strong in math
+S2022-0542,Struggling
+S2023-0543,Strong in math
+S2024-0544,High achiever
+S2025-0545,Struggling
+S2019-0546,Average
+S2020-0547,Average
+S2021-0548,Strong in math
+S2022-0549,Struggling
+S2023-0550,Strong programmer
+S2024-0551,Strong in math
+S2025-0552,High achiever
+S2019-0553,Average
+S2020-0554,Struggling
+S2021-0555,High achiever
+S2022-0556,High achiever
+S2023-0557,Strong programmer
+S2024-0558,High achiever
+S2025-0559,Average
+S2019-0560,High achiever
+S2020-0561,Strong in math
+S2021-0562,Average
+S2022-0563,Strong programmer
+S2023-0564,Average
+S2024-0565,Strong in math
+S2025-0566,High achiever
+S2019-0567,Average
+S2020-0568,High achiever
+S2021-0569,Average
+S2022-0570,Average
+S2023-0571,Strong programmer
+S2024-0572,Struggling
+S2025-0573,Average
+S2019-0574,Strong programmer
+S2020-0575,Average
+S2021-0576,Average
+S2022-0577,Strong in math
+S2023-0578,Average
+S2024-0579,High achiever
+S2025-0580,High achiever
+S2019-0581,High achiever
+S2020-0582,Average
+S2021-0583,Struggling
+S2022-0584,Average
+S2023-0585,High achiever
+S2024-0586,Struggling
+S2025-0587,High achiever
+S2019-0588,High achiever
+S2020-0589,Average
+S2021-0590,Strong programmer
+S2022-0591,Strong programmer
+S2023-0592,Average
+S2024-0593,Strong in math
+S2025-0594,Strong programmer
+S2019-0595,Average
+S2020-0596,Average
+S2021-0597,Average
+S2022-0598,Strong in math
+S2023-0599,Strong programmer
+S2024-0600,Strong programmer
+S2025-0601,Strong in math
+S2019-0602,High achiever
+S2020-0603,High achiever
+S2021-0604,Struggling
+S2022-0605,High achiever
+S2023-0606,Struggling
+S2024-0607,Struggling
+S2025-0608,Struggling
+S2019-0609,High achiever
+S2020-0610,High achiever
+S2021-0611,Strong in math
+S2022-0612,Struggling
+S2023-0613,High achiever
+S2024-0614,Strong in math
+S2025-0615,Struggling
+S2019-0616,Strong programmer
+S2020-0617,High achiever
+S2021-0618,Strong programmer
+S2022-0619,Strong programmer
+S2023-0620,Strong in math
+S2024-0621,Strong programmer
+S2025-0622,Strong in math
+S2019-0623,Strong in math
+S2020-0624,Struggling
+S2021-0625,Average
+S2022-0626,Strong programmer
+S2023-0627,Strong programmer
+S2024-0628,Average
+S2025-0629,Average
+S2019-0630,Strong programmer
+S2020-0631,Strong programmer
+S2021-0632,Strong in math
+S2022-0633,High achiever
+S2023-0634,High achiever
+S2024-0635,Average
+S2025-0636,Struggling
+S2019-0637,Strong in math
+S2020-0638,Struggling
+S2021-0639,Average
+S2022-0640,Strong in math
+S2023-0641,Average
+S2024-0642,Struggling
+S2025-0643,Strong in math
+S2019-0644,High achiever
+S2020-0645,Average
+S2021-0646,Average
+S2022-0647,Average
+S2023-0648,Struggling
+S2024-0649,Strong programmer
+S2025-0650,Struggling
+S2019-0651,Strong programmer
+S2020-0652,High achiever
+S2021-0653,Strong in math
+S2022-0654,High achiever
+S2023-0655,High achiever
+S2024-0656,High achiever
+S2025-0657,Strong programmer
+S2019-0658,High achiever
+S2020-0659,Struggling
+S2021-0660,Struggling
+S2022-0661,Average
+S2023-0662,High achiever
+S2024-0663,High achiever
+S2025-0664,High achiever
+S2019-0665,Average
+S2020-0666,High achiever
+S2021-0667,Average
+S2022-0668,Strong in math
+S2023-0669,Strong in math
+S2024-0670,High achiever
+S2025-0671,Strong in math
+S2019-0672,Average
+S2020-0673,Struggling
+S2021-0674,Struggling
+S2022-0675,Strong programmer
+S2023-0676,Average
+S2024-0677,High achiever
+S2025-0678,Average
+S2019-0679,Average
+S2020-0680,Strong in math
+S2021-0681,Average
+S2022-0682,Strong in math
+S2023-0683,Strong in math
+S2024-0684,Strong in math
+S2025-0685,Average
+S2019-0686,Strong programmer
+S2020-0687,Average
+S2021-0688,Strong in math
+S2022-0689,Strong programmer
+S2023-0690,Strong in math
+S2024-0691,Strong programmer
+S2025-0692,Strong in math
+S2019-0693,Strong in math
+S2020-0694,Strong in math
+S2021-0695,Struggling
+S2022-0696,Struggling
+S2023-0697,Average
+S2024-0698,Average
+S2025-0699,Struggling
+S2019-0700,Strong programmer
+S2020-0701,Average
+S2021-0702,Average
+S2022-0703,High achiever
+S2023-0704,Struggling
+S2024-0705,Average
+S2025-0706,Average
+S2019-0707,Strong programmer
+S2020-0708,Average
+S2021-0709,Average
+S2022-0710,High achiever
+S2023-0711,High achiever
+S2024-0712,High achiever
+S2025-0713,High achiever
+S2019-0714,Average
+S2020-0715,Strong programmer
+S2021-0716,Average
+S2022-0717,Average
+S2023-0718,Average
+S2024-0719,Struggling
+S2025-0720,Struggling
+S2019-0721,Average
+S2020-0722,Strong programmer
+S2021-0723,Strong programmer
+S2022-0724,Average
+S2023-0725,Average
+S2024-0726,Strong in math
+S2025-0727,Strong programmer
+S2019-0728,Strong in math
+S2020-0729,Average
+S2021-0730,High achiever
+S2022-0731,Struggling
+S2023-0732,Strong programmer
+S2024-0733,High achiever
+S2025-0734,Struggling
+S2019-0735,Strong programmer
+S2020-0736,Strong programmer
+S2021-0737,Strong programmer
+S2022-0738,Struggling
+S2023-0739,Struggling
+S2024-0740,Strong programmer
+S2025-0741,Struggling
+S2019-0742,Strong programmer
+S2020-0743,Struggling
+S2021-0744,Struggling
+S2022-0745,Strong programmer
+S2023-0746,Average
+S2024-0747,Strong programmer
+S2025-0748,Average
+S2019-0749,Average
+S2020-0750,High achiever
+S2021-0751,Strong in math
+S2022-0752,Average
+S2023-0753,Strong programmer
+S2024-0754,Strong programmer
+S2025-0755,Strong programmer
+S2019-0756,High achiever
+S2020-0757,Strong programmer
+S2021-0758,Strong in math
+S2022-0759,Struggling
+S2023-0760,Strong programmer
+S2024-0761,Struggling
+S2025-0762,Strong programmer
+S2019-0763,Struggling
+S2020-0764,Struggling
+S2021-0765,Average
+S2022-0766,Struggling
+S2023-0767,Strong programmer
+S2024-0768,Strong in math
+S2025-0769,High achiever
+S2019-0770,Strong in math
+S2020-0771,Struggling
+S2021-0772,Strong programmer
+S2022-0773,Struggling
+S2023-0774,Average
+S2024-0775,Strong in math
+S2025-0776,Average
+S2019-0777,Strong programmer
+S2020-0778,High achiever
+S2021-0779,Average
+S2022-0780,Strong in math
+S2023-0781,Strong in math
+S2024-0782,Strong programmer
+S2025-0783,Average
+S2019-0784,Average
+S2020-0785,Strong in math
+S2021-0786,Average
+S2022-0787,Struggling
+S2023-0788,Struggling
+S2024-0789,Struggling
+S2025-0790,Average
+S2019-0791,Strong programmer
+S2020-0792,High achiever
+S2021-0793,Struggling
+S2022-0794,Strong in math
+S2023-0795,Average
+S2024-0796,Strong in math
+S2025-0797,Strong programmer
+S2019-0798,Average
+S2020-0799,Average
+S2021-0800,High achiever
+S2022-0801,Average
+S2023-0802,Strong programmer
+S2024-0803,Average
+S2025-0804,Strong in math
+S2019-0805,Average
+S2020-0806,Struggling
+S2021-0807,Struggling
+S2022-0808,Strong in math
+S2023-0809,Struggling
+S2024-0810,Average
+S2025-0811,Strong in math
+S2019-0812,Struggling
+S2020-0813,Strong programmer
+S2021-0814,Struggling
+S2022-0815,Strong programmer
+S2023-0816,Strong programmer
+S2024-0817,Strong in math
+S2025-0818,Strong in math
+S2019-0819,Average
+S2020-0820,Average
+S2021-0821,Average
+S2022-0822,High achiever
+S2023-0823,Average
+S2024-0824,Strong programmer
+S2025-0825,Struggling
+S2019-0826,Strong programmer
+S2020-0827,Strong programmer
+S2021-0828,Average
+S2022-0829,Average
+S2023-0830,High achiever
+S2024-0831,Strong programmer
+S2025-0832,Strong programmer
+S2019-0833,High achiever
+S2020-0834,Strong programmer
+S2021-0835,Struggling
+S2022-0836,Struggling
+S2023-0837,Struggling
+S2024-0838,High achiever
+S2025-0839,Strong in math
+S2019-0840,Struggling
+S2020-0841,Average
+S2021-0842,Strong programmer
+S2022-0843,Average
+S2023-0844,High achiever
+S2024-0845,High achiever
+S2025-0846,High achiever
+S2019-0847,Strong in math
+S2020-0848,Struggling
+S2021-0849,Average
+S2022-0850,High achiever
+S2023-0851,Strong programmer
+S2024-0852,Strong in math
+S2025-0853,Strong programmer
+S2019-0854,Strong in math
+S2020-0855,High achiever
+S2021-0856,High achiever
+S2022-0857,Strong in math
+S2023-0858,Average
+S2024-0859,High achiever
+S2025-0860,Struggling
+S2019-0861,Strong programmer
+S2020-0862,Strong programmer
+S2021-0863,Struggling
+S2022-0864,Struggling
+S2023-0865,Average
+S2024-0866,Strong in math
+S2025-0867,High achiever
+S2019-0868,Strong programmer
+S2020-0869,High achiever
+S2021-0870,Strong in math
+S2022-0871,Average
+S2023-0872,Average
+S2024-0873,Strong in math
+S2025-0874,Average
+S2019-0875,High achiever
+S2020-0876,Strong programmer
+S2021-0877,Strong programmer
+S2022-0878,High achiever
+S2023-0879,Average
+S2024-0880,Struggling
+S2025-0881,Average
+S2019-0882,Average
+S2020-0883,High achiever
+S2021-0884,High achiever
+S2022-0885,Strong in math
+S2023-0886,Strong programmer
+S2024-0887,Average
+S2025-0888,Average
+S2019-0889,Average
+S2020-0890,Average
+S2021-0891,Strong in math
+S2022-0892,High achiever
+S2023-0893,Strong programmer
+S2024-0894,Average
+S2025-0895,Strong programmer
+S2019-0896,Strong in math
+S2020-0897,Strong programmer
+S2021-0898,Average
+S2022-0899,High achiever
+S2023-0900,Struggling
+S2024-0901,High achiever
+S2025-0902,High achiever
+S2019-0903,Strong in math
+S2020-0904,High achiever
+S2021-0905,High achiever
+S2022-0906,Strong in math
+S2023-0907,Average
+S2024-0908,Average
+S2025-0909,Average
+S2019-0910,Strong in math
+S2020-0911,Struggling
+S2021-0912,Average
+S2022-0913,Struggling
+S2023-0914,High achiever
+S2024-0915,High achiever
+S2025-0916,Strong in math
+S2019-0917,Strong programmer
+S2020-0918,Struggling
+S2021-0919,Struggling
+S2022-0920,Strong in math
+S2023-0921,Average
+S2024-0922,Struggling
+S2025-0923,Strong programmer
+S2019-0924,Struggling
+S2020-0925,Strong in math
+S2021-0926,Strong in math
+S2022-0927,Strong programmer
+S2023-0928,Strong programmer
+S2024-0929,Strong programmer
+S2025-0930,Strong programmer
+S2019-0931,Struggling
+S2020-0932,Strong programmer
+S2021-0933,Average
+S2022-0934,High achiever
+S2023-0935,Struggling
+S2024-0936,Strong in math
+S2025-0937,Strong in math
+S2019-0938,Strong programmer
+S2020-0939,Strong programmer
+S2021-0940,Struggling
+S2022-0941,High achiever
+S2023-0942,Average
+S2024-0943,Strong programmer
+S2025-0944,Strong programmer
+S2019-0945,Average
+S2020-0946,Average
+S2021-0947,Struggling
+S2022-0948,Strong in math
+S2023-0949,Struggling
+S2024-0950,Strong in math
+S2025-0951,Strong in math
+S2019-0952,Average
+S2020-0953,Average
+S2021-0954,Average
+S2022-0955,Struggling
+S2023-0956,Struggling
+S2024-0957,Strong in math
+S2025-0958,Strong in math
+S2019-0959,Strong programmer
+S2020-0960,Average
+S2021-0961,Average
+S2022-0962,Struggling
+S2023-0963,Strong programmer
+S2024-0964,Strong programmer
+S2025-0965,Average
+S2019-0966,Average
+S2020-0967,Average
+S2021-0968,Strong programmer
+S2022-0969,High achiever
+S2023-0970,Strong programmer
+S2024-0971,Average
+S2025-0972,Average
+S2019-0973,Average
+S2020-0974,Strong programmer
+S2021-0975,High achiever
+S2022-0976,Strong in math
+S2023-0977,High achiever
+S2024-0978,Strong programmer
+S2025-0979,Strong programmer
+S2019-0980,Average
+S2020-0981,Strong in math
+S2021-0982,Average
+S2022-0983,High achiever
+S2023-0984,Average
+S2024-0985,Strong in math
+S2025-0986,High achiever
+S2019-0987,Average
+S2020-0988,Strong in math
+S2021-0989,Average
+S2022-0990,Average
+S2023-0991,Strong programmer
+S2024-0992,Strong programmer
+S2025-0993,Strong programmer
+S2019-0994,High achiever
+S2020-0995,High achiever
+S2021-0996,Average
+S2022-0997,High achiever
+S2023-0998,Struggling
+S2024-0999,Average

@@ -1,0 +1,10 @@
+Course Specification - IT432 Network Programming
+
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Credit hours: 3. Level: 4. Prerequisites: IT351.
+Course contents: introduction to Network Programming; core principles; applications; case studies.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Comments from external evaluator: satisfactory course delivery.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

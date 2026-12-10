@@ -1,0 +1,8 @@
+Final Exam - CS141 Programming Fundamentals (2022/2023 Fall)
+
+Answer all questions. Question 1: define the main concepts of Programming Fundamentals.
+Question 2: explain with an example how fundamentals works. (10 marks)
+Question 3: solve the following problem and justify your answer. (15 marks)
+Model answer and marking scheme are attached for moderation.
+Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

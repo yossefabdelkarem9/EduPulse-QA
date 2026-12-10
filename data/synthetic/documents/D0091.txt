@@ -1,0 +1,8 @@
+Course Specification - IT371 Web Programming
+
+Course aims: provide students with the fundamental concepts of Web Programming.
+Course contents: introduction to Web Programming; core principles; applications; case studies.
+Facilities required: lecture halls, computer labs, data show.
+Students' comments were analyzed and shared with the course coordinator.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

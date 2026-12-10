@@ -1,0 +1,8 @@
+Final Exam - CE221 Computer Architecture (2023/2024 Fall)
+
+Question 2: explain with an example how architecture works. (10 marks)
+Question 3: solve the following problem and justify your answer. (15 marks)
+Exam committee: course coordinator and second examiner.
+Decision: approve the academic advising plan for students under academic probation.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

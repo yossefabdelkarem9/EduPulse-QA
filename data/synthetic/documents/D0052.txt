@@ -1,0 +1,9 @@
+Course Report - CS342 Automata and Formal Languages (2023/2024 Fall)
+
+Course report for Automata and Formal Languages (CS342), academic year 2023/2024, Fall semester.
+Topics taught versus planned: all planned topics were covered.
+Action plan for the next academic year: update the course specification.
+Comments from external evaluator: satisfactory course delivery.
+Agenda item 3: follow-up of the self-study report for accreditation.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

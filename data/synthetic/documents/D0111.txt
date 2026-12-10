@@ -1,0 +1,8 @@
+Course Specification - CS201 Discrete Structures
+
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+توصيف مقرر: هياكل متقطعة
+Number of students registered: 11. Number of students who completed the course: 11.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).
