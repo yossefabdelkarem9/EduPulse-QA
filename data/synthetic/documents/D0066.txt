@@ -1,8 +1,10 @@
-Course Specification - EE102 Digital Circuits
+Course Specification - MATH201 Mathematics 3
 
-Course aims: provide students with the fundamental concepts of Digital Circuits.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
 Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Recommendation: introduce a mini project.
+Credit hours: 3. Level: 2. Prerequisites: MATH102.
+Course contents: introduction to Mathematics 3; core principles; applications; case studies.
+تقرير مقرر - نسبة النجاح 83%
+Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
+Model answer and marking scheme are attached for moderation.
 Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

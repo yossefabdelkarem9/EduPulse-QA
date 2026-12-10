@@ -1,8 +1,8 @@
-Survey Report - CS341 Visual Programming (2023/2024 Fall)
+Survey Report - IS231 Systems Analysis and Design (2024/2025 Spring)
 
-Student course evaluation survey results for Visual Programming (CS341), Fall 2023/2024.
-Number of respondents: 24. Overall satisfaction: 3.82 out of 5.
-Highest rated item: The workload was appropriate. Lowest rated item: Assessment was fair and matched the content.
+Students' comments were analyzed and shared with the course coordinator.
 استبيان تقييم المقرر من وجهة نظر الطلاب
+Recommendation: review the assessment rubric.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

@@ -1,8 +1,8 @@
-Final Exam - CS141 Programming Fundamentals (2024/2025 Spring)
+Final Exam - IT432 Network Programming (2025/2026 Spring)
 
+Answer all questions. Question 1: define the main concepts of Network Programming.
+Question 2: explain with an example how programming works. (10 marks)
 Question 4: compare between two approaches discussed in the lectures. (10 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Highest rated item: Course materials and references were useful. Lowest rated item: Overall, I am satisfied with this course.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

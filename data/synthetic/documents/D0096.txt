@@ -1,10 +1,9 @@
-Course Specification - IT351 Computer Networks
+Course Specification - CE421 Advanced Computer Architecture
 
 Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Course contents: introduction to Computer Networks; core principles; applications; case studies.
+Credit hours: 3. Level: 4. Prerequisites: CE221.
+Course contents: introduction to Advanced Computer Architecture; core principles; applications; case studies.
 List of references: course notes, essential textbooks, recommended books and periodicals.
-Students' comments were analyzed and shared with the course coordinator.
-Action plan for the next academic year: review the assessment rubric.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Agenda item 1: review of course reports for the Fall semester 2025/2026.
+Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

@@ -127,6 +127,7 @@ class Simulator:
             a = self.attrs.loc[e["course_code"]]
             level = self.b.course_info[e["course_code"]]["level"]
             e["_score"] = (-1.2 * level + (1.5 if e["req_type"] == "R" or e["needed_prereq"] else 0.0)
+                           + (3.0 if e["in_timetable"] else 0.0)      # follow the level timetable
                            + 0.6 * (a.w_math * s["math"] + a.w_prog * s["prog"])
                            + self.rng.normal(0, 0.7))
         for e in sorted(new, key=lambda e: -e["_score"]):
@@ -195,7 +196,8 @@ def generate(out_dir: Path | None = None, n_students: int | None = None, seed: i
     courses = pd.read_csv(out / "courses.csv")
     req = pd.read_csv(out / "requirements.csv")
     pre = pd.read_csv(out / "prerequisites.csv")
-    bylaw = Bylaw(courses, req, pre, cfg["bylaw"])
+    plan = pd.read_csv(out / "study_plan.csv")
+    bylaw = Bylaw(courses, req, pre, cfg["bylaw"], study_plan=plan)
     attrs = course_attributes(courses, req, rng)
     sim = Simulator(bylaw, attrs, rng, cfg)
 

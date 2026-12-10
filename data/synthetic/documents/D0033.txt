@@ -1,8 +1,8 @@
-Final Exam - MM401 Interactive Multimedia Development (2023/2024 Spring)
+Final Exam - MM402 Scriptwriting and Storyboarding (2026/2027 Fall)
 
+Answer all questions. Question 1: define the main concepts of Scriptwriting and Storyboarding.
 Question 4: compare between two approaches discussed in the lectures. (10 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Course contents: introduction to Scriptwriting and Storyboarding; core principles; applications; case studies.
+Decision: departments must submit missing course specifications within two weeks.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

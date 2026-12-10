@@ -1,9 +1,8 @@
-Final Exam - CS462 Machine Learning (2023/2024 Spring)
+Final Exam - IS342 IS Strategy, Management and Acquisition (2021/2022 Spring)
 
-Question 2: explain with an example how learning works. (10 marks)
+Question 2: explain with an example how acquisition works. (10 marks)
 Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Agenda item 2: discussion of student survey results and improvement plans.
-تقرير مقرر - نسبة النجاح 100%
-Agenda item 3: follow-up of the self-study report for accreditation.
+Exam committee: course coordinator and second examiner.
+Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

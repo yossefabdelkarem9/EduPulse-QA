@@ -25,7 +25,7 @@ Other commands:
 ```bash
 python -m src.import_bylaw          # كلية.xlsx -> courses / requirements / prerequisites CSV
 python -m src.generate_data         # regenerate synthetic students, grades, surveys, documents
-python -m pytest                    # 28 unit tests (bylaw rules + advisor arithmetic)
+python -m pytest                    # 29 unit tests (bylaw rules + advisor arithmetic)
 ```
 
 ## Switching to real data (no code changes)

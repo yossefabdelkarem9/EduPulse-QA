@@ -1,9 +1,10 @@
-Course Report - MM331 Field Training (MM) (2025/2026 Fall)
+Course Report - CE421 Advanced Computer Architecture (2023/2024 Spring)
 
-Course report for Field Training (MM) (MM331), academic year 2025/2026, Fall semester.
-Number of students registered: 15. Number of students who completed the course: 15.
-Grade distribution: A: 3, A-: 1, B: 1, B+: 1, B-: 5, C: 2, C+: 1, D+: 1.
-Facilities required: lecture halls, computer labs, data show.
-Recommendation: introduce a mini project.
+Number of students registered: 19. Number of students who completed the course: 19.
+Pass rate: 84%. Average grade points: 2.18.
+Strengths: student engagement in labs. Areas for improvement: more practical examples.
+Action plan for the next academic year: add weekly tutorials.
+Number of respondents: 10. Overall satisfaction: 3.59 out of 5.
+Decision: departments must submit missing course specifications within two weeks.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Prepared in line with the NAQAAE accreditation standards.

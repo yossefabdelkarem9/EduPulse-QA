@@ -1,8 +1,9 @@
-Course Report - HUM132 Interpersonal Communication (2024/2025 Spring)
+Course Report - CS361 Artificial Intelligence (2021/2022 Spring)
 
-Pass rate: 96%. Average grade points: 3.07.
-Action plan for the next academic year: offer extra office hours for weak students.
+Course report for Artificial Intelligence (CS361), academic year 2021/2022, Spring semester.
+Number of students registered: 88. Number of students who completed the course: 88.
+Topics taught versus planned: all planned topics were covered.
+تقرير مقرر - نسبة النجاح 92%
 Comments from external evaluator: satisfactory course delivery.
-Recommendation: offer extra office hours for weak students.
-Prepared in line with the NAQAAE accreditation standards.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

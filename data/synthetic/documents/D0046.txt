@@ -1,10 +1,9 @@
-Course Specification - HUM151 Freehand Drawing
+Course Specification - HUM141 Computer Law
 
-Course aims: provide students with the fundamental concepts of Freehand Drawing.
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
 Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
 List of references: course notes, essential textbooks, recommended books and periodicals.
-Strengths: student engagement in labs. Areas for improvement: more lab hours.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Agenda item 1: review of course reports for the Fall semester 2025/2026.
+Highest rated item: The course objectives were clear. Lowest rated item: The instructor explained the material well.
+Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

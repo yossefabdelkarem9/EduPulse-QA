@@ -1,9 +1,9 @@
-Course Report - CS453 Game Programming (2024/2025 Spring)
+Course Report - IS342 IS Strategy, Management and Acquisition (2022/2023 Spring)
 
-Number of students registered: 24. Number of students who completed the course: 24.
-Action plan for the next academic year: update the course specification.
-تقرير مقرر - نسبة النجاح 96%
-Highest rated item: The workload was appropriate. Lowest rated item: The course objectives were clear.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Course report for IS Strategy, Management and Acquisition (IS342), academic year 2022/2023, Spring semester.
+Number of students registered: 59. Number of students who completed the course: 59.
+Grade distribution: A: 9, A-: 6, B: 6, B+: 5, B-: 9, C: 4, C+: 8, C-: 4, D: 3, D+: 2, F: 3.
+Topics taught versus planned: all planned topics were covered.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

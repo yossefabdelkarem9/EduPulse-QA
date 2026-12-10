@@ -1,9 +1,8 @@
-Survey Report - CS472 Cryptography (2024/2025 Spring)
+Survey Report - MM321 3D Modeling and Animation (2022/2023 Summer)
 
+Number of respondents: 3. Overall satisfaction: 3.17 out of 5.
+Students' comments were analyzed and shared with the course coordinator.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: introduce a mini project.
-Pass rate: 100%. Average grade points: 2.93.
-Decision: approve the academic advising plan for students under academic probation.
-Decision: departments must submit missing course specifications within two weeks.
-Prepared in line with the NAQAAE accreditation standards.
+Recommendation: add weekly tutorials.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).

@@ -6,8 +6,10 @@ Step 2  target grade         every course starts at a default target grade (conf
                              e.g. B = 3.0); the student edits it ("what if I get A here?")
 Step 3  effect on the CGPA   a new course adds points AND hours;
                              a retake replaces the old grade -> adds points, no new hours
-Step 4  plan selection       mandatory retakes first (R-30), then the courses with the biggest
-                             CGPA gain, then mandatory / prerequisite / unlocking courses
+Step 4  plan selection       mandatory retakes first (R-30), then the courses the official
+                             timetable schedules for the student's level this term (and
+                             improvement retakes), then the rest — each tier ordered by CGPA
+                             gain + priority for mandatory / prerequisite / unlocking courses
 """
 from __future__ import annotations
 
@@ -68,6 +70,8 @@ def reason(r, letter_of) -> str:
              "Prerequisite of a mandatory course" if r.needed_prereq else "Elective"]
     if r.unlocks:
         parts.append(f"unlocks {r.unlocks} course{'s' if r.unlocks > 1 else ''}")
+    if getattr(r, "in_timetable", False):
+        parts.append("scheduled for your level this term")
     return ", ".join(parts)
 
 
@@ -119,13 +123,17 @@ class Advisor:
 
 
 def select_plan(cand: pd.DataFrame, hours: int) -> pd.DataFrame:
-    """Mandatory retakes first (R-30), then the highest-priority courses that fit."""
+    """1) mandatory retakes (R-30); 2) the courses the timetable schedules for the student's
+    level this term, and improvement retakes; 3) everything else — by priority, while they fit."""
     if cand.empty:
         return cand
-    forced = cand[cand.kind == "mandatory_retake"].sort_values("priority", ascending=False)
-    rest = cand[cand.kind != "mandatory_retake"].sort_values("priority", ascending=False)
+    timetable = cand.in_timetable if "in_timetable" in cand else False
+    tier = pd.Series(2, index=cand.index)
+    tier[timetable | (cand.kind == "improvement_retake")] = 1
+    tier[cand.kind == "mandatory_retake"] = 0
+    ordered = cand.assign(_tier=tier).sort_values(["_tier", "priority"], ascending=[True, False])
     chosen, used = [], 0
-    for _, r in pd.concat([forced, rest]).iterrows():
+    for _, r in ordered.drop(columns="_tier").iterrows():
         if used + r.credit_hours <= hours:
             chosen.append(r)
             used += r.credit_hours

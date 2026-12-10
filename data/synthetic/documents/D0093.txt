@@ -1,8 +1,9 @@
-Final Exam - IT351 Computer Networks (2023/2024 Summer)
+Final Exam - CS482 CS Graduation Project 2 (2023/2024 Spring)
 
-Final examination - Computer Networks (IT351) - Summer 2023/2024. Time allowed: 2 hours. Total marks: 50.
+Answer all questions. Question 1: define the main concepts of CS Graduation Project 2.
 Question 3: solve the following problem and justify your answer. (15 marks)
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Students' comments were analyzed and shared with the course coordinator.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Strengths: student engagement in labs. Areas for improvement: more lab hours.
+Agenda item 1: review of course reports for the Spring semester 2023/2024.
+Credit hours: 3. Level: 4. Prerequisites: CS381, IS221.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

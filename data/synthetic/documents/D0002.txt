@@ -1,9 +1,9 @@
-Course Report - HUM154 Scientific Thinking (2023/2024 Summer)
+Course Report - MATH102 Mathematics 2 (2020/2021 Fall)
 
+Course report for Mathematics 2 (MATH102), academic year 2020/2021, Fall semester.
 Topics taught versus planned: all planned topics were covered.
-تقرير مقرر - نسبة النجاح 100%
+Action plan for the next academic year: update the course specification.
 Comments from external evaluator: satisfactory course delivery.
-Answer all questions. Question 1: define the main concepts of Scientific Thinking.
-توصيف مقرر: التفكير العلمى
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Recommendation: update the course specification.
 Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

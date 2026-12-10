@@ -1,6 +1,7 @@
 """Import the college bylaw workbook (كلية.xlsx) into clean CSV files.
 
 Outputs (in the data folder):
+    study_plan.csv     term, level, course_code   (courses scheduled for each level, from timetables)
     courses.csv        course_code, name_ar, name_en, credit_hours, dept, level, term_offered
     requirements.csv   major, course_code, category, req_type (R = mandatory, E = elective)
     prerequisites.csv  major, course_code, prereq_code   (major = ALL for common rules)
@@ -60,8 +61,13 @@ def name_tokens(text) -> set:
     return out
 
 
-def timetable_terms(course_names: dict, files: dict, log: set) -> dict:
-    """course_code -> {'FALL', 'SPRING'} from the official student timetables.
+SHEET_LEVEL = {"الاولى": 1, "الأولى": 1, "الثانية": 2, "الثالثة": 3, "الرابعة": 4}
+
+
+def timetable_terms(course_names: dict, files: dict, log: set) -> tuple[dict, set]:
+    """From the official student timetables return
+    - course_code -> {'FALL', 'SPRING'}  (the terms the course is offered in), and
+    - {(term, level, course_code)}       (the courses scheduled for each level = study plan).
 
     A cell matches a course when all words of the course name appear in the cell
     (instructor names, rooms and word order are ignored); the longest name wins.
@@ -69,6 +75,7 @@ def timetable_terms(course_names: dict, files: dict, log: set) -> dict:
     graduation-exception sheets are skipped."""
     catalog = [(code, name_tokens(name)) for code, name in course_names.items()]
     found: dict = {}
+    plan: set = set()
     for term, path in files.items():
         path = ROOT / path
         if not path.exists():
@@ -78,6 +85,7 @@ def timetable_terms(course_names: dict, files: dict, log: set) -> dict:
         for ws in wb:
             if not ws.title.strip().startswith("الفرقة"):
                 continue
+            level = next((v for k, v in SHEET_LEVEL.items() if k in ws.title), None)
             for row in ws.iter_rows(values_only=True):
                 for cell in row:
                     if not isinstance(cell, str) or len(cell.strip()) < 4:
@@ -87,7 +95,9 @@ def timetable_terms(course_names: dict, files: dict, log: set) -> dict:
                                key=lambda ct: len(ct[1]), default=None)
                     if best:
                         found.setdefault(best[0], set()).add(term)
-    return found
+                        if level:
+                            plan.add((term, level, best[0]))
+    return found, plan
 
 
 def norm_code(value) -> str | None:
@@ -250,10 +260,13 @@ def parse_workbook(path: Path):
 def build_tables(path: Path):
     courses, requirements, prereqs, log = parse_workbook(path)
     cfg = get_config()["bylaw"]
-    tt = timetable_terms({c: i["name_ar"] for c, i in courses.items()},
-                         get_config()["data"].get("timetables", {}), log)
+    tt, plan = timetable_terms({c: i["name_ar"] for c, i in courses.items()},
+                               get_config()["data"].get("timetables", {}), log)
+    pinned = set(get_config()["data"].get("offered_both_terms", []))
 
     def offered(code, sheet_term):
+        if code in pinned:
+            return "BOTH", "college decision"
         terms = tt.get(code)
         if terms:
             return ("BOTH" if len(terms) == 2 else next(iter(terms))), "timetable"
@@ -300,14 +313,16 @@ def build_tables(path: Path):
             pool = int(sub[(sub.category == cat) & (sub.req_type == "E")].h.sum())
             status = "OK" if got == expected else "MISMATCH"
             checks.append(f"{major} {cat:<9} mandatory {got:>3}/{expected:<3} {status}   elective pool {pool} h")
-    return course_df, req_df, pre_df, sorted(log), checks
+    plan_df = pd.DataFrame(sorted(plan), columns=["term", "level", "course_code"])
+    return course_df, req_df, pre_df, plan_df, sorted(log), checks
 
 
 def run(out_dir: Path | None = None) -> Path:
     out_dir = out_dir or data_dir()
     out_dir.mkdir(parents=True, exist_ok=True)
     xlsx = ROOT / get_config()["data"]["bylaw_xlsx"]
-    course_df, req_df, pre_df, log, checks = build_tables(xlsx)
+    course_df, req_df, pre_df, plan_df, log, checks = build_tables(xlsx)
+    plan_df.to_csv(out_dir / "study_plan.csv", index=False)
     course_df.to_csv(out_dir / "courses.csv", index=False)
     req_df.to_csv(out_dir / "requirements.csv", index=False)
     pre_df.to_csv(out_dir / "prerequisites.csv", index=False)
@@ -316,6 +331,8 @@ def run(out_dir: Path | None = None) -> Path:
     report = [f"Courses: {len(course_df)} | Requirements: {len(req_df)} | Prerequisites: {len(pre_df)}",
               f"Term offering source: {src}",
               "Offered terms: " + str(course_df.term_offered.value_counts().to_dict()),
+              "Study plan from timetables (term, level -> courses): " + str(
+                  plan_df.groupby(["term", "level"]).size().to_dict()),
               "", "== Credit-hour validation ==", *checks, "", "== Corrections & anomalies ==", *log]
     (out_dir / "import_report.txt").write_text("\n".join(report), encoding="utf-8")
     print("\n".join(report))

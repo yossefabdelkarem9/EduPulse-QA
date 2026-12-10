@@ -1,8 +1,8 @@
-Minutes - Faculty Council (2023-06-08)
+Minutes - Quality Assurance Committee (2025-05-04)
 
 Agenda item 2: discussion of student survey results and improvement plans.
-Decision: departments must submit missing course specifications within two weeks.
-Strengths: student engagement in labs. Areas for improvement: more lab hours.
-Number of respondents: 25. Overall satisfaction: 2.52 out of 5.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Decision: approve the academic advising plan for students under academic probation.
+Credit hours: 3. Level: 4. Prerequisites: CE221, CS211, CS341.
+Question 2: explain with an example how construction works. (10 marks)
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

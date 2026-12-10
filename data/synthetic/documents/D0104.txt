@@ -1,9 +1,8 @@
-Survey Report - IT451 Network Analysis and Design (2026/2027 Fall)
+Survey Report - PHYS102 Physics 2 (2019/2020 Spring)
 
-Student course evaluation survey results for Network Analysis and Design (IT451), Fall 2026/2027.
-Students' comments were analyzed and shared with the course coordinator.
-Recommendation: offer extra office hours for weak students.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Pass rate: 94%. Average grade points: 2.38.
+Student course evaluation survey results for Physics 2 (PHYS102), Spring 2019/2020.
+Highest rated item: The workload was appropriate. Lowest rated item: Feedback on my work was timely.
+Grade distribution: A: 21, A-: 12, B: 23, B+: 15, B-: 28, C: 34, C+: 34, C-: 17, D: 10, D+: 13, F: 23.
+Decision: departments must submit missing course specifications within two weeks.
 Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

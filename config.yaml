@@ -10,6 +10,9 @@ data:
   timetables:
     FALL: data/raw/جدول الطلاب (اول 26-27) - عام وخاص (مُعلن).xlsx
     SPRING: data/raw/جدول الطلاب (ثان 24-25) - عام وخاص (مُعلن).xlsx
+  # Electives that appear in neither timetable: the college offers them in both terms.
+  offered_both_terms: [CE421, CS302, CS421, CS442, CS462, CS463, CS472, CS491, EE201,
+                       HUM122, HUM142, HUM152, IS415, IS416, IT433, IT452, MM412]
   auto_generate: true            # generate synthetic data on first run if the folder is empty
 
 models_dir: models
@@ -21,9 +24,9 @@ next_term:
 
 synthetic:
   seed: 42
-  students: 1000
+  students: 2000
   first_intake: 2019
-  last_intake: 2025
+  last_intake: 2026              # the 2026 cohort has finished Fall 2026: first-years planning Spring
   last_simulated: {year: "2026/2027", term: FALL}
   documents: 120
 

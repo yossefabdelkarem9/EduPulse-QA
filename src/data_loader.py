@@ -61,6 +61,15 @@ def load_prerequisites() -> pd.DataFrame:
 
 
 @lru_cache(maxsize=None)
+def load_study_plan() -> pd.DataFrame:
+    """Optional: courses scheduled per (term, level) in the official timetables."""
+    path = _path("study_plan")
+    if not path.exists():
+        return pd.DataFrame(columns=["term", "level", "course_code"])
+    return pd.read_csv(path)
+
+
+@lru_cache(maxsize=None)
 def load_students() -> pd.DataFrame:
     return _read("students", dtype={"student_id": str})
 
@@ -95,10 +104,11 @@ def document_path(file_name: str) -> Path:
 
 @lru_cache(maxsize=None)
 def get_bylaw() -> Bylaw:
-    return Bylaw(load_courses(), load_requirements(), load_prerequisites())
+    return Bylaw(load_courses(), load_requirements(), load_prerequisites(),
+                 study_plan=load_study_plan())
 
 
 def clear_cache() -> None:
-    for fn in (load_courses, load_requirements, load_prerequisites, load_students,
+    for fn in (load_courses, load_requirements, load_prerequisites, load_study_plan, load_students,
                load_enrollments, load_surveys, get_bylaw):
         fn.cache_clear()

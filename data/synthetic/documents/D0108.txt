@@ -1,8 +1,8 @@
-Final Exam - CS461 Intelligent Systems (2025/2026 Spring)
+Final Exam - EE101 Electronics (2022/2023 Fall)
 
-Question 2: explain with an example how systems works. (10 marks)
+Answer all questions. Question 1: define the main concepts of Electronics.
 Question 3: solve the following problem and justify your answer. (15 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Action plan for the next academic year: introduce a mini project.
+Exam committee: course coordinator and second examiner.
+Agenda item 1: review of course reports for the Fall semester 2022/2023.
 Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

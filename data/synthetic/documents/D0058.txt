@@ -1,8 +1,9 @@
-Final Exam - CS382 Field Training (CS) (2024/2025 Fall)
+Final Exam - MM331 Field Training (MM) (2023/2024 Fall)
 
-Final examination - Field Training (CS) (CS382) - Fall 2024/2025. Time allowed: 2 hours. Total marks: 50.
-Model answer and marking scheme are attached for moderation.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Question 2: explain with an example how (mm) works. (10 marks)
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: The course objectives were clear.
+Facilities required: lecture halls, computer labs, data show.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).

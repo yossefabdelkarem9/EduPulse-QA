@@ -1,9 +1,8 @@
-Course Specification - CS462 Machine Learning
+Course Specification - CS481 CS Graduation Project 1
 
-Course aims: provide students with the fundamental concepts of Machine Learning.
 Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Credit hours: 3. Level: 4. Prerequisites: CS361.
-Agenda item 1: review of course reports for the Spring semester 2024/2025.
-Topics taught versus planned: all planned topics were covered.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+Facilities required: lecture halls, computer labs, data show.
+Recommendation: add weekly tutorials.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

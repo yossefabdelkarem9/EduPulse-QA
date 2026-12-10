@@ -1,9 +1,9 @@
-Course Report - HUM231 Business Administration (2023/2024 Summer)
+Course Report - CS462 Machine Learning (2025/2026 Fall)
 
-Pass rate: 92%. Average grade points: 2.64.
-Strengths: student engagement in labs. Areas for improvement: more lab hours.
-Comments from external evaluator: satisfactory course delivery.
-Question 2: explain with an example how administration works. (10 marks)
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Number of students registered: 12. Number of students who completed the course: 12.
+Pass rate: 92%. Average grade points: 2.42.
+Action plan for the next academic year: introduce a mini project.
+توصيف مقرر: تعلم الاله
+استبيان تقييم المقرر من وجهة نظر الطلاب
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

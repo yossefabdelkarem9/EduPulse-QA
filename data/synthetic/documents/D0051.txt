@@ -1,8 +1,8 @@
-Course Specification - IT461 IT Graduation Project 1
+Course Specification - CS141 Programming Fundamentals
 
-Course aims: provide students with the fundamental concepts of IT Graduation Project 1.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-List of references: course notes, essential textbooks, recommended books and periodicals.
+Course aims: provide students with the fundamental concepts of Programming Fundamentals.
+Course contents: introduction to Programming Fundamentals; core principles; applications; case studies.
+Facilities required: lecture halls, computer labs, data show.
 Agenda item 3: follow-up of the self-study report for accreditation.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

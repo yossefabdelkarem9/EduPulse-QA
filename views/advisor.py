@@ -22,19 +22,23 @@ summary = ui.student_summary()
 active = summary[summary.status == "ACTIVE"].sort_values("student_id")
 
 # ───────────────────────────── student selection ─────────────────────────────
-f1, f2, f3 = st.columns([1, 1, 2])
+f1, f2, f3, f4 = st.columns([1, 1, 1, 2])
 only_prob = f1.toggle("Only students on probation", value=False)
 major = f2.selectbox("Major", ["All", "CS", "IS", "IT", "MM", "Undeclared"])
+level = f3.selectbox("Level", ["All", 1, 2, 3, 4], format_func=lambda v: v if v == "All" else f"Level {v}")
 pool = active[active.on_probation] if only_prob else active
 if major != "All":
     pool = pool[pool.major == major]
+if level != "All":
+    pool = pool[pool.level == level]
 if pool.empty:
     st.info("No students match these filters.")
     st.stop()
-labels = {r.student_id: f"{r.student_id} · {r.major} · CGPA {r.cgpa:.2f}" + (" · probation" if r.on_probation else "")
+labels = {r.student_id: f"{r.student_id} · L{r.level} · {r.major} · CGPA {r.cgpa:.2f}" + (" · probation" if r.on_probation else "")
           for r in pool.itertuples()}
-default = next((i for i, r in enumerate(pool.itertuples()) if 36 <= r.passed_hours < 108), 0)
-sid = f3.selectbox("Student", list(labels), index=default, format_func=labels.get)
+default = 0 if level != "All" else next(
+    (i for i, r in enumerate(pool.itertuples()) if 36 <= r.passed_hours < 108), 0)
+sid = f4.selectbox("Student", list(labels), index=default, format_func=labels.get)
 
 st_, history = adv.student_state(sid)
 letter, desc = bylaw.standing(st_.cgpa)
@@ -84,22 +88,31 @@ with plan_tab:
         category=cand.category.map(CATEGORY_NAMES),
         offered=cand.course_code.map(lambda c: TERM_NAMES[bylaw.course_info[c]["term_offered"]]),
         avg=cand.course_avg.map(lambda p: bylaw.letter_for_points(p) if p == p else "—"),
+        timetable=cand.in_timetable.map({True: "✓", False: ""}),
     ).sort_values(["register", "priority"], ascending=False).reset_index(drop=True)
 
+    scheduled = bylaw.timetable_courses(nt["term"], st_.level)
     st.markdown("**Eligible courses** — the recommended plan is ticked. Tick / untick courses and "
                 "change the target grade to try other plans.")
+    if scheduled:
+        st.caption(f"Level {st_.level} timetable for {nt['term'].title()}: "
+                   + ", ".join(sorted(scheduled)))
     version = st.session_state.get(f"reset_{sid}", 0)
     edited = st.data_editor(
-        table[["register", "course", "credit_hours", "target_letter", "type", "avg", "offered",
-               "category", "name_ar", "reason"]],
+        table[["register", "course", "credit_hours", "target_letter", "type", "timetable", "avg",
+               "offered", "category", "name_ar", "reason"]],
         key=f"plan_{sid}_{hours}_{default_letter}_{version}",
         hide_index=True, width="stretch",
-        disabled=["course", "name_ar", "credit_hours", "type", "category", "offered", "avg", "reason"],
+        disabled=["course", "name_ar", "credit_hours", "type", "timetable", "category", "offered",
+                  "avg", "reason"],
         column_config={
             "register": st.column_config.CheckboxColumn("Register", width="small"),
             "course": st.column_config.TextColumn("Course", width="medium"),
             "name_ar": "Arabic name", "credit_hours": "Hours", "type": "Type",
             "category": "Category", "offered": "Offered in",
+            "timetable": st.column_config.TextColumn(
+                f"Level {st_.level} timetable", width="small",
+                help=f"Scheduled for Level {st_.level} in the official {nt['term'].title()} timetable"),
             "avg": st.column_config.TextColumn("Usual grade", help="Average first-attempt grade of all students in this course"),
             "target_letter": st.column_config.SelectboxColumn("Target grade", options=letters, required=True),
             "reason": st.column_config.TextColumn("Why", width="large"),

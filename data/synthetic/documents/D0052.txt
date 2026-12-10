@@ -1,10 +1,8 @@
-Course Report - IS414 Data Mining and Business Intelligence (2024/2025 Fall)
+Course Report - CS361 Artificial Intelligence (2022/2023 Spring)
 
-Course report for Data Mining and Business Intelligence (IS414), academic year 2024/2025, Fall semester.
-Grade distribution: A: 12, A-: 3, B: 5, B+: 4, B-: 6, C: 7, C+: 8, C-: 4, D: 1, D+: 1, F: 6.
-Action plan for the next academic year: update the course specification.
+Number of students registered: 106. Number of students who completed the course: 106.
+Grade distribution: A: 7, A-: 10, B: 12, B+: 12, B-: 14, C: 17, C+: 11, C-: 7, D: 1, D+: 7, F: 8.
+Strengths: student engagement in labs. Areas for improvement: more lab hours.
 Comments from external evaluator: satisfactory course delivery.
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

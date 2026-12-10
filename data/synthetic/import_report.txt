@@ -1,6 +1,7 @@
 Courses: 113 | Requirements: 287 | Prerequisites: 235
-Term offering source: {'timetable': 73, 'bylaw sheet': 23, 'unknown': 17}
+Term offering source: {'timetable': 73, 'bylaw sheet': 23, 'college decision': 17}
 Offered terms: {'FALL': 47, 'SPRING': 44, 'BOTH': 22}
+Study plan from timetables (term, level -> courses): {('FALL', 1): 11, ('FALL', 2): 7, ('FALL', 3): 7, ('FALL', 4): 13, ('SPRING', 1): 10, ('SPRING', 2): 9, ('SPRING', 3): 12, ('SPRING', 4): 11}
 
 == Credit-hour validation ==
 CS HUM       mandatory  10/10  OK   elective pool 16 h

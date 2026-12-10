@@ -44,7 +44,7 @@
 | R-14 | *(info)* Withdrawal is allowed only if remaining load stays **≥ 12** hours; grade recorded as `W` (not counted in GPA). | Art. 9.1 |
 | R-15 | Student on **academic probation** may register **max 12 hours**; in the graduation semester **+1 course** if it is enough to graduate. Does not apply to summer. | Art. 17 |
 | R-16 | Summer semester: 8 weeks. *(Max summer load is not stated in the bylaw → configurable, default 6 hours — **to be confirmed with the college**.)* | Art. 7 |
-| R-17 | A course is offered in a specific term (Fall only, Spring only, or both) and is recommended only in that term (`term_offering: strict`). The term is taken from the official student timetables (`data/raw/جدول الطلاب ...xlsx`); courses not found there fall back to the bylaw sheet's term column, and electives found in neither are treated as both terms. Applies to retakes too. | timetables + xlsx |
+| R-17 | A course is offered in a specific term (Fall only, Spring only, or both) and is recommended only in that term (`term_offering: strict`). The term is taken from the official student timetables (`data/raw/جدول الطلاب ...xlsx`); courses not found there fall back to the bylaw sheet's term column; 17 electives found in neither are offered in both terms by college decision (`data.offered_both_terms`). Applies to retakes too. | timetables + xlsx |
 
 ---
 
@@ -117,3 +117,11 @@ The importer (`src/import_bylaw.py`) writes every fix to `data/synthetic/import_
 * Course codes normalized (`CS 141`, `CS141  `, ` CE 221` → `CS141`, `CE221`); typo `CS652` → `CS352`.
 * IS code conflict: the projects sheet lists the IS graduation projects as IS451/IS452, but IS451 is also the "Social Information Systems" elective. The IS level-4 sheet uses IS452/IS453 for the projects, so that coding is used. The IS field training listed as `CS 382` in the IS level-3 sheet is IS352.
 * Validation: for all four majors the mandatory credit totals match the bylaw exactly (HUM 10, Basic Sciences 22, Computing Core 36, Specialization 18, Projects 14 = 100 mandatory + 44 elective = 144).
+
+## 8. Level study plan from the timetables
+
+Each timetable sheet belongs to one level (الفرقة الأولى … الرابعة), so the importer also writes
+`study_plan.csv` (term, level, course). The advisor ticks these courses first for a student of
+that level (after mandatory retakes), and the synthetic students follow them too. Example —
+Level 1, Spring: CS141, MATH102, PHYS102, EE102, HUM121, HUM132 + electives HUM112, HUM133
+(MATH101 and PHYS101 also run in Spring for students who must retake them).

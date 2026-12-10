@@ -1,9 +1,9 @@
-Course Specification - IS415 Database Administration
+Course Specification - MM411 Virtual Reality
 
 Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Credit hours: 3. Level: 4. Prerequisites: IS212.
-توصيف مقرر: ادارة قواعد البيانات
-محضر اجتماع لجنة ضمان الجودة
-تقرير مقرر - نسبة النجاح 90%
+Course contents: introduction to Virtual Reality; core principles; applications; case studies.
+توصيف مقرر: الواقع الافتراضى
+Grade distribution: A: 9, A-: 9, B: 10, B+: 14, B-: 16, C: 23, C+: 18, C-: 8, D: 7, D+: 7, F: 5.
+Question 3: solve the following problem and justify your answer. (15 marks)
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

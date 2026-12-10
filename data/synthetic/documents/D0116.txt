@@ -1,8 +1,8 @@
-Course Specification - HUM152 History of Computing
+Course Specification - IS211 File Organization
 
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
 Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Credit hours: 2. Level: 1. Prerequisites: none.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-توصيف مقرر: تاريخ الحوسبة
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).
+Course contents: introduction to File Organization; core principles; applications; case studies.
+Facilities required: lecture halls, computer labs, data show.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.

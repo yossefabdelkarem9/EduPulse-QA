@@ -1,8 +1,8 @@
-Survey Report - MATH102 Mathematics 2 (2020/2021 Summer)
+Survey Report - EE101 Electronics (2022/2023 Fall)
 
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: add weekly tutorials.
-Agenda item 1: review of course reports for the Summer semester 2020/2021.
-Answer all questions. Question 1: define the main concepts of Mathematics 2.
+Number of respondents: 25. Overall satisfaction: 3.71 out of 5.
+Highest rated item: The instructor explained the material well. Lowest rated item: Labs / tutorials supported the lectures.
+Recommendation: offer extra office hours for weak students.
+Topics taught versus planned: all planned topics were covered.
+Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).

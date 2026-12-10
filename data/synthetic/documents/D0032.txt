@@ -1,8 +1,9 @@
-Course Report - HUM122 Intellectual Property (2019/2020 Fall)
+Course Report - CS391 Software Engineering (2022/2023 Fall)
 
-Course report for Intellectual Property (HUM122), academic year 2019/2020, Fall semester.
-Strengths: student engagement in labs. Areas for improvement: more lab hours.
-تقرير مقرر - نسبة النجاح 96%
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Pass rate: 95%. Average grade points: 2.37.
+Grade distribution: A: 20, A-: 8, B: 20, B+: 15, B-: 20, C: 27, C+: 29, C-: 23, D: 11, D+: 9, F: 10.
+تقرير مقرر - نسبة النجاح 95%
+Comments from external evaluator: satisfactory course delivery.
+محضر اجتماع لجنة ضمان الجودة
+Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

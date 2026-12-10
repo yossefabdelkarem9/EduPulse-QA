@@ -1,8 +1,8 @@
-Final Exam - HUM241 Computers and Ethics (2025/2026 Spring)
+Final Exam - IT433 Network Forensics (2024/2025 Fall)
 
-Answer all questions. Question 1: define the main concepts of Computers and Ethics.
+Final examination - Network Forensics (IT433) - Fall 2024/2025. Time allowed: 2 hours. Total marks: 50.
+Answer all questions. Question 1: define the main concepts of Network Forensics.
 امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Comments from external evaluator: satisfactory course delivery.
-Action plan for the next academic year: introduce a mini project.
+Facilities required: lecture halls, computer labs, data show.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

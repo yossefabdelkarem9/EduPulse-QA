@@ -55,3 +55,9 @@ def test_plan_respects_hours_and_forces_retakes():
     assert plan.credit_hours.sum() <= 9
     assert "MATH102" in set(plan.course_code)        # forced even with low priority (R-30)
     assert list(plan.course_code) == ["MATH102", "IS231", "HUM232"]
+
+
+def test_timetable_courses_come_before_other_courses():
+    cand = _cand().assign(in_timetable=[False, False, False, True, False])
+    plan = select_plan(cand, 9)
+    assert list(plan.course_code) == ["MATH102", "CS341", "IS231"]   # retake, timetable, rest

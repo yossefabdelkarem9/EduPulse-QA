@@ -1,9 +1,10 @@
-Course Report - CS352 Image Processing (2025/2026 Spring)
+Course Report - MATH201 Mathematics 3 (2021/2022 Fall)
 
-Course report for Image Processing (CS352), academic year 2025/2026, Spring semester.
-Strengths: student engagement in labs. Areas for improvement: balancing the exam difficulty.
-Action plan for the next academic year: review the assessment rubric.
-تقرير مقرر - نسبة النجاح 94%
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Course report for Mathematics 3 (MATH201), academic year 2021/2022, Fall semester.
+Grade distribution: A: 9, A-: 8, B: 19, B+: 5, B-: 19, C: 12, C+: 12, C-: 13, D: 14, D+: 16, F: 26.
+Action plan for the next academic year: offer extra office hours for weak students.
+تقرير مقرر - نسبة النجاح 83%
+The meeting was adjourned; next meeting in one month.
+Credit hours: 3. Level: 2. Prerequisites: MATH102.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

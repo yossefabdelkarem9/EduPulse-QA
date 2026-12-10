@@ -1,9 +1,8 @@
-Survey Report - CS452 Computer Vision (2023/2024 Spring)
+Survey Report - CS241 Object-Oriented Programming (2022/2023 Fall)
 
-Highest rated item: Feedback on my work was timely. Lowest rated item: Assessment was fair and matched the content.
+Highest rated item: Overall, I am satisfied with this course. Lowest rated item: The instructor explained the material well.
 Students' comments were analyzed and shared with the course coordinator.
-Recommendation: add weekly tutorials.
-Answer all questions. Question 1: define the main concepts of Computer Vision.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Strengths: student engagement in labs. Areas for improvement: updating the references.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).

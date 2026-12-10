@@ -1,10 +1,10 @@
-Course Specification - CE421 Advanced Computer Architecture
+Course Specification - CS441 Compiler Construction
 
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Course contents: introduction to Advanced Computer Architecture; core principles; applications; case studies.
-List of references: course notes, essential textbooks, recommended books and periodicals.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Course contents: introduction to Compiler Construction; core principles; applications; case studies.
+توصيف مقرر: بناء المترجمات
 Facilities required: lecture halls, computer labs, data show.
-Topics taught versus planned: all planned topics were covered.
-Model answer and marking scheme are attached for moderation.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).
+Answer all questions. Question 1: define the main concepts of Compiler Construction.
+Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

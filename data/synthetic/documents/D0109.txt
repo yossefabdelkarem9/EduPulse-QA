@@ -1,8 +1,8 @@
-Survey Report - CS391 Software Engineering (2023/2024 Summer)
+Survey Report - MATH101 Mathematics 1 (2023/2024 Spring)
 
-Student course evaluation survey results for Software Engineering (CS391), Summer 2023/2024.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: add weekly tutorials.
-Topics taught versus planned: all planned topics were covered.
+Number of respondents: 15. Overall satisfaction: 2.94 out of 5.
+Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: Feedback on my work was timely.
+Recommendation: introduce a mini project.
+Agenda item 2: discussion of student survey results and improvement plans.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

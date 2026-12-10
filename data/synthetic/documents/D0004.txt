@@ -1,8 +1,8 @@
-Survey Report - CS201 Discrete Structures (2024/2025 Fall)
+Survey Report - EE102 Digital Circuits (2019/2020 Spring)
 
-Student course evaluation survey results for Discrete Structures (CS201), Fall 2024/2025.
+Highest rated item: Overall, I am satisfied with this course. Lowest rated item: The course objectives were clear.
 Students' comments were analyzed and shared with the course coordinator.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-Agenda item 1: review of course reports for the Fall semester 2024/2025.
+List of references: course notes, essential textbooks, recommended books and periodicals.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

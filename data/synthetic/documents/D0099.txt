@@ -1,8 +1,8 @@
-Survey Report - IT361 Field Training (IT) (2026/2027 Fall)
+Survey Report - HUM241 Computers and Ethics (2020/2021 Summer)
 
-Student course evaluation survey results for Field Training (IT) (IT361), Fall 2026/2027.
-Number of respondents: 14. Overall satisfaction: 3.60 out of 5.
+Student course evaluation survey results for Computers and Ethics (HUM241), Summer 2020/2021.
+Highest rated item: Feedback on my work was timely. Lowest rated item: The instructor explained the material well.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Comments from external evaluator: satisfactory course delivery.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

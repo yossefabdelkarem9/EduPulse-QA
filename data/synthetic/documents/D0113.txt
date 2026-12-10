@@ -1,8 +1,8 @@
-Final Exam - CS431 Parallel Computing (2024/2025 Spring)
+Final Exam - HUM152 History of Computing (2021/2022 Spring)
 
-Answer all questions. Question 1: define the main concepts of Parallel Computing.
-Question 3: solve the following problem and justify your answer. (15 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Number of respondents: 13. Overall satisfaction: 4.44 out of 5.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Answer all questions. Question 1: define the main concepts of History of Computing.
+Question 2: explain with an example how computing works. (10 marks)
+Exam committee: course coordinator and second examiner.
+تقرير مقرر - نسبة النجاح 94%
 Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

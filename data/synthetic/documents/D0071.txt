@@ -1,8 +1,8 @@
-Course Specification - CE421 Advanced Computer Architecture
+Course Specification - CS481 CS Graduation Project 1
 
-Credit hours: 3. Level: 4. Prerequisites: CE221.
-Course contents: introduction to Advanced Computer Architecture; core principles; applications; case studies.
-توصيف مقرر: معماريات الحاسب المتقدمة
-Agenda item 1: review of course reports for the Spring semester 2025/2026.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Course aims: provide students with the fundamental concepts of CS Graduation Project 1.
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+توصيف مقرر: مشروع علوم الحاسب 1
 Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

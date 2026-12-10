@@ -1,8 +1,9 @@
-Survey Report - HUM133 Economics of Computing (2024/2025 Spring)
+Survey Report - EE102 Digital Circuits (2025/2026 Summer)
 
-Students' comments were analyzed and shared with the course coordinator.
+Student course evaluation survey results for Digital Circuits (EE102), Summer 2025/2026.
+Number of respondents: 7. Overall satisfaction: 2.77 out of 5.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: offer extra office hours for weak students.
-Number of students registered: 72. Number of students who completed the course: 72.
+Recommendation: review the assessment rubric.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,8 +1,8 @@
-Final Exam - IT251 Data Communications (2023/2024 Summer)
+Final Exam - CS463 Pattern Recognition (2023/2024 Spring)
 
-Final examination - Data Communications (IT251) - Summer 2023/2024. Time allowed: 2 hours. Total marks: 50.
+Final examination - Pattern Recognition (CS463) - Spring 2023/2024. Time allowed: 2 hours. Total marks: 50.
+Question 2: explain with an example how recognition works. (10 marks)
 امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Model answer and marking scheme are attached for moderation.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+محضر اجتماع لجنة ضمان الجودة
+Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

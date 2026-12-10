@@ -1,8 +1,8 @@
-Course Report - MATH102 Mathematics 2 (2026/2027 Fall)
+Course Report - IS415 Database Administration (2025/2026 Spring)
 
-Course report for Mathematics 2 (MATH102), academic year 2026/2027, Fall semester.
-Grade distribution: A: 2, A-: 2, B: 1, B+: 3, B-: 4, C+: 3, C-: 7, D: 2, D+: 7, F: 2.
-Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
-Comments from external evaluator: satisfactory course delivery.
+Course report for Database Administration (IS415), academic year 2025/2026, Spring semester.
+Pass rate: 98%. Average grade points: 2.56.
+Action plan for the next academic year: review the assessment rubric.
+تقرير مقرر - نسبة النجاح 98%
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

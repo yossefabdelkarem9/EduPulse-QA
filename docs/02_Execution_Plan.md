@@ -22,7 +22,7 @@ Each member owns one part end-to-end: code + notebook + Streamlit page + report 
 | Week | Dates | Goal | Milestone (Friday demo) |
 |------|-------|------|-------------------------|
 | **W1** | Dec 12 – 18 | Foundation | Repo + structure; xlsx imported to `courses / requirements / prerequisites.csv`; `bylaw.py` GPA calc tested; **small sample dataset** (100 students) so everyone can start; empty app with 3 pages. |
-| **W2** | Dec 19 – 25 | Data + first results | Full synthetic dataset (~1,000 students) passing bylaw checks; EDA notebook; first versions of search, clustering and term offering in notebooks. |
+| **W2** | Dec 19 – 25 | Data + first results | Full synthetic dataset (~2,000 students) passing bylaw checks; EDA notebook; first versions of search, clustering and term offering in notebooks. |
 | **W3** | Dec 26 – Jan 1 | Core features | Archive page working; Apriori + sequences done; eligibility rules + expected-CGPA in advisor; Analytics page started. |
 | **W4** | Jan 2 – 8 | Feature complete | All three pages complete on full data; evaluation numbers (§14 of doc 01) computed; real-data switch tested with a small dummy CSV folder. |
 | **W5** | Jan 9 – 15 | Finish | Bug fixing, UI polish, report, slides, demo rehearsal. **Final delivery.** |
@@ -44,7 +44,7 @@ Each member owns one part end-to-end: code + notebook + Streamlit page + report 
 | Week | Task | Done when |
 |------|------|-----------|
 | W1 | Design the generator + list of planted patterns (`ground_truth.md`); deliver the small sample dataset. | M4 and M5 can start working. |
-| W2 | `generate_data.py`: students (ability, aptitudes), grade formula, semester-by-semester registration using `bylaw.py`, major choice at 72 h, surveys. | ~1,000 students, all records pass bylaw checks, seed 42. |
+| W2 | `generate_data.py`: students (ability, aptitudes), grade formula, semester-by-semester registration using `bylaw.py`, major choice at 72 h, surveys. | ~2,000 students (incl. a new first-year cohort), all records pass bylaw checks, seed 42. |
 | W2–W3 | `01_eda.ipynb`: grade distribution, fail rate per course, CGPA by major/cohort, correlations. | Realistic numbers (mean ≈ 2.6–2.8 points, fail rate 8–15%). |
 | W3–W4 | Help M4 with the KPI section of the Analytics page; help M5 with model features. | KPIs visible in app. |
 | W5 | Report: synthetic data + EDA sections; usability check of all pages. | Sections done. |

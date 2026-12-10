@@ -1,9 +1,8 @@
-Survey Report - IT431 Wireless and Mobile Computing (2021/2022 Spring)
+Survey Report - CS361 Artificial Intelligence (2024/2025 Spring)
 
-Number of respondents: 5. Overall satisfaction: 3.77 out of 5.
-Highest rated item: Overall, I am satisfied with this course. Lowest rated item: The instructor explained the material well.
-Students' comments were analyzed and shared with the course coordinator.
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-محضر اجتماع لجنة ضمان الجودة
+Student course evaluation survey results for Artificial Intelligence (CS361), Spring 2024/2025.
+Highest rated item: Feedback on my work was timely. Lowest rated item: Assessment was fair and matched the content.
+Recommendation: introduce a mini project.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

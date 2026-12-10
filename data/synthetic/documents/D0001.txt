@@ -1,8 +1,10 @@
-Course Specification - EE101 Electronics
+Course Specification - CS302 Modeling and Simulation
 
-Course aims: provide students with the fundamental concepts of Electronics.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Course aims: provide students with the fundamental concepts of Modeling and Simulation.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
 Facilities required: lecture halls, computer labs, data show.
-Decision: departments must submit missing course specifications within two weeks.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Question 3: solve the following problem and justify your answer. (15 marks)
+Grade distribution: A: 9, A-: 5, B: 7, B+: 8, B-: 8, C: 2, C+: 7, C-: 5, D: 2, D+: 5, F: 6.
+Question 2: explain with an example how simulation works. (10 marks)
+Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,10 +1,9 @@
-Course Report - CS472 Cryptography (2025/2026 Spring)
+Course Report - HUM121 Social Context of Computing (2025/2026 Summer)
 
-Pass rate: 88%. Average grade points: 2.66.
-Grade distribution: A: 1, B+: 3, B-: 2, C: 1, F: 1.
-Topics taught versus planned: all planned topics were covered.
-تقرير مقرر - نسبة النجاح 88%
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Agenda item 2: discussion of student survey results and improvement plans.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Course report for Social Context of Computing (HUM121), academic year 2025/2026, Summer semester.
+Pass rate: 91%. Average grade points: 2.45.
+Comments from external evaluator: satisfactory course delivery.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+توصيف مقرر: السياق الاجتماعى للحوسبة
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

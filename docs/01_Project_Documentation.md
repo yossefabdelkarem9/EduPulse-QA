@@ -113,7 +113,7 @@ Data is stored as **CSV files** in one folder (`data/synthetic/` or `data/real/`
 The generator must create data with **real, discoverable structure**, otherwise the mining results are meaningless.
 
 * **Courses & rules:** imported from `كلية.xlsx` (≈ 120 courses, prerequisites, R/E per major) — real structure.
-* **Students:** ~1,000 students in 5 intake cohorts (2020–2024). Each student has a hidden *ability* and two aptitudes (*math*, *programming*).
+* **Students:** 2,000 students in 8 intake cohorts (2019–2026); the 2026 cohort has just finished its first term (first-years planning Spring). Each student has a hidden *ability* and two aptitudes (*math*, *programming*).
 * **Grades:** `mark = 70 + 10·ability + 6·aptitude_match − 8·course_difficulty + 5·(prerequisite_grade − 2.5) + noise`, then converted to letter/points with the bylaw table.
 * **Registration per semester:** follows the bylaw: failed courses first, then plan courses whose prerequisites are passed, load 12–18 (≤ 12 on probation); major chosen after 72 hours.
 * **Surveys:** 8 Likert questions per course offering, correlated with the course's average grade.
@@ -184,10 +184,11 @@ With current quality points `QP` and GPA hours `H`:
 
 **Step 4 — Plan selection (greedy, explainable)**
 1. Add all mandatory retakes.
-2. Rank remaining eligible courses by their individual gain in expected CGPA (at the target grade); mandatory courses, prerequisites of mandatory courses and courses that unlock others get a small priority bonus, so graduation is not delayed.
-3. Add courses in rank order while total hours ≤ the chosen credit hours.
-4. Show each course with its reason (*mandatory retake*, *improvement retake*, *mandatory course*, *unlocks N courses*), its target grade and its CGPA contribution; the user can change the selection and grades and the expected CGPA updates instantly.
-5. Goal mode: for a goal CGPA (e.g. 2.0 to leave probation) show the minimum grade needed in each selected course.
+2. Add the courses the official timetable schedules for the student's level in that term (`study_plan.csv`), and improvement retakes.
+3. Within each group, rank eligible courses by their individual gain in expected CGPA (at the target grade); mandatory courses, prerequisites of mandatory courses and courses that unlock others get a small priority bonus, so graduation is not delayed.
+4. Add courses in rank order while total hours ≤ the chosen credit hours.
+5. Show each course with its reason (*mandatory retake*, *improvement retake*, *mandatory course*, *unlocks N courses*), its target grade and its CGPA contribution; the user can change the selection and grades and the expected CGPA updates instantly.
+6. Goal mode: for a goal CGPA (e.g. 2.0 to leave probation) show the minimum grade needed in each selected course.
 
 **Worked example.** IS student, 87 GPA hours, CGPA 1.86 (probation → max 12 h), F in MATH102 (3 h), C- in IS201 (3 h):
 

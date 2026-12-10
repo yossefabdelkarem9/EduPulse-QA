@@ -1,9 +1,10 @@
-Course Report - EE101 Electronics (2019/2020 Fall)
+Course Report - HUM142 Privacy and Civil Liberties (2025/2026 Spring)
 
-Course report for Electronics (EE101), academic year 2019/2020, Fall semester.
-Pass rate: 95%. Average grade points: 2.49.
-Topics taught versus planned: all planned topics were covered.
+Course report for Privacy and Civil Liberties (HUM142), academic year 2025/2026, Spring semester.
+Strengths: student engagement in labs. Areas for improvement: balancing the exam difficulty.
+تقرير مقرر - نسبة النجاح 92%
 Comments from external evaluator: satisfactory course delivery.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Exam committee: course coordinator and second examiner.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

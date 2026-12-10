@@ -1,9 +1,10 @@
-Course Report - IT351 Computer Networks (2023/2024 Summer)
+Course Report - MM421 3D Imaging and Geometric Processing (2025/2026 Spring)
 
-Course report for Computer Networks (IT351), academic year 2023/2024, Summer semester.
-Pass rate: 100%. Average grade points: 2.45.
-Topics taught versus planned: all planned topics were covered.
-Action plan for the next academic year: add weekly tutorials.
-تقرير مقرر - نسبة النجاح 100%
+Course report for 3D Imaging and Geometric Processing (MM421), academic year 2025/2026, Spring semester.
+تقرير مقرر - نسبة النجاح 95%
+Comments from external evaluator: satisfactory course delivery.
+Question 3: solve the following problem and justify your answer. (15 marks)
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Decision: departments must submit missing course specifications within two weeks.
 Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

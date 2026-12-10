@@ -49,8 +49,14 @@ class StudentState:
 
 class Bylaw:
     def __init__(self, courses: pd.DataFrame, requirements: pd.DataFrame,
-                 prerequisites: pd.DataFrame, cfg: dict | None = None):
+                 prerequisites: pd.DataFrame, cfg: dict | None = None,
+                 study_plan: pd.DataFrame | None = None):
         self.cfg = cfg or bylaw_cfg()
+        # courses scheduled for each (term, level) in the official timetables
+        self._timetable: dict = {}
+        if study_plan is not None:
+            for r in study_plan.itertuples():
+                self._timetable.setdefault((r.term, int(r.level)), set()).add(r.course_code)
         self.course_info = courses.set_index("course_code").to_dict("index")
         self.hours = {c: int(v["credit_hours"]) for c, v in self.course_info.items()}
         self.requirements = requirements
@@ -259,7 +265,14 @@ class Bylaw:
             row = self._row(course, plan, kind, None)
             row["needed_prereq"] = course in needed
             rows.append(row)
+        scheduled = self.timetable_courses(term, st.level)
+        for row in rows:
+            row["in_timetable"] = row["course_code"] in scheduled
         return rows
+
+    def timetable_courses(self, term: str, level: int) -> set:
+        """Courses the timetable schedules for this level in this term."""
+        return self._timetable.get((term, level), set())
 
     def extra_electives_allowed(self, st: StudentState) -> bool:
         """R-33: a student who completed every mandatory course but is below the graduation
@@ -286,7 +299,7 @@ class Bylaw:
 
     def eligible_courses(self, st: StudentState, term: str) -> pd.DataFrame:
         cols = ["course_code", "name_en", "name_ar", "credit_hours", "category", "req_type",
-                "kind", "prev_points", "needed_prereq"]
+                "kind", "prev_points", "needed_prereq", "in_timetable"]
         return pd.DataFrame(self.eligible_list(st, term), columns=cols)
 
     def _row(self, course, plan, kind, prev) -> dict:
@@ -294,7 +307,7 @@ class Bylaw:
         cat, rtype = plan.get(course, ("OTHER", "E"))
         return {"course_code": course, "name_en": info["name_en"], "name_ar": info["name_ar"],
                 "credit_hours": int(info["credit_hours"]), "category": cat, "req_type": rtype,
-                "kind": kind, "prev_points": prev, "needed_prereq": False}
+                "kind": kind, "prev_points": prev, "needed_prereq": False, "in_timetable": False}
 
     def unlock_count(self, course: str, major: str | None) -> int:
         """How many plan courses list this course as a direct prerequisite."""

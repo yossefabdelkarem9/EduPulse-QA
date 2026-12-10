@@ -1,8 +1,8 @@
-Final Exam - CS471 Introduction to Computer Security (2025/2026 Spring)
+Final Exam - CS452 Computer Vision (2022/2023 Spring)
 
-Answer all questions. Question 1: define the main concepts of Introduction to Computer Security.
-Question 2: explain with an example how security works. (10 marks)
-Model answer and marking scheme are attached for moderation.
-Exam committee: course coordinator and second examiner.
+Final examination - Computer Vision (CS452) - Spring 2022/2023. Time allowed: 2 hours. Total marks: 50.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Highest rated item: The instructor explained the material well. Lowest rated item: The workload was appropriate.
+Students' comments were analyzed and shared with the course coordinator.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Prepared in line with the NAQAAE accreditation standards.

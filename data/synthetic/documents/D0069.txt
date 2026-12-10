@@ -1,8 +1,8 @@
-Survey Report - MATH201 Mathematics 3 (2021/2022 Summer)
+Survey Report - IS453 IS Graduation Project 2 (2023/2024 Spring)
 
-Number of respondents: 3. Overall satisfaction: 3.96 out of 5.
+Student course evaluation survey results for IS Graduation Project 2 (IS453), Spring 2023/2024.
+Number of respondents: 12. Overall satisfaction: 4.54 out of 5.
+Highest rated item: The course objectives were clear. Lowest rated item: Course materials and references were useful.
 Students' comments were analyzed and shared with the course coordinator.
-Recommendation: review the assessment rubric.
-Credit hours: 3. Level: 2. Prerequisites: MATH102.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.

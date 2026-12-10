@@ -1,8 +1,10 @@
-Course Specification - EE201 Digital Signal Processing
+Course Specification - MATH102 Mathematics 2
 
-Course aims: provide students with the fundamental concepts of Digital Signal Processing.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Course contents: introduction to Digital Signal Processing; core principles; applications; case studies.
-Decision: departments must submit missing course specifications within two weeks.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).
+Course aims: provide students with the fundamental concepts of Mathematics 2.
+Credit hours: 3. Level: 1. Prerequisites: MATH101.
+Facilities required: lecture halls, computer labs, data show.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Answer all questions. Question 1: define the main concepts of Mathematics 2.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

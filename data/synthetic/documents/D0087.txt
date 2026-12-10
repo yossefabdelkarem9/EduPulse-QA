@@ -1,10 +1,10 @@
-Course Report - IT351 Computer Networks (2021/2022 Fall)
+Course Report - IS411 Advanced Databases (2025/2026 Fall)
 
-Number of students registered: 40. Number of students who completed the course: 40.
-Grade distribution: A: 1, A-: 2, B: 2, B+: 7, B-: 4, C: 5, C+: 7, C-: 1, D: 3, D+: 2, F: 6.
-Strengths: student engagement in labs. Areas for improvement: more practical examples.
-Action plan for the next academic year: offer extra office hours for weak students.
-Highest rated item: Feedback on my work was timely. Lowest rated item: The course objectives were clear.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Number of students registered: 169. Number of students who completed the course: 169.
+Pass rate: 95%. Average grade points: 2.47.
+Topics taught versus planned: all planned topics were covered.
+تقرير مقرر - نسبة النجاح 95%
+Decision: approve the academic advising plan for students under academic probation.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).

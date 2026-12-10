@@ -1,8 +1,8 @@
-Survey Report - MATH102 Mathematics 2 (2021/2022 Fall)
+Survey Report - IS352 Field Training (IS) (2022/2023 Fall)
 
-Student course evaluation survey results for Mathematics 2 (MATH102), Fall 2021/2022.
-Number of respondents: 9. Overall satisfaction: 3.54 out of 5.
+Number of respondents: 24. Overall satisfaction: 4.35 out of 5.
+Highest rated item: Overall, I am satisfied with this course. Lowest rated item: Course materials and references were useful.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-Credit hours: 3. Level: 1. Prerequisites: MATH101.
+Comments from external evaluator: satisfactory course delivery.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,9 +1,10 @@
-Course Report - HUM112 English Language 2 (2020/2021 Spring)
+Course Report - CS452 Computer Vision (2024/2025 Spring)
 
-Pass rate: 98%. Average grade points: 3.19.
-Grade distribution: A: 18, A-: 8, B: 8, B+: 12, B-: 2, C: 5, C+: 3, C-: 4, F: 1.
-Action plan for the next academic year: introduce a mini project.
-تقرير مقرر - نسبة النجاح 98%
-محضر اجتماع لجنة ضمان الجودة
+Course report for Computer Vision (CS452), academic year 2024/2025, Spring semester.
+Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
+تقرير مقرر - نسبة النجاح 96%
+Comments from external evaluator: satisfactory course delivery.
+Answer all questions. Question 1: define the main concepts of Computer Vision.
+Students' comments were analyzed and shared with the course coordinator.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
