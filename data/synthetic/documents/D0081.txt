@@ -1,10 +1,10 @@
-Course Specification - HUM122 Intellectual Property
+Course Specification - CS352 Image Processing
 
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
 Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-توصيف مقرر: الملكية الفكرية
-Facilities required: lecture halls, computer labs, data show.
-Model answer and marking scheme are attached for moderation.
-Exam committee: course coordinator and second examiner.
+Course contents: introduction to Image Processing; core principles; applications; case studies.
+Strengths: student engagement in labs. Areas for improvement: balancing the exam difficulty.
+تقرير مقرر - نسبة النجاح 94%
+تقرير مقرر - نسبة النجاح 94%
 Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

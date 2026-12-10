@@ -1,9 +1,8 @@
-Minutes - Education and Students Affairs Committee (2021-07-22)
+Minutes - Quality Assurance Committee (2022-11-18)
 
-Agenda item 2: discussion of student survey results and improvement plans.
-Decision: departments must submit missing course specifications within two weeks.
-Exam committee: course coordinator and second examiner.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-استبيان تقييم المقرر من وجهة نظر الطلاب
+Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Agenda item 1: review of course reports for the Spring semester 2021/2022.
+The meeting was adjourned; next meeting in one month.
+Course contents: introduction to Modeling and Simulation; core principles; applications; case studies.
 Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

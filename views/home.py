@@ -30,8 +30,8 @@ modules = [
      "Discover student groups, relations between course outcomes and the course-taking "
      "sequences of strong vs. weak students.", ["K-Means", "Apriori", "PrefixSpan"]),
     ("🎓 Academic Advisor", "views/advisor.py",
-     "Recommend the courses most likely to raise a student's CGPA, respecting prerequisites, "
-     "credit-hour limits and every bylaw rule.", ["Random Forest", "Bylaw rules", "Expected CGPA"]),
+     "Plan next term's registration: courses offered this term that the bylaw allows, ranked "
+     "by their effect on the CGPA, with editable target grades (what-if).", ["Bylaw rules", "Timetables", "What-if CGPA"]),
 ]
 for col, (title, page, text, tags) in zip(cards, modules):
     with col:
@@ -63,9 +63,9 @@ with st.expander("Methodology — CRISP-DM"):
 | Phase | In this project |
 |---|---|
 | Business understanding | QA archive needs + academic advising under the 2011 credit-hour bylaw |
-| Data understanding | Bylaw workbook imported (113 courses, 4 majors, prerequisites); synthetic records explored |
+| Data understanding | Bylaw workbook + official timetables imported (113 courses, 4 majors, prerequisites, term offering) |
 | Data preparation | Course-code cleaning, grade banding (Low/Mid/High), student features, transactions, sequences, TF-IDF |
-| Modeling | K-Means · Apriori · PrefixSpan · Random Forest · Naive Bayes · TF-IDF retrieval |
-| Evaluation | Silhouette, planted-pattern recovery, MAE vs. baselines, cross-validated accuracy, Hit@5 |
+| Modeling | K-Means · Apriori · PrefixSpan · Naive Bayes · TF-IDF retrieval; rule-based advisor |
+| Evaluation | Silhouette, planted-pattern recovery, cross-validated accuracy, Hit@5, rule unit tests |
 | Deployment | This Streamlit application; data source switchable in `config.yaml` |
 """)

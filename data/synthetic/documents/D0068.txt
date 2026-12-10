@@ -1,8 +1,9 @@
-Final Exam - IS414 Data Mining and Business Intelligence (2023/2024 Spring)
+Final Exam - CS481 CS Graduation Project 1 (2026/2027 Fall)
 
-Final examination - Data Mining and Business Intelligence (IS414) - Spring 2023/2024. Time allowed: 2 hours. Total marks: 50.
-Exam committee: course coordinator and second examiner.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Course contents: introduction to Data Mining and Business Intelligence; core principles; applications; case studies.
+Question 2: explain with an example how 1 works. (10 marks)
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Agenda item 2: discussion of student survey results and improvement plans.
+تقرير مقرر - نسبة النجاح 97%
+List of references: course notes, essential textbooks, recommended books and periodicals.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).
+Prepared in line with the NAQAAE accreditation standards.

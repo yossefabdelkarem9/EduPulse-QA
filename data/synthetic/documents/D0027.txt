@@ -1,9 +1,9 @@
-Course Report - IT471 E-Commerce (2024/2025 Fall)
+Course Report - EE101 Electronics (2019/2020 Fall)
 
-Course report for E-Commerce (IT471), academic year 2024/2025, Fall semester.
-Pass rate: 90%. Average grade points: 2.40.
-تقرير مقرر - نسبة النجاح 90%
+Course report for Electronics (EE101), academic year 2019/2020, Fall semester.
+Pass rate: 95%. Average grade points: 2.49.
+Topics taught versus planned: all planned topics were covered.
 Comments from external evaluator: satisfactory course delivery.
-Course contents: introduction to E-Commerce; core principles; applications; case studies.
-Prepared in line with the NAQAAE accreditation standards.
+استبيان تقييم المقرر من وجهة نظر الطلاب
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

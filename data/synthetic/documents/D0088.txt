@@ -1,9 +1,9 @@
-Final Exam - HUM112 English Language 2 (2026/2027 Fall)
+Final Exam - PHYS101 Physics 1 (2022/2023 Spring)
 
-Final examination - English Language 2 (HUM112) - Fall 2026/2027. Time allowed: 2 hours. Total marks: 50.
-Answer all questions. Question 1: define the main concepts of English Language 2.
+Answer all questions. Question 1: define the main concepts of Physics 1.
+Question 2: explain with an example how 1 works. (10 marks)
 Question 4: compare between two approaches discussed in the lectures. (10 marks)
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Number of respondents: 15. Overall satisfaction: 3.62 out of 5.
+Strengths: student engagement in labs. Areas for improvement: more lab hours.
+List of references: course notes, essential textbooks, recommended books and periodicals.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

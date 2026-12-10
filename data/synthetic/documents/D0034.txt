@@ -1,8 +1,8 @@
-Survey Report - CS463 Pattern Recognition (2026/2027 Fall)
+Survey Report - MM422 Fundamentals of 2D Animation (2026/2027 Fall)
 
-Student course evaluation survey results for Pattern Recognition (CS463), Fall 2026/2027.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: introduce a mini project.
-محضر اجتماع لجنة ضمان الجودة
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Number of respondents: 7. Overall satisfaction: 3.48 out of 5.
+Highest rated item: Assessment was fair and matched the content. Lowest rated item: The course objectives were clear.
+Recommendation: review the assessment rubric.
+Strengths: student engagement in labs. Areas for improvement: updating the references.
+Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

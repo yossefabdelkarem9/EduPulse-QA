@@ -1,8 +1,9 @@
-Survey Report - CS382 Field Training (CS) (2025/2026 Spring)
+Survey Report - CS302 Modeling and Simulation (2024/2025 Spring)
 
-Number of respondents: 10. Overall satisfaction: 3.96 out of 5.
-Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: The course objectives were clear.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Question 2: explain with an example how (cs) works. (10 marks)
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Student course evaluation survey results for Modeling and Simulation (CS302), Spring 2024/2025.
+Students' comments were analyzed and shared with the course coordinator.
+Recommendation: add weekly tutorials.
+Question 3: solve the following problem and justify your answer. (15 marks)
+Agenda item 3: follow-up of the self-study report for accreditation.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

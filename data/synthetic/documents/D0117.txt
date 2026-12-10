@@ -1,9 +1,10 @@
-Course Report - IS415 Database Administration (2026/2027 Fall)
+Course Report - CS472 Cryptography (2025/2026 Spring)
 
-Course report for Database Administration (IS415), academic year 2026/2027, Fall semester.
-Number of students registered: 11. Number of students who completed the course: 11.
+Pass rate: 88%. Average grade points: 2.66.
+Grade distribution: A: 1, B+: 3, B-: 2, C: 1, F: 1.
 Topics taught versus planned: all planned topics were covered.
-Action plan for the next academic year: review the assessment rubric.
-Comments from external evaluator: satisfactory course delivery.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+تقرير مقرر - نسبة النجاح 88%
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+Agenda item 2: discussion of student survey results and improvement plans.
+Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

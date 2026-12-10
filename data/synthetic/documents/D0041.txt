@@ -1,10 +1,8 @@
-Course Specification - HUM141 Computer Law
+Course Specification - IT431 Wireless and Mobile Computing
 
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Course aims: provide students with the fundamental concepts of Wireless and Mobile Computing.
 Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Credit hours: 2. Level: 1. Prerequisites: none.
-Course contents: introduction to Computer Law; core principles; applications; case studies.
-Decision: approve the academic advising plan for students under academic probation.
-Decision: approve the academic advising plan for students under academic probation.
+Course contents: introduction to Wireless and Mobile Computing; core principles; applications; case studies.
+The meeting was adjourned; next meeting in one month.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

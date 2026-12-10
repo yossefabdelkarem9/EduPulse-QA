@@ -1,9 +1,9 @@
-Course Report - CS472 Cryptography (2024/2025 Fall)
+Course Report - MM331 Field Training (MM) (2025/2026 Fall)
 
-Course report for Cryptography (CS472), academic year 2024/2025, Fall semester.
-Number of students registered: 10. Number of students who completed the course: 10.
-Action plan for the next academic year: offer extra office hours for weak students.
-The meeting was adjourned; next meeting in one month.
-استبيان تقييم المقرر من وجهة نظر الطلاب
+Course report for Field Training (MM) (MM331), academic year 2025/2026, Fall semester.
+Number of students registered: 15. Number of students who completed the course: 15.
+Grade distribution: A: 3, A-: 1, B: 1, B+: 1, B-: 5, C: 2, C+: 1, D+: 1.
+Facilities required: lecture halls, computer labs, data show.
+Recommendation: introduce a mini project.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

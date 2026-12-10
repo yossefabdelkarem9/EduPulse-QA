@@ -1,9 +1,9 @@
-Course Report - CS141 Programming Fundamentals (2022/2023 Spring)
+Course Report - IS201 Fundamentals of Information Systems (2022/2023 Fall)
 
-Number of students registered: 102. Number of students who completed the course: 102.
+Pass rate: 91%. Average grade points: 2.36.
 Topics taught versus planned: all planned topics were covered.
-Strengths: student engagement in labs. Areas for improvement: more practical examples.
-Action plan for the next academic year: add weekly tutorials.
-Number of respondents: 25. Overall satisfaction: 3.08 out of 5.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
+تقرير مقرر - نسبة النجاح 91%
+Credit hours: 3. Level: 2. Prerequisites: IT101.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

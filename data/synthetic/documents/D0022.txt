@@ -1,8 +1,10 @@
-Course Report - CS453 Game Programming (2025/2026 Spring)
+Course Report - EE101 Electronics (2023/2024 Summer)
 
-Pass rate: 100%. Average grade points: 2.11.
-Action plan for the next academic year: review the assessment rubric.
-Comments from external evaluator: satisfactory course delivery.
-Agenda item 2: discussion of student survey results and improvement plans.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).
+Strengths: student engagement in labs. Areas for improvement: more practical examples.
+Action plan for the next academic year: add weekly tutorials.
+تقرير مقرر - نسبة النجاح 100%
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+محضر اجتماع لجنة ضمان الجودة
+محضر اجتماع لجنة ضمان الجودة
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Prepared in line with the NAQAAE accreditation standards.

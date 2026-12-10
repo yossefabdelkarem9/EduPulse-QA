@@ -1,9 +1,9 @@
-Course Specification - CS311 Analysis and Design of Algorithms
+Course Specification - IT331 Network Management
 
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Course contents: introduction to Analysis and Design of Algorithms; core principles; applications; case studies.
-توصيف مقرر: تحليل وتصميم الخوارزميات
-Decision: approve the academic advising plan for students under academic probation.
-تقرير مقرر - نسبة النجاح 73%
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Course aims: provide students with the fundamental concepts of Network Management.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 3. Level: 3. Prerequisites: IT351.
+Facilities required: lecture halls, computer labs, data show.
+Prepared in line with the NAQAAE accreditation standards.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

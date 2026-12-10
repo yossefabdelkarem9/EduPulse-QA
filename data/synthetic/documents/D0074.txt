@@ -1,9 +1,8 @@
-Survey Report - HUM133 Economics of Computing (2025/2026 Spring)
+Survey Report - MATH102 Mathematics 2 (2021/2022 Fall)
 
-Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: The instructor explained the material well.
+Student course evaluation survey results for Mathematics 2 (MATH102), Fall 2021/2022.
+Number of respondents: 9. Overall satisfaction: 3.54 out of 5.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: introduce a mini project.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Question 3: solve the following problem and justify your answer. (15 marks)
+Credit hours: 3. Level: 1. Prerequisites: MATH101.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.

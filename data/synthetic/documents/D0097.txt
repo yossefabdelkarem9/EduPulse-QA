@@ -1,10 +1,9 @@
-Course Report - IS211 File Organization (2026/2027 Fall)
+Course Report - CS381 Software Development and Professional Practice (2025/2026 Spring)
 
-Number of students registered: 37. Number of students who completed the course: 37.
-Pass rate: 86%. Average grade points: 2.33.
-Topics taught versus planned: all planned topics were covered.
-Action plan for the next academic year: add weekly tutorials.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Course contents: introduction to File Organization; core principles; applications; case studies.
-Prepared in line with the NAQAAE accreditation standards.
+Grade distribution: A: 21, A-: 12, B: 18, B+: 16, B-: 18, C: 9, C+: 11, C-: 10, D: 2, D+: 3, F: 7.
+Action plan for the next academic year: offer extra office hours for weak students.
+تقرير مقرر - نسبة النجاح 94%
+Comments from external evaluator: satisfactory course delivery.
+Model answer and marking scheme are attached for moderation.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

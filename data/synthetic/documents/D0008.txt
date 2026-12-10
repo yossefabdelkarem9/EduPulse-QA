@@ -1,8 +1,8 @@
-Final Exam - CS141 Programming Fundamentals (2022/2023 Fall)
+Final Exam - IT251 Data Communications (2026/2027 Fall)
 
-Answer all questions. Question 1: define the main concepts of Programming Fundamentals.
-Question 2: explain with an example how fundamentals works. (10 marks)
 Question 3: solve the following problem and justify your answer. (15 marks)
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
 Model answer and marking scheme are attached for moderation.
-Prepared in line with the NAQAAE accreditation standards.
+Strengths: student engagement in labs. Areas for improvement: balancing the exam difficulty.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

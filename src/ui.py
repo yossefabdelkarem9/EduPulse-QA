@@ -110,16 +110,10 @@ def archive(_version: int = 0):
     return Archive(dl.load_documents())
 
 
-@st.cache_resource(show_spinner="Loading the grade-prediction model…")
-def predictor():
-    from src.predictor import GradePredictor
-    return GradePredictor()
-
-
 @st.cache_resource(show_spinner=False)
 def advisor():
     from src.advisor import Advisor
-    return Advisor(predictor())
+    return Advisor()
 
 
 def data_source_badge() -> None:

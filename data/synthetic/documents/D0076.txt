@@ -1,8 +1,9 @@
-Course Specification - HUM153 Islamic Culture
+Course Specification - MM431 MM Graduation Project 1
 
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Credit hours: 1. Level: 1. Prerequisites: none.
-توصيف مقرر: الثقافة الاسلامية
+Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
+Credit hours: 3. Level: 4. Prerequisites: CS381, IS221.
+List of references: course notes, essential textbooks, recommended books and periodicals.
 Facilities required: lecture halls, computer labs, data show.
+Topics taught versus planned: all planned topics were covered.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

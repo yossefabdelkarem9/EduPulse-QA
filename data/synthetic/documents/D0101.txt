@@ -1,10 +1,8 @@
-Course Specification - IT471 E-Commerce
+Course Specification - PHYS102 Physics 2
 
 Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Course contents: introduction to E-Commerce; core principles; applications; case studies.
+Credit hours: 3. Level: 1. Prerequisites: none.
+Course contents: introduction to Physics 2; core principles; applications; case studies.
 Facilities required: lecture halls, computer labs, data show.
-تقرير مقرر - نسبة النجاح 90%
-Answer all questions. Question 1: define the main concepts of E-Commerce.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,8 +1,8 @@
-Course Specification - CS201 Discrete Structures
+Course Specification - MM301 Introduction to Multimedia Technology
 
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-توصيف مقرر: هياكل متقطعة
-Number of students registered: 11. Number of students who completed the course: 11.
+Course contents: introduction to Introduction to Multimedia Technology; core principles; applications; case studies.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+توصيف مقرر: مقدمة فى تكنولوجيا الوسائط المتعددة
+Highest rated item: The course objectives were clear. Lowest rated item: Feedback on my work was timely.
 Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

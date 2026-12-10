@@ -1,9 +1,9 @@
-Course Specification - IS201 Fundamentals of Information Systems
+Course Specification - CS462 Machine Learning
 
-Course aims: provide students with the fundamental concepts of Fundamentals of Information Systems.
+Course aims: provide students with the fundamental concepts of Machine Learning.
 Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Credit hours: 3. Level: 2. Prerequisites: IT101.
-Facilities required: lecture halls, computer labs, data show.
-Question 2: explain with an example how systems works. (10 marks)
+Credit hours: 3. Level: 4. Prerequisites: CS361.
+Agenda item 1: review of course reports for the Spring semester 2024/2025.
+Topics taught versus planned: all planned topics were covered.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

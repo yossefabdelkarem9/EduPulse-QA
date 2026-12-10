@@ -1,9 +1,9 @@
-Survey Report - CS391 Software Engineering (2021/2022 Spring)
+Survey Report - HUM111 English Language 1 (2023/2024 Summer)
 
-Student course evaluation survey results for Software Engineering (CS391), Spring 2021/2022.
-Highest rated item: Assessment was fair and matched the content. Lowest rated item: The workload was appropriate.
 Students' comments were analyzed and shared with the course coordinator.
-Grade distribution: A: 5, A-: 4, B: 4, B+: 4, B-: 10, C: 5, C+: 2, C-: 5, D: 2, D+: 4, F: 2.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Recommendation: review the assessment rubric.
+Question 2: explain with an example how 1 works. (10 marks)
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Prepared in line with the NAQAAE accreditation standards.

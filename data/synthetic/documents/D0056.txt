@@ -1,9 +1,10 @@
-Course Specification - MATH102 Mathematics 2
+Course Specification - HUM141 Computer Law
 
-Course aims: provide students with the fundamental concepts of Mathematics 2.
-توصيف مقرر: رياضة 2
-Facilities required: lecture halls, computer labs, data show.
-Grade distribution: A: 11, A-: 6, B: 9, B+: 8, B-: 6, C: 13, C+: 11, C-: 12, D: 6, D+: 7, F: 19.
-Exam committee: course coordinator and second examiner.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Course aims: provide students with the fundamental concepts of Computer Law.
+Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
+Credit hours: 2. Level: 1. Prerequisites: none.
+توصيف مقرر: قوانين الحاسبات
+Pass rate: 98%. Average grade points: 2.99.
+Comments from external evaluator: satisfactory course delivery.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

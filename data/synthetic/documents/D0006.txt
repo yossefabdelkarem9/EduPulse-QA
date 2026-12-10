@@ -1,9 +1,9 @@
-Course Specification - HUM154 Scientific Thinking
+Course Specification - PHYS102 Physics 2
 
-Course aims: provide students with the fundamental concepts of Scientific Thinking.
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Credit hours: 1. Level: 1. Prerequisites: none.
-Agenda item 1: review of course reports for the Summer semester 2021/2022.
-محضر اجتماع لجنة ضمان الجودة
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).
+Course aims: provide students with the fundamental concepts of Physics 2.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 3. Level: 1. Prerequisites: none.
+Pass rate: 90%. Average grade points: 2.34.
+Answer all questions. Question 1: define the main concepts of Physics 2.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

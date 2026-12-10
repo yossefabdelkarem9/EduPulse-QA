@@ -1,8 +1,8 @@
-Final Exam - EE102 Digital Circuits (2020/2021 Spring)
+Final Exam - CS141 Programming Fundamentals (2024/2025 Spring)
 
-Final examination - Digital Circuits (EE102) - Spring 2020/2021. Time allowed: 2 hours. Total marks: 50.
-Question 2: explain with an example how circuits works. (10 marks)
-Model answer and marking scheme are attached for moderation.
-Comments from external evaluator: satisfactory course delivery.
-Prepared in line with the NAQAAE accreditation standards.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Exam committee: course coordinator and second examiner.
+Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

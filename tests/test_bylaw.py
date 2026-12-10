@@ -140,3 +140,12 @@ def test_elective_quota(bylaw):
 def test_major_specific_prerequisite(bylaw):
     assert bylaw.prereqs("CS311", "CS") == {"CS211"}
     assert bylaw.prereqs("MATH102", "IS") == {"MATH101"}
+
+
+def test_term_offering_strict_R17():
+    courses = COURSES.copy()
+    courses.loc[courses.course_code == "HUM111", "term_offered"] = "FALL"
+    b = Bylaw(courses, REQ, PRE, dict(Bylaw(COURSES, REQ, PRE).cfg, term_offering="strict"))
+    st = b.state_from_records("s", None, [])
+    assert "HUM111" in set(b.eligible_courses(st, "FALL").course_code)
+    assert "HUM111" not in set(b.eligible_courses(st, "SPRING").course_code)

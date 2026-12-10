@@ -1,8 +1,8 @@
-Final Exam - IS342 IS Strategy, Management and Acquisition (2026/2027 Fall)
+Final Exam - IT451 Network Analysis and Design (2025/2026 Fall)
 
-Final examination - IS Strategy, Management and Acquisition (IS342) - Fall 2026/2027. Time allowed: 2 hours. Total marks: 50.
+Question 2: explain with an example how design works. (10 marks)
+Question 3: solve the following problem and justify your answer. (15 marks)
 امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
-Number of respondents: 4. Overall satisfaction: 4.34 out of 5.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+استبيان تقييم المقرر من وجهة نظر الطلاب
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

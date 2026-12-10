@@ -15,14 +15,14 @@ Each member owns one part end-to-end: code + notebook + Streamlit page + report 
 | **M2** | Synthetic data & EDA | `generate_data.py` (students, grades, surveys), planted patterns (`ground_truth.md`), EDA notebook. |
 | **M3** | Quality archive | Synthetic documents, text extraction, TF-IDF search, Naive Bayes type suggestion, survey summary, **Archive page**. |
 | **M4** | Pattern mining | K-Means, Apriori, sequential patterns, prerequisite impact, **Analytics page**. |
-| **M5** | Advisor & app | Random Forest grade model, `advisor.py`, **Advisor page**, app shell (`app.py`, navigation, layout). |
+| **M5** | Advisor & app | `advisor.py` (plan + what-if), timetable term offering, **Advisor page**, app shell (`app.py`, navigation, layout). |
 
 ## 2. Timeline
 
 | Week | Dates | Goal | Milestone (Friday demo) |
 |------|-------|------|-------------------------|
 | **W1** | Dec 12 – 18 | Foundation | Repo + structure; xlsx imported to `courses / requirements / prerequisites.csv`; `bylaw.py` GPA calc tested; **small sample dataset** (100 students) so everyone can start; empty app with 3 pages. |
-| **W2** | Dec 19 – 25 | Data + first results | Full synthetic dataset (~1,000 students) passing bylaw checks; EDA notebook; first versions of search, clustering, and grade model in notebooks. |
+| **W2** | Dec 19 – 25 | Data + first results | Full synthetic dataset (~1,000 students) passing bylaw checks; EDA notebook; first versions of search, clustering and term offering in notebooks. |
 | **W3** | Dec 26 – Jan 1 | Core features | Archive page working; Apriori + sequences done; eligibility rules + expected-CGPA in advisor; Analytics page started. |
 | **W4** | Jan 2 – 8 | Feature complete | All three pages complete on full data; evaluation numbers (§14 of doc 01) computed; real-data switch tested with a small dummy CSV folder. |
 | **W5** | Jan 9 – 15 | Finish | Bug fixing, UI polish, report, slides, demo rehearsal. **Final delivery.** |
@@ -70,11 +70,11 @@ Each member owns one part end-to-end: code + notebook + Streamlit page + report 
 | Week | Task | Done when |
 |------|------|-----------|
 | W1 | App shell: `app.py`, sidebar navigation, page layout, shared chart/table helpers. | 3 empty pages with the final look. |
-| W2 | Grade-prediction features; Random Forest vs. course-average baseline on unseen students (`03_grade_model.ipynb`); save model. | MAE better than baseline. |
+| W2 | Read the official timetables and assign each course its term (Fall / Spring / both); check that prerequisite chains are finishable in 8 terms. | Term offering reviewed. |
 | W3 | `advisor.py`: eligible courses (uses `bylaw.py`), expected CGPA, greedy plan selection, reasons. | Unit tests: plans never break a rule; worked example in doc 01 reproduced. |
 | W4 | **Advisor page**: student selector, profile + transcript, remaining requirements, hours slider, recommended plan with reasons, current → expected CGPA. | Recommendation in < 2 s. |
 | W4 | Advisor evaluation: expected CGPA of recommended vs. naive plan for all students. | Numbers in the notebook. |
-| W5 | Report: prediction + advisor sections; demo script and live demo. | Done. |
+| W5 | Report: advisor section; demo script and live demo. | Done. |
 
 ## 4. Interfaces (agreed in W1)
 
@@ -89,8 +89,8 @@ student_status(student_id) -> dict      # level, passed_hours, cgpa, probation, 
 allowed_hours(student_id) -> (min, max)
 eligible_courses(student_id, term) -> DataFrame   # course, kind: new | mandatory_retake | improvement_retake
 
-# src/predictor.py  (M5)
-predict_grades(student_id, course_codes) -> DataFrame         # course, predicted_points
+# src/advisor.py  (M5)
+cgpa_effect(state, rows) -> float                             # rows: kind, credit_hours, target, prev_points
 
 # src/archive.py  (M3)
 search(query, filters, k=10) -> DataFrame
@@ -111,7 +111,7 @@ suggest_type(text) -> str
 | Deliverable | Owner |
 |-------------|-------|
 | Working Streamlit app + source code + README (how to run) | M1, M5 |
-| 4 notebooks with results (EDA, mining, grade model, archive) | M2, M4, M5, M3 |
+| 4 notebooks with results (EDA, mining, advisor, archive) | M2, M4, M5, M3 |
 | Report (~20–25 pages): introduction, bylaw & data, methodology (CRISP-DM), each module, evaluation, conclusion | M1 editor, all write |
 | Presentation (~12 slides) + live demo | All |
 

@@ -1,8 +1,10 @@
-Course Report - IT462 IT Graduation Project 2 (2023/2024 Fall)
+Course Report - MATH102 Mathematics 2 (2020/2021 Spring)
 
-Course report for IT Graduation Project 2 (IT462), academic year 2023/2024, Fall semester.
-Pass rate: 100%. Average grade points: 3.29.
-Grade distribution: A: 6, A-: 2, B: 2, B+: 2, B-: 2, C: 1, D+: 1.
-تقرير مقرر - نسبة النجاح 100%
+Number of students registered: 131. Number of students who completed the course: 131.
+Action plan for the next academic year: add weekly tutorials.
+Comments from external evaluator: satisfactory course delivery.
+Question 3: solve the following problem and justify your answer. (15 marks)
+Credit hours: 3. Level: 1. Prerequisites: MATH101.
+List of references: course notes, essential textbooks, recommended books and periodicals.
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

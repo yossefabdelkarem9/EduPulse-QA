@@ -1,8 +1,8 @@
-Survey Report - MM431 MM Graduation Project 1 (2023/2024 Spring)
+Survey Report - CS341 Visual Programming (2023/2024 Fall)
 
-Student course evaluation survey results for MM Graduation Project 1 (MM431), Spring 2023/2024.
-Number of respondents: 4. Overall satisfaction: 3.00 out of 5.
-Students' comments were analyzed and shared with the course coordinator.
-Decision: approve the academic advising plan for students under academic probation.
+Student course evaluation survey results for Visual Programming (CS341), Fall 2023/2024.
+Number of respondents: 24. Overall satisfaction: 3.82 out of 5.
+Highest rated item: The workload was appropriate. Lowest rated item: Assessment was fair and matched the content.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).

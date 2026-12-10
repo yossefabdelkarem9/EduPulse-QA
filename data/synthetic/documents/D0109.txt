@@ -1,8 +1,8 @@
-Survey Report - CS241 Object-Oriented Programming (2022/2023 Spring)
+Survey Report - CS391 Software Engineering (2023/2024 Summer)
 
-Student course evaluation survey results for Object-Oriented Programming (CS241), Spring 2022/2023.
-Number of respondents: 25. Overall satisfaction: 3.17 out of 5.
-Students' comments were analyzed and shared with the course coordinator.
-Decision: departments must submit missing course specifications within two weeks.
-Prepared in line with the NAQAAE accreditation standards.
+Student course evaluation survey results for Software Engineering (CS391), Summer 2023/2024.
+استبيان تقييم المقرر من وجهة نظر الطلاب
+Recommendation: add weekly tutorials.
+Topics taught versus planned: all planned topics were covered.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

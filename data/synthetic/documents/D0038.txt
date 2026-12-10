@@ -1,8 +1,8 @@
-Final Exam - IS411 Advanced Databases (2024/2025 Fall)
+Final Exam - CS481 CS Graduation Project 1 (2022/2023 Fall)
 
-Final examination - Advanced Databases (IS411) - Fall 2024/2025. Time allowed: 2 hours. Total marks: 50.
-Answer all questions. Question 1: define the main concepts of Advanced Databases.
-Exam committee: course coordinator and second examiner.
-تقرير مقرر - نسبة النجاح 97%
+Answer all questions. Question 1: define the main concepts of CS Graduation Project 1.
+Question 3: solve the following problem and justify your answer. (15 marks)
+The meeting was adjourned; next meeting in one month.
+Number of respondents: 6. Overall satisfaction: 3.71 out of 5.
 Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

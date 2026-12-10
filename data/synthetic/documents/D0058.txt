@@ -1,8 +1,8 @@
-Final Exam - MM432 MM Graduation Project 2 (2026/2027 Fall)
+Final Exam - CS382 Field Training (CS) (2024/2025 Fall)
 
-Question 2: explain with an example how 2 works. (10 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
-Students' comments were analyzed and shared with the course coordinator.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Final examination - Field Training (CS) (CS382) - Fall 2024/2025. Time allowed: 2 hours. Total marks: 50.
+Model answer and marking scheme are attached for moderation.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
 كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

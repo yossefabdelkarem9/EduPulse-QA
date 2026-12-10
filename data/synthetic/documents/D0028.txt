@@ -1,9 +1,9 @@
-Final Exam - MM331 Field Training (MM) (2024/2025 Fall)
+Final Exam - CS462 Machine Learning (2023/2024 Spring)
 
-Question 2: explain with an example how (mm) works. (10 marks)
+Question 2: explain with an example how learning works. (10 marks)
 Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Exam committee: course coordinator and second examiner.
-Topics taught versus planned: all planned topics were covered.
-محضر اجتماع لجنة ضمان الجودة
+Agenda item 2: discussion of student survey results and improvement plans.
+تقرير مقرر - نسبة النجاح 100%
+Agenda item 3: follow-up of the self-study report for accreditation.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

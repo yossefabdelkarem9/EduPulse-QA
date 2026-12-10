@@ -1,9 +1,8 @@
-Course Report - CS311 Analysis and Design of Algorithms (2024/2025 Fall)
+Course Report - MATH102 Mathematics 2 (2024/2025 Spring)
 
-Course report for Analysis and Design of Algorithms (CS311), academic year 2024/2025, Fall semester.
-Pass rate: 81%. Average grade points: 1.69.
-Action plan for the next academic year: review the assessment rubric.
-تقرير مقرر - نسبة النجاح 81%
-توصيف مقرر: تحليل وتصميم الخوارزميات
+Course report for Mathematics 2 (MATH102), academic year 2024/2025, Spring semester.
+Pass rate: 89%. Average grade points: 2.25.
+Topics taught versus planned: all planned topics were covered.
+تقرير مقرر - نسبة النجاح 89%
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Program: Bachelor of Computers and Information (credit-hour system).

@@ -2,7 +2,7 @@
 import pandas as pd
 import pytest
 
-from src.advisor import cgpa_effect, naive_plan, select_plan
+from src.advisor import cgpa_effect, course_gain, select_plan
 from src.bylaw import StudentState
 
 
@@ -16,22 +16,28 @@ def test_worked_example_from_documentation():
     """docs/01 §13: CGPA 1.86 over 87 h -> about 2.04 after the 4-course plan."""
     st = state(1.86, 87)
     plan = pd.DataFrame([
-        {"kind": "mandatory_retake", "credit_hours": 3, "predicted": 2.3, "prev_points": 0.0},
-        {"kind": "improvement_retake", "credit_hours": 3, "predicted": 3.0, "prev_points": 1.7},
-        {"kind": "new", "credit_hours": 3, "predicted": 2.7, "prev_points": None},
-        {"kind": "new", "credit_hours": 2, "predicted": 3.3, "prev_points": None},
+        {"kind": "mandatory_retake", "credit_hours": 3, "target": 2.3, "prev_points": 0.0},
+        {"kind": "improvement_retake", "credit_hours": 3, "target": 3.0, "prev_points": 1.7},
+        {"kind": "new", "credit_hours": 3, "target": 2.7, "prev_points": None},
+        {"kind": "new", "credit_hours": 2, "target": 3.3, "prev_points": None},
     ])
-    cgpa, hours = cgpa_effect(st, plan)
-    assert hours == 92                       # retakes add no GPA hours
-    assert cgpa == pytest.approx((1.86 * 87 + 25.5) / 92)
+    cgpa = cgpa_effect(st, plan)
+    assert cgpa == pytest.approx((1.86 * 87 + 25.5) / 92)   # retakes add no GPA hours
     assert cgpa > 2.0
 
 
 def test_lower_retake_grade_never_reduces_cgpa():
     st = state(1.9, 60)
-    plan = pd.DataFrame([{"kind": "improvement_retake", "credit_hours": 3, "predicted": 1.0,
+    plan = pd.DataFrame([{"kind": "improvement_retake", "credit_hours": 3, "target": 1.0,
                           "prev_points": 1.7}])
-    assert cgpa_effect(st, plan)[0] == pytest.approx(1.9)
+    assert cgpa_effect(st, plan) == pytest.approx(1.9)
+
+
+def test_new_course_helps_only_above_current_cgpa():
+    st = state(3.2, 90)
+    assert course_gain(st, "new", 3, 3.0, None, "replace") < 0
+    assert course_gain(st, "new", 3, 4.0, None, "replace") > 0
+    assert course_gain(st, "mandatory_retake", 3, 3.0, 0.0, "replace") > 0
 
 
 def _cand():
@@ -49,9 +55,3 @@ def test_plan_respects_hours_and_forces_retakes():
     assert plan.credit_hours.sum() <= 9
     assert "MATH102" in set(plan.course_code)        # forced even with low priority (R-30)
     assert list(plan.course_code) == ["MATH102", "IS231", "HUM232"]
-
-
-def test_naive_plan_respects_hours():
-    plan = naive_plan(_cand(), 12)
-    assert plan.credit_hours.sum() <= 12
-    assert plan.course_code.iloc[0] == "MATH102"

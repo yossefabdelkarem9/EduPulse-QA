@@ -14,7 +14,7 @@ EduPulse QA is a **Streamlit** web application for the college Quality Assurance
 |---|---------|--------------------|-----------------------------|
 | 1 | **Electronic quality archive** | Upload, search, filter and retrieve QA documents; survey summaries. | Text mining: **TF-IDF + cosine similarity** (retrieval), **Naive Bayes** (document-type classification) |
 | 2 | **Analytics dashboard** | Student-performance patterns and course-taking sequences. | **K-Means** clustering, **Apriori** association rules, **sequential pattern mining** |
-| 3 | **Academic advisor** | Ranked courses that are most likely to raise the student's CGPA, respecting prerequisites, credit hours and bylaw rules. | **Random Forest** grade prediction + **rule-based filtering** + expected-CGPA ranking |
+| 3 | **Academic advisor** | Ranked courses that raise the student's CGPA the most, respecting prerequisites, term offering, credit hours and bylaw rules; editable target grades (what-if). | **Rule-based filtering** + expected-CGPA ranking (decision support) |
 
 All data is **synthetic**, generated on the real structure of the Assiut FCI bylaw (real course codes, credit hours, prerequisites, grade scale). Real anonymized data can replace it by **changing one line in `config.yaml`** — no code changes.
 
@@ -31,7 +31,7 @@ All data is **synthetic**, generated on the real structure of the Assiut FCI byl
 |----|-----------|-------------------|
 | O1 | Searchable QA archive | Relevant document in the top-5 results for ≥ 80% of 15 test queries. |
 | O2 | Discover performance patterns | Meaningful student clusters (silhouette ≥ 0.3) and association rules with lift > 1.2 that recover the patterns planted in the synthetic data. |
-| O3 | Predict a student's grade in a course | Random Forest MAE lower than the "course average" baseline. |
+| O3 | Show the CGPA effect of any registration choice | The what-if CGPA matches hand calculation (unit-tested) for any set of courses and target grades. |
 | O4 | Recommend GPA-improving courses | 100% of recommendations satisfy the bylaw rules (unit-tested); recommended plans give a higher expected CGPA than a naive plan. |
 | O5 | Switchable data source | Real anonymized CSVs load by editing `config.yaml` only. |
 
@@ -79,9 +79,9 @@ No login: the app has a sidebar with the three sections. (Role management is unn
 | FR-C1 | Select a student → profile: major, level, passed hours, CGPA, standing, transcript. |
 | FR-C2 | Show remaining degree requirements by category. |
 | FR-C3 | Compute the eligible courses for the next semester using the bylaw rules (prerequisites, term offering, retake rules). |
-| FR-C4 | Predict the grade in each eligible course. |
-| FR-C5 | Given the desired credit hours (bounded by the bylaw: 12–18, or ≤ 12 on probation), recommend the course set with the highest expected CGPA, with a short reason per course. |
-| FR-C6 | Show current CGPA → expected CGPA after the recommended plan. |
+| FR-C4 | Give every eligible course a target grade (default B, set in `config.yaml`) that the user can change per course; show the usual grade of all students in that course for reference. |
+| FR-C5 | Given the desired credit hours (bounded by the bylaw: 12–18, or ≤ 12 on probation), recommend the course set with the highest expected CGPA, with a short reason per course; the user can tick/untick courses. |
+| FR-C6 | Show current CGPA → expected CGPA for the selected courses and grades, and the minimum grade needed in each selected course to reach a goal CGPA. |
 
 ## 7. Non-Functional Requirements
 
@@ -98,7 +98,7 @@ Data is stored as **CSV files** in one folder (`data/synthetic/` or `data/real/`
 
 | File | Key columns | Source |
 |------|-------------|--------|
-| `courses.csv` | course_code, name_ar, credit_hours, category, level, term_offered | `كلية.xlsx` |
+| `courses.csv` | course_code, name_ar, credit_hours, dept, level, term_offered, term_source | `كلية.xlsx` + official timetables |
 | `requirements.csv` | major, course_code, type (R = mandatory / E = elective), category | `كلية.xlsx` |
 | `prerequisites.csv` | course_code, prereq_code | `كلية.xlsx` |
 | `students.csv` | student_id (pseudonymous), intake_year, major, status | generator |
@@ -128,7 +128,7 @@ The generator must create data with **real, discoverable structure**, otherwise 
 | Business understanding | QA and advising problems, bylaw analysis | This document, [03_Bylaw_Rules_Reference.md](03_Bylaw_Rules_Reference.md) |
 | Data understanding | EDA on synthetic data: distributions, fail rates, correlations | `notebooks/01_eda.ipynb` |
 | Data preparation | Clean course codes, discretize grades (Low/Mid/High), build student features, transactions, sequences, TF-IDF matrix | `src/` + notebooks |
-| Modeling | K-Means, Apriori, sequential patterns, Random Forest, Naive Bayes, TF-IDF retrieval | `notebooks/02–04` |
+| Modeling | K-Means, Apriori, sequential patterns, Naive Bayes, TF-IDF retrieval | `notebooks/02–04` |
 | Evaluation | Metrics in §14 vs. baselines and planted patterns | Notebooks + report |
 | Deployment | Streamlit app using the saved models | `app.py` |
 
@@ -165,32 +165,33 @@ The generator must create data with **real, discoverable structure**, otherwise 
 
 **Step 1 — Eligible courses (rules, deterministic)** — see rule IDs in [03_Bylaw_Rules_Reference.md](03_Bylaw_Rules_Reference.md):
 * not yet passed and part of the student's degree plan;
-* offered in the target term (R-17); all prerequisites passed (R-12);
+* offered in the target term (R-17) — taken from the official student timetables (Fall 2026/27, Spring 2024/25); all prerequisites passed (R-12);
 * failed courses (F) are **mandatory retakes** and are always included first (R-30);
 * courses passed with C-, D+ or D may be retaken for improvement **only if CGPA < 2.0**, max 4 (R-31); never courses passed with C or above (R-32);
 * allowed hours: 12–18, max 12 on probation (R-10, R-15).
 
-**Step 2 — Grade prediction (Random Forest regressor)**
-* Features: student CGPA, average points in courses of the same department, average points in the course's prerequisites, previous attempt grade (if retake), course difficulty (historical average), course level.
-* Trained on historical enrollments; evaluated on a hold-out set of **students not seen in training** (avoids leakage), compared to the course-average baseline.
+**Step 2 — Target grade (what-if, no prediction)**
+* Every eligible course starts with the same target grade (default **B = 3.0**, `advisor.default_target_letter` in `config.yaml`). The student can change the default or any single course ("what if I get A in this course?").
+* No grade is predicted for the student: an automatic prediction would anchor a student to their past (e.g. "you will get C-") instead of showing what effort can achieve. The usual grade of all students in each course is shown only as a reference.
 
 **Step 3 — Expected CGPA effect**
 
 With current quality points `QP` and GPA hours `H`:
-* **New course:** adds `p̂·h` points and `h` hours.
-* **Retake:** replaces the old grade → adds `(p̂ − p_old)·h` points and **no new hours**.
+* **New course:** adds `g·h` points and `h` hours (g = target grade points).
+* **Retake:** replaces the old grade → adds `(g − p_old)·h` points and **no new hours**.
 
 `Expected CGPA = (QP + Σ added points) / (H + Σ added hours)`
 
 **Step 4 — Plan selection (greedy, explainable)**
 1. Add all mandatory retakes.
-2. Rank remaining eligible courses by their individual gain in expected CGPA; mandatory courses get a small priority bonus so graduation is not delayed by choosing only easy electives.
+2. Rank remaining eligible courses by their individual gain in expected CGPA (at the target grade); mandatory courses, prerequisites of mandatory courses and courses that unlock others get a small priority bonus, so graduation is not delayed.
 3. Add courses in rank order while total hours ≤ the chosen credit hours.
-4. Show each course with its reason (*mandatory retake*, *improvement retake*, *mandatory course*, *high predicted grade*), its predicted grade, and its CGPA contribution.
+4. Show each course with its reason (*mandatory retake*, *improvement retake*, *mandatory course*, *unlocks N courses*), its target grade and its CGPA contribution; the user can change the selection and grades and the expected CGPA updates instantly.
+5. Goal mode: for a goal CGPA (e.g. 2.0 to leave probation) show the minimum grade needed in each selected course.
 
 **Worked example.** IS student, 87 GPA hours, CGPA 1.86 (probation → max 12 h), F in MATH102 (3 h), C- in IS201 (3 h):
 
-| Course | Reason | Predicted | Added points | Added hours |
+| Course | Reason | Target grade | Added points | Added hours |
 |--------|--------|-----------|-------------:|------------:|
 | MATH102 | Mandatory retake (F) | C+ (2.3) | +6.9 | 0 |
 | IS201 | Improvement retake (C-) | B (3.0) | +3.9 | 0 |
@@ -207,15 +208,14 @@ Registered hours = 11 ≤ 12. Expected CGPA = (161.8 + 25.5) / (87 + 5) ≈ **2.
 | Document-type classifier | Accuracy, confusion matrix | ≥ 85% |
 | Clustering | Silhouette; match with planted student groups | ≥ 0.3 |
 | Association rules | Support / confidence / lift; planted rules recovered | Planted chains found |
-| Grade prediction | MAE, RMSE vs. course-average baseline | Better than baseline |
-| Advisor | % rule-valid plans; expected CGPA vs. naive plan (plan courses in order) | 100% valid; higher CGPA |
+| Advisor | Rule unit tests (prerequisites, term offering, retakes, loads); CGPA arithmetic vs. hand calculation | 100% pass |
 
 ## 15. Architecture & Technology
 
 ```
             Streamlit UI  (app.py + views/: Archive · Analytics · Advisor)
                                    │
-          src/  archive.py · mining.py · predictor.py · advisor.py · bylaw.py
+          src/  archive.py · mining.py · advisor.py · bylaw.py
                                    │
                  src/data_loader.py  ← reads folder from config.yaml
                                    │
@@ -233,13 +233,12 @@ EduPulse QA/
 │   ├── generate_data.py    # synthetic students, grades, surveys (+ synthetic_documents.py)
 │   ├── archive.py          # text extraction, TF-IDF search, Naive Bayes
 │   ├── mining.py           # K-Means, Apriori, PrefixSpan, prerequisite impact
-│   ├── predictor.py        # Random Forest grade model
 │   ├── advisor.py          # eligibility + expected CGPA + plan selection
 │   └── ui.py               # shared Streamlit helpers
 ├── config.yaml             # data folder + bylaw numbers
 ├── data/  raw/ · synthetic/ · real/ (git-ignored)
 ├── models/                 # saved .joblib models (auto-trained)
-├── notebooks/              # 01_eda · 02_mining · 03_grade_model · 04_archive
+├── notebooks/              # 01_eda · 02_mining · 03_advisor · 04_archive
 ├── tests/                  # test_bylaw.py · test_advisor.py
 └── docs/
 ```

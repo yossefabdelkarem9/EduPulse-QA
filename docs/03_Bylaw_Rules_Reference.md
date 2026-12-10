@@ -44,7 +44,7 @@
 | R-14 | *(info)* Withdrawal is allowed only if remaining load stays **≥ 12** hours; grade recorded as `W` (not counted in GPA). | Art. 9.1 |
 | R-15 | Student on **academic probation** may register **max 12 hours**; in the graduation semester **+1 course** if it is enough to graduate. Does not apply to summer. | Art. 17 |
 | R-16 | Summer semester: 8 weeks. *(Max summer load is not stated in the bylaw → configurable, default 6 hours — **to be confirmed with the college**.)* | Art. 7 |
-| R-17 | Courses are offered in a specific term (`الترم`: الاول = Fall, الثانى = Spring, or both). Configurable: `term_offering: strict` recommends only courses offered in the target term. Default is `ignore`, because the sheet's term column is inconsistent (e.g. CS141 → CS241 → CS211 → CS311 → CS431 are all marked Spring, which would make the CS degree impossible in 8 semesters). | xlsx |
+| R-17 | A course is offered in a specific term (Fall only, Spring only, or both) and is recommended only in that term (`term_offering: strict`). The term is taken from the official student timetables (`data/raw/جدول الطلاب ...xlsx`); courses not found there fall back to the bylaw sheet's term column, and electives found in neither are treated as both terms. Applies to retakes too. | timetables + xlsx |
 
 ---
 

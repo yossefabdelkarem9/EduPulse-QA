@@ -1,9 +1,9 @@
-Course Report - CS342 Automata and Formal Languages (2024/2025 Fall)
+Course Report - CS442 Programming Language Design (2025/2026 Fall)
 
-Pass rate: 100%. Average grade points: 2.14.
-Grade distribution: A-: 2, B: 2, B-: 1, C: 2, C+: 4, C-: 3, D: 1, D+: 4.
+Grade distribution: A: 2, A-: 2, B: 1, B-: 4, C: 3, C+: 2, D+: 1, F: 1.
+Topics taught versus planned: all planned topics were covered.
 Comments from external evaluator: satisfactory course delivery.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Question 2: explain with an example how languages works. (10 marks)
+Model answer and marking scheme are attached for moderation.
+Question 4: compare between two approaches discussed in the lectures. (10 marks)
 This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

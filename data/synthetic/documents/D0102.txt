@@ -1,8 +1,10 @@
-Course Report - HUM132 Interpersonal Communication (2023/2024 Spring)
+Course Report - CS353 Advanced Computer Graphics (2023/2024 Spring)
 
-Grade distribution: A: 8, A-: 4, B: 10, B+: 6, B-: 3, C: 2, C+: 2, C-: 2.
-Topics taught versus planned: all planned topics were covered.
-Comments from external evaluator: satisfactory course delivery.
-Answer all questions. Question 1: define the main concepts of Interpersonal Communication.
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Course report for Advanced Computer Graphics (CS353), academic year 2023/2024, Spring semester.
+Number of students registered: 47. Number of students who completed the course: 47.
+Grade distribution: A: 8, A-: 8, B: 4, B+: 3, B-: 3, C: 10, C+: 4, C-: 3, D: 1, D+: 1, F: 2.
+Action plan for the next academic year: offer extra office hours for weak students.
+Decision: departments must submit missing course specifications within two weeks.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Program: Bachelor of Computers and Information (credit-hour system).

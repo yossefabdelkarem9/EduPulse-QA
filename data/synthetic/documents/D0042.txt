@@ -1,8 +1,9 @@
-Course Report - HUM152 History of Computing (2021/2022 Spring)
+Course Report - CS352 Image Processing (2024/2025 Spring)
 
-Pass rate: 98%. Average grade points: 2.92.
-Grade distribution: A: 7, A-: 6, B: 10, B+: 3, B-: 6, C: 2, C+: 5, C-: 1, D: 2, F: 1.
+Course report for Image Processing (CS352), academic year 2024/2025, Spring semester.
 Topics taught versus planned: all planned topics were covered.
-Action plan for the next academic year: introduce a mini project.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Action plan for the next academic year: add weekly tutorials.
+Answer all questions. Question 1: define the main concepts of Image Processing.
+List of references: course notes, essential textbooks, recommended books and periodicals.
+Prepared in line with the NAQAAE accreditation standards.
 Program: Bachelor of Computers and Information (credit-hour system).

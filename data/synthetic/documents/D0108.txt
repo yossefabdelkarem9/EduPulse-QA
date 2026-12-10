@@ -1,8 +1,8 @@
-Final Exam - CS301 Operations Research (2024/2025 Fall)
+Final Exam - CS461 Intelligent Systems (2025/2026 Spring)
 
-Answer all questions. Question 1: define the main concepts of Operations Research.
-Model answer and marking scheme are attached for moderation.
-Highest rated item: The course objectives were clear. Lowest rated item: Assessment was fair and matched the content.
-Topics taught versus planned: all planned topics were covered.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Question 2: explain with an example how systems works. (10 marks)
+Question 3: solve the following problem and justify your answer. (15 marks)
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+Action plan for the next academic year: introduce a mini project.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,8 +1,8 @@
-Course Report - HUM152 History of Computing (2022/2023 Fall)
+Course Report - MATH102 Mathematics 2 (2026/2027 Fall)
 
-Course report for History of Computing (HUM152), academic year 2022/2023, Fall semester.
-Grade distribution: A: 7, A-: 5, B: 8, B+: 4, B-: 5, C: 3, C+: 1, C-: 2, D: 1.
-Action plan for the next academic year: review the assessment rubric.
-تقرير مقرر - نسبة النجاح 100%
-Prepared in line with the NAQAAE accreditation standards.
+Course report for Mathematics 2 (MATH102), academic year 2026/2027, Fall semester.
+Grade distribution: A: 2, A-: 2, B: 1, B+: 3, B-: 4, C+: 3, C-: 7, D: 2, D+: 7, F: 2.
+Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
+Comments from external evaluator: satisfactory course delivery.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Program: Bachelor of Computers and Information (credit-hour system).

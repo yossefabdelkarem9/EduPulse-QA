@@ -1,9 +1,8 @@
-Course Specification - IS341 Decision Support Systems
+Course Specification - CE421 Advanced Computer Architecture
 
-Course aims: provide students with the fundamental concepts of Decision Support Systems.
-Credit hours: 3. Level: 3. Prerequisites: IS201.
-Course contents: introduction to Decision Support Systems; core principles; applications; case studies.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Attendance: Vice Dean for Education, QA unit director, heads of departments, student representatives.
+Credit hours: 3. Level: 4. Prerequisites: CE221.
+Course contents: introduction to Advanced Computer Architecture; core principles; applications; case studies.
+توصيف مقرر: معماريات الحاسب المتقدمة
+Agenda item 1: review of course reports for the Spring semester 2025/2026.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

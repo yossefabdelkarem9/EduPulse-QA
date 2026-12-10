@@ -1,8 +1,9 @@
-Survey Report - IS311 Geographic Information Systems (2021/2022 Spring)
+Survey Report - CS452 Computer Vision (2023/2024 Spring)
 
-Student course evaluation survey results for Geographic Information Systems (IS311), Spring 2021/2022.
-Number of respondents: 12. Overall satisfaction: 3.72 out of 5.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Exam committee: course coordinator and second examiner.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
+Highest rated item: Feedback on my work was timely. Lowest rated item: Assessment was fair and matched the content.
+Students' comments were analyzed and shared with the course coordinator.
+Recommendation: add weekly tutorials.
+Answer all questions. Question 1: define the main concepts of Computer Vision.
+امتحان نهاية الفصل الدراسى - الزمن ساعتان
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
 Program: Bachelor of Computers and Information (credit-hour system).

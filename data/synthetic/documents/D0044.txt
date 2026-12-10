@@ -1,8 +1,9 @@
-Survey Report - IT351 Computer Networks (2023/2024 Fall)
+Survey Report - CS472 Cryptography (2024/2025 Spring)
 
-Student course evaluation survey results for Computer Networks (IT351), Fall 2023/2024.
 استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: review the assessment rubric.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
+Recommendation: introduce a mini project.
+Pass rate: 100%. Average grade points: 2.93.
+Decision: approve the academic advising plan for students under academic probation.
+Decision: departments must submit missing course specifications within two weeks.
+Prepared in line with the NAQAAE accreditation standards.
+Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,8 +1,9 @@
-Course Specification - IT371 Web Programming
+Course Specification - IS415 Database Administration
 
-Course aims: provide students with the fundamental concepts of Web Programming.
-Course contents: introduction to Web Programming; core principles; applications; case studies.
-Facilities required: lecture halls, computer labs, data show.
-Students' comments were analyzed and shared with the course coordinator.
+Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
+Credit hours: 3. Level: 4. Prerequisites: IS212.
+توصيف مقرر: ادارة قواعد البيانات
+محضر اجتماع لجنة ضمان الجودة
+تقرير مقرر - نسبة النجاح 90%
 Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).
+كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

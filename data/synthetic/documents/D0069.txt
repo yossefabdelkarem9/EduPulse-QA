@@ -1,8 +1,8 @@
-Survey Report - CS461 Intelligent Systems (2024/2025 Spring)
+Survey Report - MATH201 Mathematics 3 (2021/2022 Summer)
 
-Student course evaluation survey results for Intelligent Systems (CS461), Spring 2024/2025.
-Highest rated item: Assessment was fair and matched the content. Lowest rated item: Labs / tutorials supported the lectures.
+Number of respondents: 3. Overall satisfaction: 3.96 out of 5.
 Students' comments were analyzed and shared with the course coordinator.
-Model answer and marking scheme are attached for moderation.
+Recommendation: review the assessment rubric.
+Credit hours: 3. Level: 2. Prerequisites: MATH102.
+This document is part of the quality assurance archive of the Faculty of Computers and Information.
 Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

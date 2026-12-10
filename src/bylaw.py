@@ -232,13 +232,18 @@ class Bylaw:
 
         needed = self.needed_prerequisites(st)
         extra_ok = self.extra_electives_allowed(st)
-        rows = [self._row(c, plan, "mandatory_retake", st.best_points[c]) for c in sorted(st.failed)]
+        def offered_now(course):                                               # R-17
+            offered = self.course_info[course]["term_offered"]
+            return not strict_term or term == "SUMMER" or offered in (term, "BOTH")
+
+        rows = [self._row(c, plan, "mandatory_retake", st.best_points[c])
+                for c in sorted(st.failed) if offered_now(c)]
         candidates = list(plan.items()) + [(c, ("OTHER", "E")) for c in sorted(needed - plan.keys())]
         for course, (cat, rtype) in candidates:
             if course in st.failed:
                 continue
             if course in passed:
-                if can_improve and self.is_conditional(st.best_points[course]):
+                if can_improve and self.is_conditional(st.best_points[course]) and offered_now(course):
                     rows.append(self._row(course, plan, "improvement_retake", st.best_points[course]))
                 continue
             kind = "new"
@@ -249,8 +254,7 @@ class Bylaw:
                 kind = "extra_elective"                     # R-33
             if not self.prereqs(course, st.major) <= passed:                    # R-12
                 continue
-            offered = self.course_info[course]["term_offered"]
-            if strict_term and term != "SUMMER" and offered not in (term, "BOTH"):  # R-17
+            if not offered_now(course):
                 continue
             row = self._row(course, plan, kind, None)
             row["needed_prereq"] = course in needed
