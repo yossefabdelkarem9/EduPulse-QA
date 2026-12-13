@@ -1,9 +1,0 @@
-Course Specification - IS416 Transaction Processing
-
-Course contents: introduction to Transaction Processing; core principles; applications; case studies.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Facilities required: lecture halls, computer labs, data show.
-Question 2: explain with an example how processing works. (10 marks)
-Number of respondents: 5. Overall satisfaction: 3.30 out of 5.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).

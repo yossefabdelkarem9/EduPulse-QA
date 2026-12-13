@@ -1,9 +1,0 @@
-Survey Report - EE102 Digital Circuits (2024/2025 Summer)
-
-Highest rated item: Labs / tutorials supported the lectures. Lowest rated item: Assessment was fair and matched the content.
-Students' comments were analyzed and shared with the course coordinator.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: offer extra office hours for weak students.
-Answer all questions. Question 1: define the main concepts of Digital Circuits.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).

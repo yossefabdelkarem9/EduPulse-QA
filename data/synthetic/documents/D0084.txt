@@ -1,8 +1,0 @@
-Survey Report - CS241 Object-Oriented Programming (2020/2021 Summer)
-
-Student course evaluation survey results for Object-Oriented Programming (CS241), Summer 2020/2021.
-Students' comments were analyzed and shared with the course coordinator.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-تقرير مقرر - نسبة النجاح 89%
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).

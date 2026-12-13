@@ -1,9 +1,0 @@
-Final Exam - CS302 Modeling and Simulation (2021/2022 Fall)
-
-Final examination - Modeling and Simulation (CS302) - Fall 2021/2022. Time allowed: 2 hours. Total marks: 50.
-Answer all questions. Question 1: define the main concepts of Modeling and Simulation.
-Exam committee: course coordinator and second examiner.
-تقرير مقرر - نسبة النجاح 84%
-Course contents: introduction to Modeling and Simulation; core principles; applications; case studies.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.

@@ -1,8 +1,0 @@
-Course Specification - HUM152 History of Computing
-
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Credit hours: 2. Level: 1. Prerequisites: none.
-Facilities required: lecture halls, computer labs, data show.
-Exam committee: course coordinator and second examiner.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).

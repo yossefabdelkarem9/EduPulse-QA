@@ -1,8 +1,0 @@
-Final Exam - CS342 Automata and Formal Languages (2024/2025 Fall)
-
-Answer all questions. Question 1: define the main concepts of Automata and Formal Languages.
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-Agenda item 2: discussion of student survey results and improvement plans.
-Action plan for the next academic year: offer extra office hours for weak students.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

@@ -1,9 +1,0 @@
-Course Specification - CS342 Automata and Formal Languages
-
-Course aims: provide students with the fundamental concepts of Automata and Formal Languages.
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-Credit hours: 3. Level: 3. Prerequisites: CS141, CS201.
-توصيف مقرر: نظرية الاليات واللغات
-محضر اجتماع لجنة ضمان الجودة
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).

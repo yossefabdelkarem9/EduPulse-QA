@@ -1,8 +1,0 @@
-Course Specification - MATH202 Probability and Statistics
-
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Facilities required: lecture halls, computer labs, data show.
-Number of respondents: 7. Overall satisfaction: 3.34 out of 5.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,8 +1,0 @@
-Course Specification - HUM142 Privacy and Civil Liberties
-
-Course aims: provide students with the fundamental concepts of Privacy and Civil Liberties.
-Credit hours: 1. Level: 1. Prerequisites: none.
-توصيف مقرر: الخصوصية والحريات المدنية
-Recommendation: introduce a mini project.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.

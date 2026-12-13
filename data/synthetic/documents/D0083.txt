@@ -1,8 +1,0 @@
-Final Exam - CS463 Pattern Recognition (2022/2023 Fall)
-
-Question 4: compare between two approaches discussed in the lectures. (10 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Exam committee: course coordinator and second examiner.
-Intended learning outcomes (ILOs): knowledge and understanding, intellectual skills, professional and practical skills, general and transferable skills.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).

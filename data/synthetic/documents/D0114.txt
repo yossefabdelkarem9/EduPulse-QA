@@ -1,8 +1,0 @@
-Survey Report - IT361 Field Training (IT) (2021/2022 Fall)
-
-Student course evaluation survey results for Field Training (IT) (IT361), Fall 2021/2022.
-استبيان تقييم المقرر من وجهة نظر الطلاب
-Recommendation: add weekly tutorials.
-Credit hours: 3. Level: 3. Prerequisites: IS221.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Prepared in line with the NAQAAE accreditation standards.

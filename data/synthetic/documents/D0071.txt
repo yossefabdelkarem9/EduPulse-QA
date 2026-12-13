@@ -1,8 +1,0 @@
-Course Specification - CS442 Programming Language Design
-
-List of references: course notes, essential textbooks, recommended books and periodicals.
-توصيف مقرر: تصميم لغات البرمجة
-Facilities required: lecture halls, computer labs, data show.
-Number of students registered: 16. Number of students who completed the course: 16.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).

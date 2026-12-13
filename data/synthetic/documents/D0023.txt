@@ -1,8 +1,0 @@
-Final Exam - IT452 Networked Embedded Systems (2023/2024 Fall)
-
-Final examination - Networked Embedded Systems (IT452) - Fall 2023/2024. Time allowed: 2 hours. Total marks: 50.
-Question 2: explain with an example how systems works. (10 marks)
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Strengths: student engagement in labs. Areas for improvement: more lab hours.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

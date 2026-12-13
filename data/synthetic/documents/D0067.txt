@@ -1,9 +1,0 @@
-Course Report - IT351 Computer Networks (2024/2025 Summer)
-
-Number of students registered: 31. Number of students who completed the course: 31.
-Topics taught versus planned: all planned topics were covered.
-Strengths: student engagement in labs. Areas for improvement: earlier feedback on assignments.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).

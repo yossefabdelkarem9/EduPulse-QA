@@ -1,8 +1,0 @@
-Course Report - IS212 Database Systems (2023/2024 Spring)
-
-Topics taught versus planned: all planned topics were covered.
-Action plan for the next academic year: update the course specification.
-تقرير مقرر - نسبة النجاح 93%
-توصيف مقرر: قواعد البيانات
-Prepared in line with the NAQAAE accreditation standards.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

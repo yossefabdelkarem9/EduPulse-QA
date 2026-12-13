@@ -7,3 +7,4 @@ if [ ! -d .venv ]; then
   .venv/bin/pip install -r requirements.txt
 fi
 .venv/bin/streamlit run app.py
+

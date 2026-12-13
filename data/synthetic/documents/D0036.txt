@@ -1,8 +1,0 @@
-Course Specification - CS451 Computer Animation
-
-Course aims: provide students with the fundamental concepts of Computer Animation.
-Course contents: introduction to Computer Animation; core principles; applications; case studies.
-Facilities required: lecture halls, computer labs, data show.
-Strengths: student engagement in labs. Areas for improvement: more practical examples.
-Prepared in line with the NAQAAE accreditation standards.
-Program: Bachelor of Computers and Information (credit-hour system).

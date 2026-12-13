@@ -1,9 +1,0 @@
-Final Exam - IS411 Advanced Databases (2024/2025 Fall)
-
-Answer all questions. Question 1: define the main concepts of Advanced Databases.
-امتحان نهاية الفصل الدراسى - الزمن ساعتان
-Number of students registered: 160. Number of students who completed the course: 160.
-List of references: course notes, essential textbooks, recommended books and periodicals.
-Agenda item 1: review of course reports for the Fall semester 2024/2025.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
-Program: Bachelor of Computers and Information (credit-hour system).

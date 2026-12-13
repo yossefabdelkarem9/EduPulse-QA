@@ -1,8 +1,0 @@
-Course Specification - EE101 Electronics
-
-Course aims: provide students with the fundamental concepts of Electronics.
-Teaching and learning methods: lectures, tutorials, laboratory sessions, assignments.
-توصيف مقرر: الالكترونيات
-Facilities required: lecture halls, computer labs, data show.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-Program: Bachelor of Computers and Information (credit-hour system).

@@ -1,9 +1,0 @@
-Final Exam - CS341 Visual Programming (2022/2023 Summer)
-
-Answer all questions. Question 1: define the main concepts of Visual Programming.
-Question 2: explain with an example how programming works. (10 marks)
-Model answer and marking scheme are attached for moderation.
-توصيف مقرر: البرمجة المرئية
-Number of students registered: 12. Number of students who completed the course: 12.
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة

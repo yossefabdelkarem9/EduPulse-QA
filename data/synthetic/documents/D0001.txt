@@ -1,8 +1,0 @@
-Course Specification - MM302 Introduction to Digital Video
-
-Course aims: provide students with the fundamental concepts of Introduction to Digital Video.
-Assessment methods: periodic quizzes and assignments (25%), midterm exam (25%), final exam (50%).
-Course contents: introduction to Introduction to Digital Video; core principles; applications; case studies.
-توصيف مقرر: مقدمة فى الفيديو الرقمى
-This document is part of the quality assurance archive of the Faculty of Computers and Information.
-كلية الحاسبات والمعلومات - جامعة أسيوط - وحدة ضمان الجودة
