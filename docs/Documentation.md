@@ -29,6 +29,7 @@ src/advisor.py       recommendation + expected CGPA
 src/mining.py        the data-mining techniques
 src/generate_data.py synthetic students, grades, surveys, documents
 tests/test_rules.py  7 tests of the rules and the CGPA arithmetic
+docs/Team_Tasks.md   who is responsible for what (Arabic)
 data/bylaw/          the bylaw as 3 tables: courses, plan, prerequisites
 data/synthetic/      generated data: students, enrollments, surveys, documents
 data/raw/            original sources: bylaw PDF, courses Excel sheet, 2 timetables
@@ -148,12 +149,6 @@ Only synthetic data is in the project. Real data needs the college's approval, u
 pseudonymous student IDs (no names or national IDs) and is placed in a separate folder chosen
 in `config.yaml`. Surveys carry no student ID.
 
-## 8. Team split (5 members)
+## 8. Team split
 
-| Member | Part to build and present |
-|---|---|
-| 1 | Data: bylaw tables, `data.py`, `generate_data.py`, switching to real data |
-| 2 | Bylaw rules (`rules.py`) and tests |
-| 3 | Quality Archive: TF-IDF search, Naive Bayes, surveys |
-| 4 | Analytics: K-Means, Apriori, sequences |
-| 5 | Academic Advisor (`advisor.py`) and the Streamlit interface |
+Who owns which file and function, what each member must do and explain: [Team_Tasks.md](Team_Tasks.md).

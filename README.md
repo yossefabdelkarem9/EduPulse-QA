@@ -15,4 +15,4 @@ streamlit run app.py
 `python -m src.generate_data` rebuilds the synthetic data · `python -m pytest` runs the tests ·
 set `data_dir` in `config.yaml` to use real anonymized data.
 
-Full explanation: [docs/Documentation.md](docs/Documentation.md)
+Full explanation: [docs/Documentation.md](docs/Documentation.md) · Team tasks: [docs/Team_Tasks.md](docs/Team_Tasks.md)
