@@ -15,7 +15,7 @@ import pandas as pd
 
 from src import data
 from src.data import CONFIG, DATA_DIR
-from src.rules import Catalog, allowed_hours, elective_hours_done, eligible_courses, letter_of, \
+from src.rules import Catalog, allowed_hours, elective_hours_done, eligible_courses, letter_of, study_plan, \
     POINTS, requirements_done, student_status
 
 # profile: (share, ability, math aptitude, programming aptitude)
@@ -51,17 +51,21 @@ def simulate_student(cat: Catalog, sid: str, student: dict, terms: list, rng) ->
         if records and requirements_done(cat, status, student["major"]):
             status_text = "GRADUATED"
             break
-        probation_terms = probation_terms + 1 if status["probation"] else 0
-        if probation_terms > 3:                     # could not leave probation in 3 terms
-            status_text = "DISMISSED"
-            break
-        _, max_hours = allowed_hours(status)
+        _, max_hours = allowed_hours(status, term)
+        if term == "SUMMER":                        # only students behind; 60% of them take it
+            if not max_hours or rng.random() > CONFIG["synthetic"]["summer_share"]:
+                continue
+        else:
+            probation_terms = probation_terms + 1 if status["probation"] else 0
+            if probation_terms > 3:                 # could not leave probation in 3 terms
+                status_text = "DISMISSED"
+                break
         options = eligible_courses(cat, status, student["major"], term)
         # failed courses first, then mandatory (lowest level first), then random electives
         options["order"] = options.kind.map({"Retake (F)": 0, "Improve grade": 3, "New": 1}) \
             + ((options.type == "E") & ~options.prereq_of_mandatory) \
             + options.level / 10 + rng.random(len(options)) / 20
-        used, electives = 0, elective_hours_done(cat, status, student["major"])
+        used, electives = 0, elective_hours_done(cat, status, study_plan(status, student["major"]))
         for c in options.sort_values("order").itertuples():
             quota = CONFIG["elective_hours"].get(c.category, 0)
             quota_full = electives.get(c.category, 0) >= quota and not c.prereq_of_mandatory
@@ -94,9 +98,9 @@ def generate():
         student = {"ability": ability + rng.normal(0, 0.5), "math": math + rng.normal(0, 0.5),
                    "programming": programming + rng.normal(0, 0.5),
                    "major": rng.choice(["CS", "IS", "IT", "MM"], p=[0.3, 0.3, 0.2, 0.2])}
-        # terms from the intake Fall up to Fall of the last intake year (the current term)
+        # terms from the intake First term up to the First term of the last intake year (now)
         terms = [(f"{y}/{y + 1}", t) for y in range(intake, cfg["last_intake"] + 1)
-                 for t in ("FALL", "SPRING")][:-1]
+                 for t in ("FIRST", "SECOND", "SUMMER")][:-2]
         sid = f"S{intake}-{i:04d}"
         records, status = simulate_student(cat, sid, student, terms, rng)
         students.append({"student_id": sid, "intake_year": intake, "major": student["major"],
@@ -105,10 +109,34 @@ def generate():
     enr = pd.DataFrame(enrollments)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(students).to_csv(DATA_DIR / "students.csv", index=False)
-    enr.drop(columns=["hours", "term_index"]).to_csv(DATA_DIR / "enrollments.csv", index=False)
+    dirty = add_noise(enr.drop(columns=["hours", "term_index"]), rng)
+    dirty.to_csv(DATA_DIR / "enrollments.csv", index=False)
     make_surveys(enr, rng).to_csv(DATA_DIR / "surveys.csv", index=False)
     make_documents(enr, rng).to_csv(DATA_DIR / "documents.csv", index=False)
     print(f"{len(students)} students, {len(enr)} enrollments written to {DATA_DIR}")
+
+
+def add_noise(enr: pd.DataFrame, rng, share: float = 0.01) -> pd.DataFrame:
+    """Make the file look like a real registration export: about 1% of the rows get each
+    kind of problem that data.clean_enrollments() must detect and fix."""
+    enr = enr.copy()
+    enr["mark"] = enr.mark.astype(float)
+
+    def some():                                   # random rows for one kind of problem
+        return rng.choice(len(enr), int(share * len(enr)), replace=False)
+
+    rows = some()
+    enr.loc[enr.index[rows], "code"] = enr.code.iloc[rows].str.lower() + " "      # 'cs141 '
+    rows = some()
+    enr.loc[enr.index[rows], "term"] = enr.term.iloc[rows].map(
+        {"FIRST": "First term", "SECOND": "Term 2", "SUMMER": "summer"})            # other spellings
+    enr.loc[enr.index[some()], "mark"] = np.nan                                     # missing mark
+    rows = some()[: len(enr) // 300]
+    enr.loc[enr.index[rows], "mark"] = enr.mark.iloc[rows] + 100                    # typing error
+    duplicates = enr.iloc[some()]                                                   # entered twice
+    enr["mark"] = enr.mark.astype("Int64")
+    duplicates = duplicates.assign(mark=duplicates.mark.astype("Int64"))
+    return pd.concat([enr, duplicates]).sort_values(["student_id", "academic_year"], kind="stable")
 
 
 def make_surveys(enr: pd.DataFrame, rng) -> pd.DataFrame:

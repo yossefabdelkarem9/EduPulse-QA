@@ -13,8 +13,9 @@ import pandas as pd
 from sklearn.cluster import KMeans
 from sklearn.decomposition import PCA
 from sklearn.feature_extraction.text import TfidfVectorizer
-from sklearn.metrics import silhouette_score
-from sklearn.model_selection import cross_val_score
+from sklearn.metrics import classification_report, confusion_matrix, davies_bouldin_score, \
+    silhouette_score
+from sklearn.model_selection import cross_val_predict
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
@@ -40,10 +41,16 @@ def search(docs: pd.DataFrame, query: str, top: int = 10) -> pd.DataFrame:
 
 def document_classifier(docs: pd.DataFrame):
     """Naive Bayes on TF-IDF: suggests the type of an uploaded document.
-    Returns the trained model and its 5-fold cross-validated accuracy."""
+    Returns the trained model and its 5-fold cross-validated evaluation:
+    precision / recall / F1 per type and the confusion matrix."""
     model = make_pipeline(TfidfVectorizer(preprocessor=clean_text), MultinomialNB())
-    accuracy = cross_val_score(model, docs.text, docs.doc_type, cv=5).mean()
-    return model.fit(docs.text, docs.doc_type), accuracy
+    predicted = cross_val_predict(model, docs.text, docs.doc_type, cv=5)
+    labels = sorted(docs.doc_type.unique())
+    report = pd.DataFrame(classification_report(docs.doc_type, predicted, output_dict=True)).T
+    confusion = pd.DataFrame(confusion_matrix(docs.doc_type, predicted, labels=labels),
+                             index=labels, columns=labels)
+    return model.fit(docs.text, docs.doc_type), {"report": report.round(2), "confusion": confusion,
+                                                 "accuracy": report.loc["accuracy", "f1-score"]}
 
 
 # ───────────────────────────── 2. Clustering students ─────────────────────────────
@@ -74,7 +81,8 @@ def cluster_students(features: pd.DataFrame, k: int) -> dict:
     profile = features.groupby(labels).mean().round(2)
     profile["students"] = np.bincount(labels)
     return {"labels": labels, "x": xy[:, 0], "y": xy[:, 1], "profile": profile,
-            "silhouette": silhouette_score(X, labels)}
+            "silhouette": silhouette_score(X, labels),
+            "davies_bouldin": davies_bouldin_score(X, labels)}
 
 
 # ───────────────────────────── 3. Apriori ─────────────────────────────

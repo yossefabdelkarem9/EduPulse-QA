@@ -22,14 +22,46 @@ def nearest_letter(points: float) -> str:
     return min(POINTS, key=lambda l: abs(POINTS[l] - points))
 
 
+GENERAL = "GEN"           # the common plan of years 1-2, before the student has a major
+
+
 class Catalog:
-    """The bylaw: courses, the study plan of each major and the prerequisites."""
+    """The bylaw: courses, the study plan of each major and the prerequisites.
+    plans["GEN"] is the general (common) plan of years 1-2: every course of level 1-2 of any
+    major, plus the year-3 electives common to all majors (an elective may be taken one year
+    early), with the type and category most majors give it."""
 
     def __init__(self, courses: pd.DataFrame, plan: pd.DataFrame, prerequisites: pd.DataFrame):
         self.info = courses.set_index("code").to_dict("index")      # code -> name, hours, ...
         self.hours = {code: info["hours"] for code, info in self.info.items()}
         self.plans = {major: g.to_dict("records") for major, g in plan.groupby("major")}
+        self.majors = sorted(self.plans)
         self.prereqs = prerequisites.groupby("code").prereq.apply(set).to_dict()
+        level = plan.code.map(lambda c: self.info[c]["level"])
+        common = plan[plan.type == "E"].groupby("code").major.nunique() == len(self.majors)
+        early = (level == CONFIG["major_from_year"]) & plan.code.map(common).fillna(False).astype(bool)
+        general = plan[(level < CONFIG["major_from_year"]) | early]
+        self.plans[GENERAL] = [{"major": GENERAL, "code": code, "category": g.category.mode()[0],
+                                "type": g.type.mode()[0]} for code, g in general.groupby("code")]
+
+
+def study_year(status: dict, term: str = "FIRST") -> int:
+    """The student's study year for the next registration: 2 regular terms per year.
+    A summer belongs to the year that just ended."""
+    done = status["regular_terms"]
+    return min(4, max(1, done // 2) if term == "SUMMER" else done // 2 + 1)
+
+
+def study_plan(status: dict, major: str, term: str = "FIRST") -> str:
+    """The plan the student follows now: the general plan in years 1-2 (first 4 regular terms),
+    then their major."""
+    return GENERAL if study_year(status, term) < CONFIG["major_from_year"] else major
+
+
+def summer_allowed(status: dict) -> bool:
+    """Summer is only for a student who is behind: a failed course not yet passed, or fewer
+    passed hours than 18 per regular term. A student on track has no summer."""
+    return bool(status["failed"]) or status["passed_hours"] < CONFIG["max_hours"] * status["regular_terms"]
 
 
 def best_grades(records: list[dict]) -> dict:
@@ -65,6 +97,7 @@ def student_status(records: list[dict]) -> dict:
         attempts[r["code"]] = attempts.get(r["code"], 0) + 1
     improvements = sum(1 for c in attempts if attempts[c] > 1 and first_grade[c] >= 1.0)
     terms = len({r["term_index"] for r in records})
+    regular_terms = len({r["term_index"] for r in records if r["term_index"] % 3 != 2})   # not summer
     return {
         "cgpa": value, "points": points, "gpa_hours": hours,
         "best": best, "passed": passed, "failed": set(best) - passed,
@@ -72,6 +105,7 @@ def student_status(records: list[dict]) -> dict:
         "level": min(4, 1 + passed_hours // 36),             # levels every 36 hours (Art. 5)
         "probation": terms >= 2 and value < CONFIG["probation_cgpa"],   # not in the first term
         "improvements_used": improvements,
+        "regular_terms": regular_terms,
     }
 
 
@@ -93,9 +127,36 @@ def elective_hours_done(cat: Catalog, status: dict, major: str) -> dict:
     return done
 
 
-def allowed_hours(status: dict) -> tuple[int, int]:
-    """Art. 8 and 17: 12-18 hours, at most 12 on academic probation."""
+def remaining_requirements(cat: Catalog, status: dict, major: str) -> dict:
+    """What is left to graduate: mandatory courses not passed and elective hours per category."""
+    done = elective_hours_done(cat, status, major)
+    mandatory = [c["code"] for c in cat.plans[major] if c["type"] == "R" and c["code"] not in status["passed"]]
+    electives = {k: max(v - done.get(k, 0), 0) for k, v in CONFIG["elective_hours"].items()}
+    return {"mandatory": mandatory, "electives": electives,
+            "hours": sum(cat.hours[c] for c in mandatory) + sum(electives.values())}
+
+
+def unlocks(cat: Catalog, status: dict, major: str) -> dict:
+    """How many remaining courses of the plan depend on each course, directly or through a chain
+    (CS141 -> CS241 -> CS341 ...). A course that unlocks many others should not be delayed."""
+    remaining = {c["code"] for c in cat.plans[major]} - status["passed"]
+    needs = {c: cat.prereqs.get(c, set()) & remaining for c in remaining}
+
+    def after(code, seen):
+        for c, pre in needs.items():
+            if code in pre and c not in seen:
+                seen.add(c)
+                after(c, seen)
+        return seen
+    return {c: len(after(c, set())) for c in remaining}
+
+
+def allowed_hours(status: dict, term: str = "FIRST") -> tuple[int, int]:
+    """Art. 8 and 17: 12-18 hours, at most 12 on academic probation.
+    Summer term: no minimum, at most 9 hours, and only for a student who is behind."""
     top = CONFIG["probation_max_hours"] if status["probation"] else CONFIG["max_hours"]
+    if term == "SUMMER":
+        return 0, min(CONFIG["summer_max_hours"], top) if summer_allowed(status) else 0
     return min(CONFIG["min_hours"], top), top
 
 
@@ -104,7 +165,14 @@ def eligible_courses(cat: Catalog, status: dict, major: str, term: str) -> pd.Da
        'Retake (F)'    failed course — must be retaken (Art. 15)
        'Improve grade' passed with C-/D+/D, allowed only while CGPA < 2.0, max 4 (Art. 15)
        'New'           not taken yet, all prerequisites passed (Art. 8)
-    Courses passed with C or better are never repeated."""
+    Courses passed with C or better are never repeated. In years 1-2 the student follows
+    the general plan (no major yet). Never a mandatory course of a later year; an elective at
+    most one year early (bylaw tables + timetables need it for 8 terms x 18 hours).
+    Summer: only for a student who is behind; every course of the plan may be taken."""
+    if term == "SUMMER" and not summer_allowed(status):
+        return pd.DataFrame(columns=["code", "name_en", "name_ar", "hours", "level", "category",
+                                     "type", "kind", "old_points", "prereq_of_mandatory"])
+    major, year = study_plan(status, major, term), study_year(status, term)
     plan, passed, best = cat.plans[major], status["passed"], status["best"]
     in_plan = {c["code"] for c in plan}
     done = elective_hours_done(cat, status, major)       # electives stop once the quota is full
@@ -117,7 +185,9 @@ def eligible_courses(cat: Catalog, status: dict, major: str, term: str) -> pd.Da
     rows = []
     for row in plan:
         code, info = row["code"], cat.info[row["code"]]
-        if info["term"] not in (term, "BOTH"):               # not offered this term
+        if term != "SUMMER" and info["term"] != term:    # offered in the other term only (timetable)
+            continue
+        if info["level"] > year + (row["type"] == "E"):  # later year: never; elective: 1 year early
             continue
         if code in status["failed"]:
             kind = "Retake (F)"
