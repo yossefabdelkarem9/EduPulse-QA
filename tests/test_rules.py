@@ -100,8 +100,7 @@ def test_normal_student_graduates_in_8_terms_of_18_hours(major):
 
 
 def test_major_starts_in_year_3():
-    """Years 1-2 follow the general plan: no mandatory course of level 3 or 4, and no course of
-    a major (only the year-3 electives common to all majors may be taken a year early)."""
+    """Years 1-2 follow the general plan: no course of level 3 or 4, and no course of a major."""
     level = data.courses().set_index("code").level
     year_two = student_status([{"code": c, "points": 4.0, "hours": REAL.hours[c], "term_index": 1}
                                for c in ["IT101", "MATH101", "PHYS101", "EE101", "HUM111", "CS141",
@@ -127,13 +126,14 @@ def test_summer_only_for_students_behind():
     assert allowed_hours(failed, "SUMMER") == (0, 9)
     summer = eligible_courses(REAL, failed, "CS", "SUMMER")
     assert "HUM111" in set(summer.code)
-    assert set(summer[summer.type == "R"].level) == {1} and summer.level.max() <= 2   # year 1
+    assert set(summer.level) == {1}                 # year 1: no course of year 2 (IS231 ...)
     behind = student_status(term(["IT101", "MATH101", "PHYS101", "EE101"]))   # 12 h only
     assert allowed_hours(behind, "SUMMER") == (0, 9)
 
 
 def test_no_course_of_a_later_year():
-    """A mandatory course never before its year; an elective at most one year early."""
+    """Years 1-2: never a course of a later year. Years 3-4: never a mandatory course of a later
+    year, an elective at most one year early."""
     first_year = student_status([])
     assert set(eligible_courses(REAL, first_year, "CS", "FIRST").level) == {1}
     for year_end in range(1, 4):                    # a student after 2, 4, 6 regular terms
@@ -142,7 +142,8 @@ def test_no_course_of_a_later_year():
             for term in ("FIRST", "SECOND"):
                 options = eligible_courses(REAL, status, major, term)
                 year = year_end + 1
-                assert (options.level <= year + (options.type == "E")).all()
+                early = (options.type == "E") & (year >= 3)
+                assert (options.level <= year + early).all()
                 assert (options[options.type == "R"].level <= year).all()
 
 

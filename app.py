@@ -454,7 +454,8 @@ else:
             + ("summer term: courses of both terms, no minimum, "
                if term == "SUMMER" else f"only courses offered in the {TERM_NAMES[term]}, ")
             + (f"{low}–{high} hours." if low != high else f"{high} hours.")
-            + f" Year {study_year(status, term)}: no mandatory course of a later year (an elective at most one year early)."
+            + f" Year {study_year(status, term)}: no course of a later year"
+            + (" (years 3-4: an elective at most one year early)." if plan_name != GENERAL else ".")
             + (" Years 1-2: general courses only (the major starts in year 3)." if plan_name == GENERAL else ""))
     if term == "SUMMER" and not high:
         st.warning("No summer for this student: summer is only for a student who failed a course or "

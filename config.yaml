@@ -29,14 +29,14 @@ summer_max_hours: 9               # summer term: up to 9 hours (no minimum), onl
                                   # behind (failed course, or passed < 18 h x regular terms);
                                   # assumption: every course of the plan can be offered in summer
 major_from_year: 3                # years 1-2 (the first 4 terms) are general; the major starts in year 3
-                                  # (never a mandatory course of a later year; an elective at most 1 year early)
+                                  # (never a course of a later year; from year 3 an elective at most 1 year early)
 probation_cgpa: 2.0               # Art. 17: CGPA below this = probation
 conditional_letters: [C-, D+, D]  # Art. 15: may be retaken to improve the CGPA ...
 max_improvement_retakes: 4        # ... at most 4 courses, only while CGPA < 2.0
-elective_hours:                   # Art. 22: elective hours required per category
+elective_hours:                   # Art. 22: elective hours required per group (44 in all)
   HUM: 8
-  BASIC_SCI: 6
-  CORE: 6
+  BASIC_SCI+CORE: 12              # bylaw 6 + 6, counted together: the general program of years 1-2
+                                  # gives CS 9 CORE hours (IS201, IS231 + CS341) and 3 basic-science
   SPEC: 24
 
 synthetic:                        # only used by src/generate_data.py

@@ -34,7 +34,7 @@ flowchart TD
     MINING["src/mining.py<br/>(Text mining · K-Means · Apriori · Sequences)"]
     MODEL["src/model.py<br/>(موديلات الإنذار المبكر)"]
     ADV["src/advisor.py<br/>(الترشيح + المعدل المتوقع + طريق التخرج)"]
-    SCEN["src/scenario.py<br/>(الطالب الطبيعي 8 × 18)"]
+    SCEN["src/scenario.py<br/>(بيتأكد من مسار الطالب الطبيعي 8 × 18)"]
     APP["app.py<br/>(5 صفحات Streamlit)"]
     TESTS["tests/<br/>(بيتأكدوا إن كله صح)"]
 
@@ -77,7 +77,7 @@ flowchart TD
 | `min_hours`, `max_hours`, `probation_max_hours`, `summer_max_hours` | الساعات المسموحة (`rules.allowed_hours`) |
 | `major_from_year` | أول سنتين عام (`rules.study_plan`) |
 | `probation_cgpa`, `conditional_letters`, `max_improvement_retakes` | الملاحظة والإعادة للتحسين |
-| `elective_hours` | حصة كل مجموعة اختياري |
+| `elective_hours` | حصة كل مجموعة اختياري: HUM 8، وBASIC_SCI+CORE 12 مع بعض، وSPEC 24 |
 | `synthetic` | المولّد بس: عدد الطلاب، والدفعات، والـ seed، ونسبة الصيفي |
 
 ### الطبقة 2 — الداتا
@@ -86,6 +86,7 @@ flowchart TD
 - `courses.csv`: 113 مادة. لكل مادة ساعاتها، ومستواها (السنة 1–4)، وترمها (FIRST أو SECOND).
 - `plan.csv`: لكل تخصص (CS وIS وIT وMM) المواد بتاعته، ومجموعة كل مادة، وهل هي إجبارية (R) ولا اختيارية (E).
 - `prerequisites.csv`: كل مادة ومتطلباتها.
+- `normal_path.csv`: مسار الطالب الطبيعي اللي الفريق كتبه، لكل تخصص 8 ترمات.
 
 **داتا الطلاب** (`data/synthetic/`):
 - `students.csv`: رقم الطالب، وسنة الدخول، والتخصص، والحالة (ACTIVE أو GRADUATED أو DISMISSED).
@@ -135,7 +136,7 @@ flowchart LR
 - **`eligible_courses`**: قلب اللائحة. المادة تظهر للطالب لو:
   - بتتفتح في الترم ده (أو أي ترم في الصيفي).
   - من خطته: `GEN` في أول سنتين، والتخصص بعدها.
-  - مش إجباري من سنة أكبر منه، والاختياري سنة بدري بالكتير.
+  - مش من سنة أكبر منه. من سنة تالتة بس، الاختياري ممكن يبقى من السنة اللي بعدها.
   - متطلباتها ناجح فيها.
   - ونوعها واحد من دول: إعادة F (لازم)، أو تحسين C- / D+ / D (لو المعدل تحت 2.0، و4 مرات بالكتير)، أو جديدة (والاختياري لحد ما حصة مجموعته تكمل).
 - **`allowed_hours`**:
@@ -148,7 +149,7 @@ flowchart LR
 |---|---|---|---|
 | `src/generate_data.py` | `config.yaml` + اللائحة | ملفات CSV الأربعة | `eligible_courses`, `allowed_hours`, `student_status`, `requirements_done` |
 | `src/advisor.py` | سجل طالب + الترم | المواد المرشحة بالترتيب + المعدل المتوقع + طريق التخرج | `eligible_courses`, `allowed_hours`, `remaining_requirements`, `unlocks` |
-| `src/scenario.py` | اللائحة | خطة الطالب الطبيعي لكل تخصص (8 × 18) | `eligible_courses` (علشان يتأكد من الخطة) |
+| `src/scenario.py` | اللائحة + `normal_path.csv` | valid أو الغلط فين في مسار كل تخصص | `eligible_courses`, `requirements_done` |
 | `src/mining.py` | التسجيلات + الوثائق | بحث، وتصنيف، ومجموعات، وقواعد، وتسلسلات | — (بيشتغل على الداتا مباشرة) |
 | `src/model.py` | التسجيلات + الطلاب | موديل خطورة + موديل معدل الترم الجاي | الخصائص من `mining` (مواد رياضة / برمجة) |
 
@@ -272,7 +273,7 @@ flowchart LR
 
 - الخصائص بتتحسب **من اللي قبل الترم بس**، فالموديل مش بيشوف المستقبل (مفيش leakage).
 - نفس الطالب مش ممكن يبقى في التدريب والاختبار مع بعض.
-- الأحسن دلوقتي Gradient Boosting في الاتنين: F1 للخطورة 0.918، وRMSE للمعدل 0.42.
+- الأحسن دلوقتي Gradient Boosting في الاتنين: F1 للخطورة 0.876، وRMSE للمعدل 0.42.
 
 ---
 
@@ -280,13 +281,8 @@ flowchart LR
 
 `src/scenario.py` بيجاوب على سؤال واحد: **هل الطالب اللي عمره ما سقط ويسجّل 18 ساعة كل ترم بيتخرج في 4 سنين؟**
 
-- **الحل:** integer program صغير بـ 5 قواعد:
-  1. كل إجباري مرة.
-  2. كل مجموعة اختياري ساعاتها بالظبط.
-  3. 18 ساعة كل ترم.
-  4. المادة في ترمها، ومش قبل سنتها.
-  5. المتطلب قبلها.
-- **التأكيد:** الخطة بتتعدّى على `eligible_courses` ترم ترم، يعني بنفس قواعد المرشد.
+- **المسار:** الفريق كاتبه بإيده في `data/bylaw/normal_path.csv` (التخصص، والترم، والمادة). أول سنتين نفس البرنامج العام لكل الطلاب.
+- **التأكيد:** `scenario.py` بيعدّي المسار على `eligible_courses` ترم ترم، يعني بنفس قواعد المرشد. بيتأكد من 18 ساعة كل ترم، وإن كل مادة مسموحة وقتها، وإن الطالب خلّص متطلبات التخرج بعد الترم التامن. ولو فيه غلط بيقول فين.
 - **النتيجة:** التخصصات الأربعة بتخلص في 8 × 18 = 144 بالظبط. الخطط في [Normal_Student_Scenario.md](Normal_Student_Scenario.md).
 - ده تست. يعني لو حد غيّر في اللائحة وكسر الـ 8 ترمات، التست هيقع على طول.
 
@@ -316,7 +312,7 @@ FULL=1 python -m pytest tests/test_advisor.py
 |---|---|
 | تشغّل التطبيق | `streamlit run app.py` (أو `run.sh` / `run.bat`) |
 | تولّد الداتا من جديد | `python -m src.generate_data` |
-| تشوف خطة الطالب الطبيعي | `python -m src.scenario` |
+| تتأكد من مسار الطالب الطبيعي | `python -m src.scenario` |
 | تشغّل التستات | `python -m pytest` |
 | تغيّر ترم التسجيل | `next_term` في `config.yaml` |
 | تستخدم بيانات حقيقية | `data_dir` في `config.yaml` |

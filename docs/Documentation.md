@@ -44,16 +44,16 @@ src/rules.py         bylaw rules: grades, CGPA, probation, eligible courses, wha
 src/advisor.py       recommendation + expected CGPA + road to graduation
 src/mining.py        the data-mining techniques
 src/model.py         machine learning: risk (classification) + next-term GPA (regression)
-src/scenario.py      the normal-student scenario (18 h every term, 8 terms)
+src/scenario.py      checks the normal-student path (18 h every term, 8 terms) against the bylaw
 src/generate_data.py synthetic students, grades, surveys, documents
 tests/               rules, CGPA arithmetic, term separation, scenario, cleaning, models,
-                     the advisor on real students (FULL=1 checks all 604 active students) and
+                     the advisor on real students (FULL=1 checks all 599 active students) and
                      an audit of every registration in the data (FULL=1: all 1,200 students)
 docs/Team_Tasks.md   who is responsible for what (Arabic)
 docs/Leader_Guide.md the leader's part explained line by line + team follow-up (Arabic)
 docs/How_It_Works.md how the whole project fits together, with diagrams (Arabic)
 docs/Normal_Student_Scenario.md   the reference plan of every major
-data/bylaw/          the bylaw as 3 tables: courses, plan, prerequisites
+data/bylaw/          the bylaw as 3 tables (courses, plan, prerequisites) + the normal path
 data/synthetic/      generated data: students, enrollments, surveys, documents
 data/raw/            original sources: bylaw PDF, courses Excel sheet, 2 timetables
 ```
@@ -69,8 +69,12 @@ Run: `pip install -r requirements.txt` then `streamlit run app.py`. Tests: `pyth
 | `courses.csv` | code, name_en, name_ar, hours, level, term | 113 courses; `term` = FIRST or SECOND (First term / Second term timetables 2025/2026) |
 | `plan.csv` | major, code, category, type | which courses each major (CS, IS, IT, MM) needs; type R = mandatory, E = elective |
 | `prerequisites.csv` | code, prereq | course → required course |
+| `normal_path.csv` | major, term, code | the normal student's path, written by the team (checked by `src/scenario.py`) |
 
-Every major needs 144 hours: mandatory HUM 10 + Basic Sciences 22 + Computing Core 36 + Specialization 18 + Projects 14, plus electives HUM 8 + Basic Sciences 6 + Core 6 + Specialization 24.
+Every major needs 144 hours: mandatory HUM 10 + Basic Sciences 22 + Computing Core 36 + Specialization 18 + Projects 14, plus electives HUM 8 + Basic Sciences and Computing Core 12 together (bylaw 6 + 6) + Specialization 24.
+Basic-science and core electives are counted **together** (`BASIC_SCI+CORE: 12` in `config.yaml`):
+the general program of years 1-2 is the same for every major and gives CS 9 core hours (IS201,
+IS231, then CS341 for CS441) and 3 basic-science hours — still 44 elective hours and 144 in all.
 
 **Terms.** The academic year has a *First term*, a *Second term* and a *Summer* (stored as
 `FIRST`, `SECOND`, `SUMMER`). Every course is offered in exactly **one** term, as in the
@@ -85,30 +89,25 @@ passed hours than 18 per regular term (registered less than 18 h, or on probatio
 Assumption: every course of the plan can be offered in summer.
 
 **General years.** Years 1-2 (the first 4 regular terms) are **general**: the student has no
-major yet and follows the common plan (`GEN` = the level 1-2 courses of all majors plus the
-year-3 electives common to all majors, with the type most majors give them). The major (CS / IS / IT / MM) starts in **year 3**
+major yet and follows the common plan (`GEN` = the level 1-2 courses of all majors, with the
+type most majors give them). The major (CS / IS / IT / MM) starts in **year 3**
 (`major_from_year`). The app shows "General (years 1-2)" for these students.
 The study year = 2 regular terms per year (a summer belongs to the year that just ended).
-**A mandatory course is never registered before its year; an elective at most one year early**
-(course level ≤ study year, +1 for an elective). The strict rule (no elective early either)
-makes 8 × 18 impossible for CS and MM with the real bylaw tables: years 1-2 must hold 72 hours,
-but the level 1-2 courses of CS give only 69 that count (EE201 needs MATH201 and both are
-Second-term courses, and the CORE quota is needed for CS341, prerequisite of CS441).
+**In years 1-2 a student never registers a course of a later year** (course level ≤ study
+year: a first-year student never sees IS231 or any level-2 course). **From year 3** a mandatory
+course is still never taken early, but an elective may be one year early (+1 level) — the
+normal path uses this twice (CS452 for CS and MM421 for MM, year-4 electives in year 3).
 
-**Normal-student scenario** (`src/scenario.py`, result in
+**Normal-student path** (`data/bylaw/normal_path.csv`, shown in
 [Normal_Student_Scenario.md](Normal_Student_Scenario.md)): a student who never fails and
-registers exactly **18 hours every term** graduates after **4 years = 8 terms** in every
-major (144 = 8 × 18, no summer). The plan is a small integer program (scipy `milp`, about 40
-lines) with five rules: every mandatory course once; each elective group exactly its bylaw
-hours (so the total is exactly 144); 18 hours every term; a course only in its timetable term,
-general courses only in years 1-2, not before its year (an elective at most one early);
-prerequisites in an earlier term. Among the plans that fit, every course is placed as close to
-its own year as possible. The plan is then replayed through the rules engine — every course
-must be eligible in its term. It is a test, so any change to the catalog that breaks it is caught.
-
-**Result:** all four majors graduate in exactly 8 × 18 = 144 hours. Years 1-2 are the same for
-everyone. Only CS uses the early-elective rule, twice: CS301 Operation Research (a year-3
-elective common to all majors) in year 2, and IS412 (year 4) in year 3.
+registers exactly **18 hours every term** graduates after **4 years = 8 terms** in every major
+(144 = 8 × 18, no summer). The path is written by the team — years 1-2 are the same general
+program for everyone (72 hours), the major starts in year 3. `src/scenario.py` does not build
+it; it **checks** it: the path is replayed term by term through the same rules as the advisor
+(`eligible_courses`): 18 hours every term, every course offered in that term, prerequisites
+passed before, no course of a later year (years 3-4: an elective at most one early), elective groups not over their hours, and
+all graduation requirements met after term 8. All four majors are valid. It is a test, so any
+change to the bylaw tables that breaks the path is caught.
 
 **Student data** (synthetic, same columns if real):
 
@@ -131,12 +130,12 @@ mark = 72 + 9·ability + 6·aptitude − 10·difficulty + 5·(prerequisite grade
 Patterns are planted on purpose so the analytics have something real to find: four student
 profiles (strong / math-oriented / programming-oriented / struggling), math aptitude drives
 MATH-PHYS-EE grades, programming aptitude drives CS-IS-IT-MM grades, and a weak prerequisite
-lowers the next course. Years 1-2 use the general plan only, no mandatory course of a later
-year (an elective at most one early), and
+lowers the next course. Years 1-2 use the general plan only and no course of a later year
+(from year 3 an elective at most one early), and
 60% of the students who are behind take a summer (`synthetic.summer_share`). The 2026 cohort
 has finished only its First term — these are the first-year students the advisor plans the
-Second term for. Result: 604 active, 444 graduated (8.3 regular terms on average), 152
-dismissed; 48,629 enrollments, 2,933 of them in summers (774 students).
+Second term for. Result: 599 active, 468 graduated (8.3 regular terms on average), 133
+dismissed; 48,923 enrollments, 2,321 of them in summers (775 students).
 
 **Data cleaning** (`data.clean_enrollments`). Real registration exports are never clean, so the
 generator writes about 1% of the rows with each kind of problem, and the data layer fixes them
@@ -151,14 +150,14 @@ before any page uses the data (Overview → *Data quality* shows the counts):
 | missing mark | `isna()` | lowest mark of the letter grade | the letter is the official grade |
 | very low marks | IQR rule (< Q1 − 1.5·IQR) | **kept**, only reported | they are real failures, not errors |
 
-Counts in the current data: 49,115 rows in the file → 491 codes and 491 term names fixed,
-486 duplicates removed, 158 invalid and 486 missing marks filled, 172 low outliers kept →
-48,629 clean rows.
+Counts in the current data: 49,412 rows in the file → 491 codes and 497 term names fixed,
+489 duplicates removed, 163 invalid and 489 missing marks filled, 184 low outliers kept →
+48,923 clean rows.
 
 **Data audit** (`test_records_follow_the_bylaw`). Every registration in the data is replayed
 in time order: at the moment it was made, the course had to be eligible for that student
 (prerequisites already passed, offered in that term, not of a later year, right plan) and the
-term within the allowed hours. All 48,629 registrations pass. The same test runs on real data,
+term within the allowed hours. All 48,923 registrations pass. The same test runs on real data,
 so a broken export or a student registered against the rules is found at once.
 
 ## 4. Bylaw rules used (`src/rules.py`)
@@ -173,11 +172,11 @@ so a broken export or a student registered against the rules is found at once.
 | A course is registered only in the term it is offered | timetables |
 | Summer term: only for a student behind (failed course, or < 18 passed h per term); 0–9 hours | faculty decision (config) |
 | Years 1-2 general (common plan), major from year 3 | faculty decision (config) |
-| Never a mandatory course of a later year; an elective at most one year early | faculty decision (needed for 8 × 18 in CS) |
+| Never a course of a later year; from year 3 an elective at most one year early | faculty decision |
 | Failed course must be retaken | Art. 15 |
 | C-, D+, D may be retaken to improve, only while CGPA < 2.0, max 4 courses | Art. 15 |
 | Courses passed with C or better are never repeated | Art. 10 |
-| Electives stop when the category's elective hours are complete | Art. 22 |
+| Electives stop when the group's elective hours are complete (HUM 8, BASIC_SCI+CORE 12, SPEC 24) | Art. 22 (basic science + core counted together) |
 
 ## 5. Data-mining techniques (`src/mining.py`)
 
@@ -188,23 +187,23 @@ so a broken export or a student registered against the rules is found at once.
 - **Search = cosine similarity** between the query vector and every document vector; results
   sorted by score.
 - **Naive Bayes** learns the document type (course specification, course report, exam,
-  survey report, minutes) and suggests it on upload. Accuracy by 5-fold cross-validation: **86%**.
+  survey report, minutes) and suggests it on upload. Accuracy by 5-fold cross-validation: **82%**.
 
 ### 5.2 Clustering — K-Means
 - One row per student: CGPA, average in math courses, average in programming courses, number
   of failed courses → standardized → K-Means. PCA only draws the result in 2-D.
 - Quality: **silhouette score** (−1 … 1, higher = better separated) and **Davies-Bouldin index**
-  (lower = better); k = 4 gives **0.34** and **1.05**.
-- The 4 clusters match the planted profiles: high achievers (CGPA 3.33), programming-oriented
-  (programming 2.99 > math 2.29), math-oriented (math 2.39 > programming 1.92), struggling (7.8 failed courses on average).
+  (lower = better); k = 4 gives **0.37** and **0.94**.
+- The 4 clusters match the planted profiles: high achievers (CGPA 3.36), programming-oriented
+  (programming 2.84 > math 2.08), math-oriented (math 3.00 > programming 2.16), struggling (7.3 failed courses on average).
 
 ### 5.3 Association rules — Apriori (written from scratch)
 - Transaction = one student; items = course outcomes `COURSE=High` (≥ B+), `Mid`, `Low` (< C).
 - Apriori: count single items → join frequent itemsets into bigger candidates → drop
   candidates with an infrequent subset → keep those above minimum support.
 - Rule A ⇒ B: **support** = P(A and B), **confidence** = P(B | A), **lift** = confidence / P(B).
-- Example: `EE102=Low ⇒ MATH102=Low` (confidence 73%, lift 2.29) — a weak grade in Digital
-  Circuits makes a weak grade in Mathematics 2 2.3× more likely than usual.
+- Example: `EE102=Low ⇒ MATH102=Low` (confidence 71%, lift 2.36) — a weak grade in Digital
+  Circuits makes a weak grade in Mathematics 2 2.4× more likely than usual.
 
 ### 5.4 Course-taking sequences
 - Pattern `A → B` = course A was taken in an earlier term than course B; a retake is its own
@@ -226,33 +225,33 @@ box, scatter, bar, pie), the column and the filters (major, status).
    probability is shown as a severity: Low (< 30%), Medium (30–60%), High (≥ 60%).
 2. **Next-term GPA** (regression).
 
-**Dataset.** One row per student per term that has a next term (6,898 rows). Features —
+**Dataset.** One row per student per term that has a next term (6,982 rows). Features —
 engineered from the records known *at that moment*: CGPA, last term GPA, passed hours, failed
 courses not yet passed, math average, programming average, terms done, probation flag, hours
 registered next term, major. Targets come from the following term only, so there is no leakage.
 The 80/20 split is **by student** (GroupShuffleSplit): no student is in both sets.
 
 **Preprocessing.** StandardScaler on numbers (Logistic Regression and KNN depend on scale),
-One-Hot encoding of the major, `class_weight="balanced"` because only 16% of the rows are at risk.
+One-Hot encoding of the major, `class_weight="balanced"` because only 15% of the rows are at risk.
 
 **Risk models (test set):**
 
 | Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
 |---|---|---|---|---|---|
-| Logistic Regression | 0.964 | 0.838 | 0.970 | 0.899 | 0.994 |
-| Decision Tree | 0.954 | 0.796 | 0.970 | 0.875 | 0.985 |
-| KNN | 0.963 | 0.914 | 0.859 | 0.885 | 0.985 |
-| Random Forest (bagging, GridSearchCV) | 0.968 | 0.853 | 0.970 | 0.908 | 0.993 |
-| **Gradient Boosting (boosting)** | **0.973** | 0.926 | 0.910 | **0.918** | 0.993 |
+| Logistic Regression | 0.953 | 0.773 | 0.973 | 0.862 | 0.990 |
+| Decision Tree | 0.942 | 0.733 | 0.968 | 0.834 | 0.975 |
+| KNN | 0.948 | 0.840 | 0.810 | 0.825 | 0.974 |
+| Random Forest (bagging, GridSearchCV) | 0.949 | 0.764 | 0.955 | 0.849 | 0.989 |
+| **Gradient Boosting (boosting)** | **0.962** | 0.874 | 0.878 | **0.876** | 0.991 |
 
 **Next-term GPA models (test set):**
 
 | Model | MAE | RMSE | R² |
 |---|---|---|---|
-| Linear Regression | 0.342 | 0.445 | 0.765 |
-| Decision Tree | 0.341 | 0.446 | 0.764 |
-| Random Forest (bagging) | 0.325 | 0.423 | 0.787 |
-| **Gradient Boosting (boosting)** | **0.324** | **0.420** | **0.791** |
+| Linear Regression | 0.342 | 0.445 | 0.771 |
+| Decision Tree | 0.344 | 0.444 | 0.772 |
+| Random Forest (bagging) | 0.323 | 0.424 | 0.792 |
+| **Gradient Boosting (boosting)** | **0.321** | **0.419** | **0.796** |
 
 **Choice and interpretation.** The best models are chosen by F1 (risk, because the classes are
 imbalanced and accuracy would look high for a model that never predicts risk) and by RMSE
@@ -266,8 +265,8 @@ downloaded with the metrics from the app.
 
 1. **Registration term** — set only in `config.yaml` (`next_term`: FIRST, SECOND or SUMMER),
    shown in a banner (e.g. *Second term 2026/2027*; the year comes from the latest records).
-   Only courses offered in that term, no mandatory course of a later year (an elective at
-   most one early); students in years 1-2 see
+   Only courses offered in that term, never a course of a later year (from year 3 an elective
+   at most one early); students in years 1-2 see
    general courses only. Summer: courses of both terms, 0-9 hours, and only for a student who
    is behind — otherwise the page says the student has no summer.
 2. **Target grade** — every course starts at **B**; the student can change it
@@ -307,10 +306,10 @@ taken before its prerequisite was passed), term GPA and the CGPA after each term
 chart of both.
 
 **Checked on every case:** `FULL=1 python -m pytest tests/test_advisor.py` runs the advisor on all
-604 active students (and `TERM_TO_PLAN=FIRST` / `SUMMER` for the other terms). For each student it checks:
+599 active students (and `TERM_TO_PLAN=FIRST` / `SUMMER` for the other terms). For each student it checks:
 never above the maximum hours, only this term's courses, every failed course included, the
 minimum load whenever it can be reached, no mandatory course left out while something less
-important is taken, electives not beyond the missing hours, no mandatory course of a later year, no
+important is taken, electives not beyond the missing hours, no course of a later year, no
 summer for a student on track, and a path to graduation exists.
 
 **Why a student can need one more term:** the degree is 144 hours = 8 × 18, so a student who

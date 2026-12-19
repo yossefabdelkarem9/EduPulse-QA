@@ -58,7 +58,7 @@ def test_advisor_case(sid, major):
         assert crossed_once or hours - over < low       # extra only to reach the minimum load
     # following the advice the student always reaches graduation
     level = data.courses().set_index("code").level[plan.code].to_numpy()   # mandatory: never a later
-    early = (plan.type == "E").to_numpy()                                   # year; elective: 1 early
+    early = ((plan.type == "E") & (study_year(status, NEXT) >= 3)).to_numpy()  # year; years 3-4: elective 1 early
     assert (level <= study_year(status, NEXT) + early).all()
     if NEXT == "SUMMER" and not summer_allowed(status):             # on track: no summer
         assert plan.empty

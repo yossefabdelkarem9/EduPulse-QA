@@ -57,6 +57,10 @@ def prerequisites() -> pd.DataFrame:      # code, prereq
     return pd.read_csv(BYLAW_DIR / "prerequisites.csv")
 
 
+def normal_path() -> pd.DataFrame:        # major, term (1-8), code — the normal student's path
+    return pd.read_csv(BYLAW_DIR / "normal_path.csv")
+
+
 # ── student data (synthetic or real) ──
 def students() -> pd.DataFrame:           # student_id, intake_year, major, status
     return pd.read_csv(DATA_DIR / "students.csv")

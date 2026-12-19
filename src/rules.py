@@ -28,19 +28,18 @@ GENERAL = "GEN"           # the common plan of years 1-2, before the student has
 class Catalog:
     """The bylaw: courses, the study plan of each major and the prerequisites.
     plans["GEN"] is the general (common) plan of years 1-2: every course of level 1-2 of any
-    major, plus the year-3 electives common to all majors (an elective may be taken one year
-    early), with the type and category most majors give it."""
+    major, with the type and category most majors give it."""
 
     def __init__(self, courses: pd.DataFrame, plan: pd.DataFrame, prerequisites: pd.DataFrame):
         self.info = courses.set_index("code").to_dict("index")      # code -> name, hours, ...
         self.hours = {code: info["hours"] for code, info in self.info.items()}
+        # elective groups counted together in config (e.g. "BASIC_SCI+CORE") get that one name
+        group = {part: key for key in CONFIG["elective_hours"] for part in key.split("+")}
+        plan = plan.assign(category=plan.category.map(lambda c: group.get(c, c)))
         self.plans = {major: g.to_dict("records") for major, g in plan.groupby("major")}
         self.majors = sorted(self.plans)
         self.prereqs = prerequisites.groupby("code").prereq.apply(set).to_dict()
-        level = plan.code.map(lambda c: self.info[c]["level"])
-        common = plan[plan.type == "E"].groupby("code").major.nunique() == len(self.majors)
-        early = (level == CONFIG["major_from_year"]) & plan.code.map(common).fillna(False).astype(bool)
-        general = plan[(level < CONFIG["major_from_year"]) | early]
+        general = plan[plan.code.map(lambda c: self.info[c]["level"]) < CONFIG["major_from_year"]]
         self.plans[GENERAL] = [{"major": GENERAL, "code": code, "category": g.category.mode()[0],
                                 "type": g.type.mode()[0]} for code, g in general.groupby("code")]
 
@@ -166,8 +165,8 @@ def eligible_courses(cat: Catalog, status: dict, major: str, term: str) -> pd.Da
        'Improve grade' passed with C-/D+/D, allowed only while CGPA < 2.0, max 4 (Art. 15)
        'New'           not taken yet, all prerequisites passed (Art. 8)
     Courses passed with C or better are never repeated. In years 1-2 the student follows
-    the general plan (no major yet). Never a mandatory course of a later year; an elective at
-    most one year early (bylaw tables + timetables need it for 8 terms x 18 hours).
+    the general plan (no major yet) and never a course of a later year. From year 3 (the major):
+    never a mandatory course of a later year, an elective at most one year early.
     Summer: only for a student who is behind; every course of the plan may be taken."""
     if term == "SUMMER" and not summer_allowed(status):
         return pd.DataFrame(columns=["code", "name_en", "name_ar", "hours", "level", "category",
@@ -187,7 +186,8 @@ def eligible_courses(cat: Catalog, status: dict, major: str, term: str) -> pd.Da
         code, info = row["code"], cat.info[row["code"]]
         if term != "SUMMER" and info["term"] != term:    # offered in the other term only (timetable)
             continue
-        if info["level"] > year + (row["type"] == "E"):  # later year: never; elective: 1 year early
+        early = row["type"] == "E" and major != GENERAL  # years 3-4: an elective may be 1 year early
+        if info["level"] > year + early:                 # never a course of a later year
             continue
         if code in status["failed"]:
             kind = "Retake (F)"

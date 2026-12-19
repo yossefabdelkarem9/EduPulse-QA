@@ -17,8 +17,8 @@
 5. graduation_path: repeats the recommendation term after term (assuming the target grade,
    summer terms of up to 9 hours for students who are behind) to show how many terms are left and the expected
    graduation term; a summer only while the student is behind. Students in years 1-2 follow the
-   general plan (the major starts in year 3); no mandatory course of a later year, an elective
-   at most one year early.
+   general plan (the major starts in year 3) and never take a course of a later year; from year 3
+   an elective may be one year early.
 """
 from itertools import combinations
 
