@@ -70,4 +70,4 @@ docs/                  documentation, execution plan, bylaw rules reference
 * [docs/01_Project_Documentation.md](docs/01_Project_Documentation.md) — objectives, requirements, data design, methodology, modules, evaluation
 * [docs/02_Execution_Plan.md](docs/02_Execution_Plan.md) — team roles, timeline, tasks
 * [docs/03_Bylaw_Rules_Reference.md](docs/03_Bylaw_Rules_Reference.md) — every enforced rule with its bylaw article
-* [docs/04_Data_Schema_ERD.md](docs/04_Data_Schema_ERD.md) — ERD and the columns of every table (what real data must look like)
+* [docs/04_Data_Schema_ERD.md](docs/04_Data_Schema_ERD.md) — ERD and the columns of every table (what real data must look like).
